@@ -13286,15 +13286,140 @@
     "kickoff_time": "2026-11-29T16:30:00Z",
     "team_h": 1,
     "team_a": 15,
-    "started": false,
+    "started": true,
     "finished": false,
-    "finished_provisional": false,
-    "minutes": 0,
-    "team_h_score": null,
-    "team_a_score": null,
+    "finished_provisional": true,
+    "minutes": 90,
+    "team_h_score": 2,
+    "team_a_score": 2,
     "team_h_difficulty": 4,
     "team_a_difficulty": 5,
-    "stats": []
+    "stats": [
+      {
+        "i": "goals_scored",
+        "a": [
+          {
+            "e": 155,
+            "v": 1
+          },
+          {
+            "e": 411,
+            "v": 1
+          }
+        ],
+        "h": [
+          {
+            "e": 5,
+            "v": 1
+          },
+          {
+            "e": 26,
+            "v": 1
+          }
+        ]
+      },
+      {
+        "i": "assists",
+        "a": [
+          {
+            "e": 391,
+            "v": 1
+          },
+          {
+            "e": 616,
+            "v": 1
+          }
+        ],
+        "h": [
+          {
+            "e": 14,
+            "v": 1
+          },
+          {
+            "e": 17,
+            "v": 1
+          }
+        ]
+      },
+      {
+        "i": "own_goals",
+        "a": [],
+        "h": []
+      },
+      {
+        "i": "penalties_saved",
+        "a": [],
+        "h": []
+      },
+      {
+        "i": "penalties_missed",
+        "a": [],
+        "h": []
+      },
+      {
+        "i": "yellow_cards",
+        "a": [
+          {
+            "e": 155,
+            "v": 1
+          },
+          {
+            "e": 237,
+            "v": 1
+          },
+          {
+            "e": 384,
+            "v": 1
+          },
+          {
+            "e": 388,
+            "v": 1
+          }
+        ],
+        "h": [
+          {
+            "e": 5,
+            "v": 1
+          },
+          {
+            "e": 8,
+            "v": 1
+          },
+          {
+            "e": 17,
+            "v": 1
+          },
+          {
+            "e": 452,
+            "v": 1
+          }
+        ]
+      },
+      {
+        "i": "red_cards",
+        "a": [],
+        "h": []
+      },
+      {
+        "i": "bonus",
+        "a": [
+          {
+            "e": 411,
+            "v": 3
+          },
+          {
+            "e": 616,
+            "v": 1
+          }
+        ],
+        "h": [
+          {
+            "e": 26,
+            "v": 2
+          }
+        ]
+      }
+    ]
   },
   {
     "event": 13,
