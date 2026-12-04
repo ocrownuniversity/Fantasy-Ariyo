@@ -1,6 +1,6 @@
 {
   "gw": 13,
-  "t": 1796331373556,
+  "t": 1796380522929,
   "data": {
     "elements": [
       {
@@ -3741,11 +3741,11 @@
       {
         "id": 250,
         "stats": {
-          "minutes": 45,
+          "minutes": 90,
           "goals_scored": 0,
           "assists": 0,
           "clean_sheets": 0,
-          "yellow_cards": 0,
+          "yellow_cards": 1,
           "red_cards": 0,
           "own_goals": 0,
           "penalties_saved": 0,
@@ -3801,7 +3801,7 @@
       {
         "id": 254,
         "stats": {
-          "minutes": 45,
+          "minutes": 90,
           "goals_scored": 0,
           "assists": 1,
           "clean_sheets": 0,
@@ -3831,7 +3831,7 @@
       {
         "id": 256,
         "stats": {
-          "minutes": 45,
+          "minutes": 90,
           "goals_scored": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -3846,7 +3846,7 @@
       {
         "id": 257,
         "stats": {
-          "minutes": 45,
+          "minutes": 90,
           "goals_scored": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -3906,7 +3906,7 @@
       {
         "id": 261,
         "stats": {
-          "minutes": 45,
+          "minutes": 63,
           "goals_scored": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -3966,7 +3966,7 @@
       {
         "id": 265,
         "stats": {
-          "minutes": 45,
+          "minutes": 90,
           "goals_scored": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -3981,7 +3981,7 @@
       {
         "id": 266,
         "stats": {
-          "minutes": 0,
+          "minutes": 6,
           "goals_scored": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -4011,7 +4011,7 @@
       {
         "id": 268,
         "stats": {
-          "minutes": 45,
+          "minutes": 70,
           "goals_scored": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -4026,7 +4026,7 @@
       {
         "id": 269,
         "stats": {
-          "minutes": 45,
+          "minutes": 83,
           "goals_scored": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -4056,7 +4056,7 @@
       {
         "id": 271,
         "stats": {
-          "minutes": 45,
+          "minutes": 71,
           "goals_scored": 1,
           "assists": 0,
           "clean_sheets": 0,
@@ -6006,9 +6006,9 @@
       {
         "id": 401,
         "stats": {
-          "minutes": 45,
+          "minutes": 83,
           "goals_scored": 0,
-          "assists": 0,
+          "assists": 1,
           "clean_sheets": 0,
           "yellow_cards": 0,
           "red_cards": 0,
@@ -6816,7 +6816,7 @@
       {
         "id": 455,
         "stats": {
-          "minutes": 45,
+          "minutes": 90,
           "goals_scored": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -7431,7 +7431,7 @@
       {
         "id": 496,
         "stats": {
-          "minutes": 45,
+          "minutes": 90,
           "goals_scored": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -7461,7 +7461,7 @@
       {
         "id": 498,
         "stats": {
-          "minutes": 0,
+          "minutes": 45,
           "goals_scored": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -7521,7 +7521,7 @@
       {
         "id": 502,
         "stats": {
-          "minutes": 0,
+          "minutes": 17,
           "goals_scored": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -7536,7 +7536,7 @@
       {
         "id": 503,
         "stats": {
-          "minutes": 45,
+          "minutes": 90,
           "goals_scored": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -7581,7 +7581,7 @@
       {
         "id": 506,
         "stats": {
-          "minutes": 45,
+          "minutes": 72,
           "goals_scored": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -7671,7 +7671,7 @@
       {
         "id": 512,
         "stats": {
-          "minutes": 0,
+          "minutes": 45,
           "goals_scored": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -7791,22 +7791,22 @@
       {
         "id": 520,
         "stats": {
-          "minutes": 0,
-          "goals_scored": 0,
+          "minutes": 45,
+          "goals_scored": 1,
           "assists": 0,
           "clean_sheets": 0,
           "yellow_cards": 0,
           "red_cards": 0,
           "own_goals": 0,
           "penalties_saved": 0,
-          "bonus": 0,
+          "bonus": 1,
           "starts": 0
         }
       },
       {
         "id": 521,
         "stats": {
-          "minutes": 0,
+          "minutes": 6,
           "goals_scored": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -7821,7 +7821,7 @@
       {
         "id": 522,
         "stats": {
-          "minutes": 45,
+          "minutes": 90,
           "goals_scored": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -7866,7 +7866,7 @@
       {
         "id": 525,
         "stats": {
-          "minutes": 45,
+          "minutes": 90,
           "goals_scored": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -8526,7 +8526,7 @@
       {
         "id": 569,
         "stats": {
-          "minutes": 0,
+          "minutes": 19,
           "goals_scored": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -8541,7 +8541,7 @@
       {
         "id": 570,
         "stats": {
-          "minutes": 0,
+          "minutes": 26,
           "goals_scored": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -8691,7 +8691,7 @@
       {
         "id": 580,
         "stats": {
-          "minutes": 45,
+          "minutes": 90,
           "goals_scored": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -9006,7 +9006,7 @@
       {
         "id": 601,
         "stats": {
-          "minutes": 45,
+          "minutes": 90,
           "goals_scored": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -9516,7 +9516,7 @@
       {
         "id": 635,
         "stats": {
-          "minutes": 0,
+          "minutes": 19,
           "goals_scored": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -9741,7 +9741,7 @@
       {
         "id": 650,
         "stats": {
-          "minutes": 45,
+          "minutes": 90,
           "goals_scored": 0,
           "assists": 0,
           "clean_sheets": 0,

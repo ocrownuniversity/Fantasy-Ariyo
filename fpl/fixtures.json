@@ -13427,7 +13427,7 @@
     "team_h": 7,
     "team_a": 12,
     "started": true,
-    "finished": false,
+    "finished": true,
     "finished_provisional": true,
     "minutes": 90,
     "team_h_score": 2,
@@ -13515,7 +13515,7 @@
     "team_h": 6,
     "team_a": 8,
     "started": true,
-    "finished": false,
+    "finished": true,
     "finished_provisional": true,
     "minutes": 90,
     "team_h_score": 2,
@@ -13630,7 +13630,7 @@
     "team_h": 11,
     "team_a": 18,
     "started": true,
-    "finished": false,
+    "finished": true,
     "finished_provisional": true,
     "minutes": 90,
     "team_h_score": 1,
@@ -13738,7 +13738,7 @@
     "team_h": 14,
     "team_a": 20,
     "started": true,
-    "finished": false,
+    "finished": true,
     "finished_provisional": true,
     "minutes": 90,
     "team_h_score": 2,
@@ -13846,7 +13846,7 @@
     "team_h": 15,
     "team_a": 13,
     "started": true,
-    "finished": false,
+    "finished": true,
     "finished_provisional": true,
     "minutes": 90,
     "team_h_score": 2,
@@ -13937,7 +13937,7 @@
     "team_h": 2,
     "team_a": 9,
     "started": true,
-    "finished": false,
+    "finished": true,
     "finished_provisional": true,
     "minutes": 90,
     "team_h_score": 2,
@@ -14069,7 +14069,7 @@
     "team_h": 3,
     "team_a": 5,
     "started": true,
-    "finished": false,
+    "finished": true,
     "finished_provisional": true,
     "minutes": 90,
     "team_h_score": 0,
@@ -14153,7 +14153,7 @@
     "team_h": 4,
     "team_a": 1,
     "started": true,
-    "finished": false,
+    "finished": true,
     "finished_provisional": true,
     "minutes": 90,
     "team_h_score": 1,
@@ -14252,7 +14252,7 @@
     "team_h": 17,
     "team_a": 16,
     "started": true,
-    "finished": false,
+    "finished": true,
     "finished_provisional": true,
     "minutes": 90,
     "team_h_score": 2,
@@ -14380,10 +14380,10 @@
     "team_h": 19,
     "team_a": 10,
     "started": true,
-    "finished": false,
-    "finished_provisional": false,
-    "minutes": 45,
-    "team_h_score": 0,
+    "finished": true,
+    "finished_provisional": true,
+    "minutes": 90,
+    "team_h_score": 1,
     "team_a_score": 1,
     "team_h_difficulty": 2,
     "team_a_difficulty": 3,
@@ -14396,7 +14396,12 @@
             "v": 1
           }
         ],
-        "h": []
+        "h": [
+          {
+            "e": 520,
+            "v": 1
+          }
+        ]
       },
       {
         "i": "assists",
@@ -14406,7 +14411,12 @@
             "v": 1
           }
         ],
-        "h": []
+        "h": [
+          {
+            "e": 401,
+            "v": 1
+          }
+        ]
       },
       {
         "i": "own_goals",
@@ -14426,6 +14436,10 @@
       {
         "i": "yellow_cards",
         "a": [
+          {
+            "e": 250,
+            "v": 1
+          },
           {
             "e": 650,
             "v": 1
@@ -14459,7 +14473,12 @@
             "v": 1
           }
         ],
-        "h": []
+        "h": [
+          {
+            "e": 520,
+            "v": 1
+          }
+        ]
       }
     ]
   },
