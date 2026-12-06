@@ -1,12 +1,12 @@
 {
   "gw": 14,
-  "t": 1796546327390,
+  "t": 1796578075291,
   "data": {
     "elements": [
       {
         "id": 1,
         "stats": {
-          "minutes": 0,
+          "minutes": 45,
           "goals_scored": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -15,7 +15,7 @@
           "own_goals": 0,
           "penalties_saved": 0,
           "bonus": 0,
-          "starts": 0
+          "starts": 1
         }
       },
       {
@@ -51,7 +51,7 @@
       {
         "id": 4,
         "stats": {
-          "minutes": 0,
+          "minutes": 45,
           "goals_scored": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -60,13 +60,13 @@
           "own_goals": 0,
           "penalties_saved": 0,
           "bonus": 0,
-          "starts": 0
+          "starts": 1
         }
       },
       {
         "id": 5,
         "stats": {
-          "minutes": 0,
+          "minutes": 45,
           "goals_scored": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -75,7 +75,7 @@
           "own_goals": 0,
           "penalties_saved": 0,
           "bonus": 0,
-          "starts": 0
+          "starts": 1
         }
       },
       {
@@ -111,7 +111,7 @@
       {
         "id": 8,
         "stats": {
-          "minutes": 0,
+          "minutes": 45,
           "goals_scored": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -120,7 +120,7 @@
           "own_goals": 0,
           "penalties_saved": 0,
           "bonus": 0,
-          "starts": 0
+          "starts": 1
         }
       },
       {
@@ -186,7 +186,7 @@
       {
         "id": 13,
         "stats": {
-          "minutes": 0,
+          "minutes": 45,
           "goals_scored": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -195,13 +195,13 @@
           "own_goals": 0,
           "penalties_saved": 0,
           "bonus": 0,
-          "starts": 0
+          "starts": 1
         }
       },
       {
         "id": 14,
         "stats": {
-          "minutes": 0,
+          "minutes": 45,
           "goals_scored": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -210,13 +210,13 @@
           "own_goals": 0,
           "penalties_saved": 0,
           "bonus": 0,
-          "starts": 0
+          "starts": 1
         }
       },
       {
         "id": 15,
         "stats": {
-          "minutes": 0,
+          "minutes": 45,
           "goals_scored": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -225,13 +225,13 @@
           "own_goals": 0,
           "penalties_saved": 0,
           "bonus": 0,
-          "starts": 0
+          "starts": 1
         }
       },
       {
         "id": 16,
         "stats": {
-          "minutes": 0,
+          "minutes": 45,
           "goals_scored": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -240,7 +240,7 @@
           "own_goals": 0,
           "penalties_saved": 0,
           "bonus": 0,
-          "starts": 0
+          "starts": 1
         }
       },
       {
@@ -381,7 +381,7 @@
       {
         "id": 26,
         "stats": {
-          "minutes": 0,
+          "minutes": 45,
           "goals_scored": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -390,7 +390,7 @@
           "own_goals": 0,
           "penalties_saved": 0,
           "bonus": 0,
-          "starts": 0
+          "starts": 1
         }
       },
       {
@@ -456,16 +456,16 @@
       {
         "id": 31,
         "stats": {
-          "minutes": 0,
+          "minutes": 45,
           "goals_scored": 0,
           "assists": 0,
           "clean_sheets": 0,
-          "yellow_cards": 0,
+          "yellow_cards": 1,
           "red_cards": 0,
           "own_goals": 0,
           "penalties_saved": 0,
           "bonus": 0,
-          "starts": 0
+          "starts": 1
         }
       },
       {
@@ -1671,7 +1671,7 @@
       {
         "id": 112,
         "stats": {
-          "minutes": 0,
+          "minutes": 45,
           "goals_scored": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -1680,7 +1680,7 @@
           "own_goals": 0,
           "penalties_saved": 0,
           "bonus": 0,
-          "starts": 0
+          "starts": 1
         }
       },
       {
@@ -3381,7 +3381,7 @@
       {
         "id": 226,
         "stats": {
-          "minutes": 0,
+          "minutes": 90,
           "goals_scored": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -3390,7 +3390,7 @@
           "own_goals": 0,
           "penalties_saved": 0,
           "bonus": 0,
-          "starts": 0
+          "starts": 1
         }
       },
       {
@@ -3441,22 +3441,22 @@
       {
         "id": 230,
         "stats": {
-          "minutes": 0,
+          "minutes": 90,
           "goals_scored": 0,
-          "assists": 0,
+          "assists": 1,
           "clean_sheets": 0,
           "yellow_cards": 0,
           "red_cards": 0,
           "own_goals": 0,
           "penalties_saved": 0,
           "bonus": 0,
-          "starts": 0
+          "starts": 1
         }
       },
       {
         "id": 231,
         "stats": {
-          "minutes": 0,
+          "minutes": 90,
           "goals_scored": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -3465,7 +3465,7 @@
           "own_goals": 0,
           "penalties_saved": 0,
           "bonus": 0,
-          "starts": 0
+          "starts": 1
         }
       },
       {
@@ -3486,7 +3486,7 @@
       {
         "id": 233,
         "stats": {
-          "minutes": 0,
+          "minutes": 90,
           "goals_scored": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -3495,7 +3495,7 @@
           "own_goals": 0,
           "penalties_saved": 0,
           "bonus": 0,
-          "starts": 0
+          "starts": 1
         }
       },
       {
@@ -3531,16 +3531,16 @@
       {
         "id": 236,
         "stats": {
-          "minutes": 0,
-          "goals_scored": 0,
+          "minutes": 90,
+          "goals_scored": 1,
           "assists": 0,
           "clean_sheets": 0,
           "yellow_cards": 0,
           "red_cards": 0,
           "own_goals": 0,
           "penalties_saved": 0,
-          "bonus": 0,
-          "starts": 0
+          "bonus": 3,
+          "starts": 1
         }
       },
       {
@@ -3561,7 +3561,7 @@
       {
         "id": 238,
         "stats": {
-          "minutes": 0,
+          "minutes": 90,
           "goals_scored": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -3570,13 +3570,13 @@
           "own_goals": 0,
           "penalties_saved": 0,
           "bonus": 0,
-          "starts": 0
+          "starts": 1
         }
       },
       {
         "id": 239,
         "stats": {
-          "minutes": 0,
+          "minutes": 90,
           "goals_scored": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -3585,7 +3585,7 @@
           "own_goals": 0,
           "penalties_saved": 0,
           "bonus": 0,
-          "starts": 0
+          "starts": 1
         }
       },
       {
@@ -3621,7 +3621,7 @@
       {
         "id": 242,
         "stats": {
-          "minutes": 0,
+          "minutes": 4,
           "goals_scored": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -3651,7 +3651,7 @@
       {
         "id": 244,
         "stats": {
-          "minutes": 0,
+          "minutes": 4,
           "goals_scored": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -3666,22 +3666,22 @@
       {
         "id": 245,
         "stats": {
-          "minutes": 0,
+          "minutes": 85,
           "goals_scored": 0,
-          "assists": 0,
+          "assists": 1,
           "clean_sheets": 0,
-          "yellow_cards": 0,
+          "yellow_cards": 1,
           "red_cards": 0,
           "own_goals": 0,
           "penalties_saved": 0,
           "bonus": 0,
-          "starts": 0
+          "starts": 1
         }
       },
       {
         "id": 246,
         "stats": {
-          "minutes": 0,
+          "minutes": 90,
           "goals_scored": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -3690,13 +3690,13 @@
           "own_goals": 0,
           "penalties_saved": 0,
           "bonus": 0,
-          "starts": 0
+          "starts": 1
         }
       },
       {
         "id": 247,
         "stats": {
-          "minutes": 0,
+          "minutes": 85,
           "goals_scored": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -3705,7 +3705,7 @@
           "own_goals": 0,
           "penalties_saved": 0,
           "bonus": 0,
-          "starts": 0
+          "starts": 1
         }
       },
       {
@@ -3726,22 +3726,22 @@
       {
         "id": 249,
         "stats": {
-          "minutes": 0,
-          "goals_scored": 0,
+          "minutes": 90,
+          "goals_scored": 1,
           "assists": 0,
           "clean_sheets": 0,
           "yellow_cards": 0,
           "red_cards": 0,
           "own_goals": 0,
           "penalties_saved": 0,
-          "bonus": 0,
-          "starts": 0
+          "bonus": 2,
+          "starts": 1
         }
       },
       {
         "id": 250,
         "stats": {
-          "minutes": 0,
+          "minutes": 90,
           "goals_scored": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -3750,7 +3750,7 @@
           "own_goals": 0,
           "penalties_saved": 0,
           "bonus": 0,
-          "starts": 0
+          "starts": 1
         }
       },
       {
@@ -3801,7 +3801,7 @@
       {
         "id": 254,
         "stats": {
-          "minutes": 0,
+          "minutes": 90,
           "goals_scored": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -3810,7 +3810,7 @@
           "own_goals": 0,
           "penalties_saved": 0,
           "bonus": 0,
-          "starts": 0
+          "starts": 1
         }
       },
       {
@@ -3831,8 +3831,8 @@
       {
         "id": 256,
         "stats": {
-          "minutes": 0,
-          "goals_scored": 0,
+          "minutes": 31,
+          "goals_scored": 1,
           "assists": 0,
           "clean_sheets": 0,
           "yellow_cards": 0,
@@ -3846,22 +3846,22 @@
       {
         "id": 257,
         "stats": {
-          "minutes": 0,
+          "minutes": 90,
           "goals_scored": 0,
           "assists": 0,
           "clean_sheets": 0,
-          "yellow_cards": 0,
+          "yellow_cards": 1,
           "red_cards": 0,
           "own_goals": 0,
           "penalties_saved": 0,
           "bonus": 0,
-          "starts": 0
+          "starts": 1
         }
       },
       {
         "id": 258,
         "stats": {
-          "minutes": 0,
+          "minutes": 58,
           "goals_scored": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -3870,7 +3870,7 @@
           "own_goals": 0,
           "penalties_saved": 0,
           "bonus": 0,
-          "starts": 0
+          "starts": 1
         }
       },
       {
@@ -3906,7 +3906,7 @@
       {
         "id": 261,
         "stats": {
-          "minutes": 0,
+          "minutes": 31,
           "goals_scored": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -3936,7 +3936,7 @@
       {
         "id": 263,
         "stats": {
-          "minutes": 0,
+          "minutes": 76,
           "goals_scored": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -3966,7 +3966,7 @@
       {
         "id": 265,
         "stats": {
-          "minutes": 0,
+          "minutes": 90,
           "goals_scored": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -3975,13 +3975,13 @@
           "own_goals": 0,
           "penalties_saved": 0,
           "bonus": 0,
-          "starts": 0
+          "starts": 1
         }
       },
       {
         "id": 266,
         "stats": {
-          "minutes": 0,
+          "minutes": 31,
           "goals_scored": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -4011,7 +4011,7 @@
       {
         "id": 268,
         "stats": {
-          "minutes": 0,
+          "minutes": 28,
           "goals_scored": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -4026,7 +4026,7 @@
       {
         "id": 269,
         "stats": {
-          "minutes": 0,
+          "minutes": 13,
           "goals_scored": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -4035,7 +4035,7 @@
           "own_goals": 0,
           "penalties_saved": 0,
           "bonus": 0,
-          "starts": 0
+          "starts": 1
         }
       },
       {
@@ -4056,16 +4056,16 @@
       {
         "id": 271,
         "stats": {
-          "minutes": 0,
+          "minutes": 90,
           "goals_scored": 0,
-          "assists": 0,
+          "assists": 1,
           "clean_sheets": 0,
-          "yellow_cards": 0,
+          "yellow_cards": 1,
           "red_cards": 0,
           "own_goals": 0,
           "penalties_saved": 0,
           "bonus": 0,
-          "starts": 0
+          "starts": 1
         }
       },
       {
@@ -6066,7 +6066,7 @@
       {
         "id": 405,
         "stats": {
-          "minutes": 0,
+          "minutes": 10,
           "goals_scored": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -6666,7 +6666,7 @@
       {
         "id": 445,
         "stats": {
-          "minutes": 0,
+          "minutes": 90,
           "goals_scored": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -6675,7 +6675,7 @@
           "own_goals": 0,
           "penalties_saved": 0,
           "bonus": 0,
-          "starts": 0
+          "starts": 1
         }
       },
       {
@@ -6711,22 +6711,22 @@
       {
         "id": 448,
         "stats": {
-          "minutes": 0,
+          "minutes": 90,
           "goals_scored": 0,
           "assists": 0,
           "clean_sheets": 0,
-          "yellow_cards": 0,
+          "yellow_cards": 1,
           "red_cards": 0,
           "own_goals": 0,
           "penalties_saved": 0,
           "bonus": 0,
-          "starts": 0
+          "starts": 1
         }
       },
       {
         "id": 449,
         "stats": {
-          "minutes": 0,
+          "minutes": 90,
           "goals_scored": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -6735,13 +6735,13 @@
           "own_goals": 0,
           "penalties_saved": 0,
           "bonus": 0,
-          "starts": 0
+          "starts": 1
         }
       },
       {
         "id": 450,
         "stats": {
-          "minutes": 0,
+          "minutes": 21,
           "goals_scored": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -6750,7 +6750,7 @@
           "own_goals": 0,
           "penalties_saved": 0,
           "bonus": 0,
-          "starts": 0
+          "starts": 1
         }
       },
       {
@@ -6771,7 +6771,7 @@
       {
         "id": 452,
         "stats": {
-          "minutes": 0,
+          "minutes": 45,
           "goals_scored": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -6779,14 +6779,14 @@
           "red_cards": 0,
           "own_goals": 0,
           "penalties_saved": 0,
-          "bonus": 0,
-          "starts": 0
+          "bonus": 1,
+          "starts": 1
         }
       },
       {
         "id": 453,
         "stats": {
-          "minutes": 0,
+          "minutes": 90,
           "goals_scored": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -6795,13 +6795,13 @@
           "own_goals": 0,
           "penalties_saved": 0,
           "bonus": 0,
-          "starts": 0
+          "starts": 1
         }
       },
       {
         "id": 454,
         "stats": {
-          "minutes": 0,
+          "minutes": 79,
           "goals_scored": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -6810,28 +6810,28 @@
           "own_goals": 0,
           "penalties_saved": 0,
           "bonus": 0,
-          "starts": 0
+          "starts": 1
         }
       },
       {
         "id": 455,
         "stats": {
-          "minutes": 0,
+          "minutes": 45,
           "goals_scored": 0,
           "assists": 0,
           "clean_sheets": 0,
-          "yellow_cards": 0,
+          "yellow_cards": 1,
           "red_cards": 0,
           "own_goals": 0,
           "penalties_saved": 0,
           "bonus": 0,
-          "starts": 0
+          "starts": 1
         }
       },
       {
         "id": 456,
         "stats": {
-          "minutes": 0,
+          "minutes": 79,
           "goals_scored": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -6840,13 +6840,13 @@
           "own_goals": 0,
           "penalties_saved": 0,
           "bonus": 0,
-          "starts": 0
+          "starts": 1
         }
       },
       {
         "id": 457,
         "stats": {
-          "minutes": 0,
+          "minutes": 10,
           "goals_scored": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -6861,7 +6861,7 @@
       {
         "id": 458,
         "stats": {
-          "minutes": 0,
+          "minutes": 27,
           "goals_scored": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -6876,7 +6876,7 @@
       {
         "id": 459,
         "stats": {
-          "minutes": 0,
+          "minutes": 90,
           "goals_scored": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -6885,13 +6885,13 @@
           "own_goals": 0,
           "penalties_saved": 0,
           "bonus": 0,
-          "starts": 0
+          "starts": 1
         }
       },
       {
         "id": 460,
         "stats": {
-          "minutes": 0,
+          "minutes": 62,
           "goals_scored": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -6900,7 +6900,7 @@
           "own_goals": 0,
           "penalties_saved": 0,
           "bonus": 0,
-          "starts": 0
+          "starts": 1
         }
       },
       {
@@ -6966,7 +6966,7 @@
       {
         "id": 465,
         "stats": {
-          "minutes": 0,
+          "minutes": 79,
           "goals_scored": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -6975,7 +6975,7 @@
           "own_goals": 0,
           "penalties_saved": 0,
           "bonus": 0,
-          "starts": 0
+          "starts": 1
         }
       },
       {
@@ -7431,7 +7431,7 @@
       {
         "id": 496,
         "stats": {
-          "minutes": 0,
+          "minutes": 45,
           "goals_scored": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -7440,7 +7440,7 @@
           "own_goals": 0,
           "penalties_saved": 0,
           "bonus": 0,
-          "starts": 0
+          "starts": 1
         }
       },
       {
@@ -7476,7 +7476,7 @@
       {
         "id": 499,
         "stats": {
-          "minutes": 0,
+          "minutes": 45,
           "goals_scored": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -7485,7 +7485,7 @@
           "own_goals": 0,
           "penalties_saved": 0,
           "bonus": 0,
-          "starts": 0
+          "starts": 1
         }
       },
       {
@@ -7506,37 +7506,37 @@
       {
         "id": 501,
         "stats": {
-          "minutes": 0,
+          "minutes": 90,
           "goals_scored": 0,
           "assists": 0,
-          "clean_sheets": 0,
-          "yellow_cards": 0,
+          "clean_sheets": 1,
+          "yellow_cards": 1,
           "red_cards": 0,
           "own_goals": 0,
           "penalties_saved": 0,
           "bonus": 0,
-          "starts": 0
+          "starts": 1
         }
       },
       {
         "id": 502,
         "stats": {
-          "minutes": 0,
+          "minutes": 45,
           "goals_scored": 0,
-          "assists": 0,
+          "assists": 1,
           "clean_sheets": 0,
           "yellow_cards": 0,
           "red_cards": 0,
           "own_goals": 0,
           "penalties_saved": 0,
-          "bonus": 0,
-          "starts": 0
+          "bonus": 2,
+          "starts": 1
         }
       },
       {
         "id": 503,
         "stats": {
-          "minutes": 0,
+          "minutes": 45,
           "goals_scored": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -7545,7 +7545,7 @@
           "own_goals": 0,
           "penalties_saved": 0,
           "bonus": 0,
-          "starts": 0
+          "starts": 1
         }
       },
       {
@@ -7671,16 +7671,16 @@
       {
         "id": 512,
         "stats": {
-          "minutes": 0,
-          "goals_scored": 0,
+          "minutes": 45,
+          "goals_scored": 1,
           "assists": 0,
           "clean_sheets": 0,
           "yellow_cards": 0,
           "red_cards": 0,
           "own_goals": 0,
           "penalties_saved": 0,
-          "bonus": 0,
-          "starts": 0
+          "bonus": 3,
+          "starts": 1
         }
       },
       {
@@ -7716,22 +7716,22 @@
       {
         "id": 515,
         "stats": {
-          "minutes": 0,
+          "minutes": 45,
           "goals_scored": 0,
           "assists": 0,
           "clean_sheets": 0,
-          "yellow_cards": 0,
+          "yellow_cards": 1,
           "red_cards": 0,
           "own_goals": 0,
           "penalties_saved": 0,
           "bonus": 0,
-          "starts": 0
+          "starts": 1
         }
       },
       {
         "id": 516,
         "stats": {
-          "minutes": 0,
+          "minutes": 45,
           "goals_scored": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -7740,7 +7740,7 @@
           "own_goals": 0,
           "penalties_saved": 0,
           "bonus": 0,
-          "starts": 0
+          "starts": 1
         }
       },
       {
@@ -7881,7 +7881,7 @@
       {
         "id": 526,
         "stats": {
-          "minutes": 0,
+          "minutes": 45,
           "goals_scored": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -7890,7 +7890,7 @@
           "own_goals": 0,
           "penalties_saved": 0,
           "bonus": 0,
-          "starts": 0
+          "starts": 1
         }
       },
       {
@@ -7926,16 +7926,16 @@
       {
         "id": 529,
         "stats": {
-          "minutes": 0,
+          "minutes": 90,
           "goals_scored": 0,
           "assists": 0,
-          "clean_sheets": 0,
+          "clean_sheets": 1,
           "yellow_cards": 0,
           "red_cards": 0,
           "own_goals": 0,
           "penalties_saved": 0,
-          "bonus": 0,
-          "starts": 0
+          "bonus": 2,
+          "starts": 1
         }
       },
       {
@@ -7986,31 +7986,31 @@
       {
         "id": 533,
         "stats": {
-          "minutes": 0,
+          "minutes": 90,
           "goals_scored": 0,
           "assists": 0,
-          "clean_sheets": 0,
-          "yellow_cards": 0,
+          "clean_sheets": 1,
+          "yellow_cards": 1,
           "red_cards": 0,
           "own_goals": 0,
           "penalties_saved": 0,
-          "bonus": 0,
-          "starts": 0
+          "bonus": 1,
+          "starts": 1
         }
       },
       {
         "id": 534,
         "stats": {
-          "minutes": 0,
-          "goals_scored": 0,
+          "minutes": 90,
+          "goals_scored": 1,
           "assists": 0,
-          "clean_sheets": 0,
-          "yellow_cards": 0,
+          "clean_sheets": 1,
+          "yellow_cards": 1,
           "red_cards": 0,
           "own_goals": 0,
           "penalties_saved": 0,
-          "bonus": 0,
-          "starts": 0
+          "bonus": 3,
+          "starts": 1
         }
       },
       {
@@ -8031,16 +8031,16 @@
       {
         "id": 536,
         "stats": {
-          "minutes": 0,
+          "minutes": 90,
           "goals_scored": 0,
           "assists": 0,
-          "clean_sheets": 0,
+          "clean_sheets": 1,
           "yellow_cards": 0,
           "red_cards": 0,
           "own_goals": 0,
           "penalties_saved": 0,
           "bonus": 0,
-          "starts": 0
+          "starts": 1
         }
       },
       {
@@ -8076,16 +8076,16 @@
       {
         "id": 539,
         "stats": {
-          "minutes": 0,
+          "minutes": 90,
           "goals_scored": 0,
           "assists": 0,
-          "clean_sheets": 0,
+          "clean_sheets": 1,
           "yellow_cards": 0,
           "red_cards": 0,
           "own_goals": 0,
           "penalties_saved": 0,
           "bonus": 0,
-          "starts": 0
+          "starts": 1
         }
       },
       {
@@ -8166,16 +8166,16 @@
       {
         "id": 545,
         "stats": {
-          "minutes": 0,
+          "minutes": 90,
           "goals_scored": 0,
           "assists": 0,
-          "clean_sheets": 0,
+          "clean_sheets": 1,
           "yellow_cards": 0,
           "red_cards": 0,
           "own_goals": 0,
           "penalties_saved": 0,
           "bonus": 0,
-          "starts": 0
+          "starts": 1
         }
       },
       {
@@ -8211,31 +8211,31 @@
       {
         "id": 548,
         "stats": {
-          "minutes": 0,
+          "minutes": 90,
           "goals_scored": 0,
           "assists": 0,
-          "clean_sheets": 0,
+          "clean_sheets": 1,
           "yellow_cards": 0,
           "red_cards": 0,
           "own_goals": 0,
           "penalties_saved": 0,
           "bonus": 0,
-          "starts": 0
+          "starts": 1
         }
       },
       {
         "id": 549,
         "stats": {
-          "minutes": 0,
+          "minutes": 62,
           "goals_scored": 0,
           "assists": 0,
-          "clean_sheets": 0,
+          "clean_sheets": 1,
           "yellow_cards": 0,
           "red_cards": 0,
           "own_goals": 0,
           "penalties_saved": 0,
           "bonus": 0,
-          "starts": 0
+          "starts": 1
         }
       },
       {
@@ -8256,7 +8256,7 @@
       {
         "id": 551,
         "stats": {
-          "minutes": 0,
+          "minutes": 27,
           "goals_scored": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -8286,16 +8286,16 @@
       {
         "id": 553,
         "stats": {
-          "minutes": 0,
+          "minutes": 80,
           "goals_scored": 0,
-          "assists": 0,
-          "clean_sheets": 0,
+          "assists": 1,
+          "clean_sheets": 1,
           "yellow_cards": 0,
           "red_cards": 0,
           "own_goals": 0,
           "penalties_saved": 0,
           "bonus": 0,
-          "starts": 0
+          "starts": 1
         }
       },
       {
@@ -8496,7 +8496,7 @@
       {
         "id": 567,
         "stats": {
-          "minutes": 0,
+          "minutes": 90,
           "goals_scored": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -8505,7 +8505,7 @@
           "own_goals": 0,
           "penalties_saved": 0,
           "bonus": 0,
-          "starts": 0
+          "starts": 1
         }
       },
       {
@@ -8541,7 +8541,7 @@
       {
         "id": 570,
         "stats": {
-          "minutes": 0,
+          "minutes": 58,
           "goals_scored": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -8550,7 +8550,7 @@
           "own_goals": 0,
           "penalties_saved": 0,
           "bonus": 0,
-          "starts": 0
+          "starts": 1
         }
       },
       {
@@ -8691,16 +8691,16 @@
       {
         "id": 580,
         "stats": {
-          "minutes": 0,
+          "minutes": 90,
           "goals_scored": 0,
-          "assists": 0,
+          "assists": 1,
           "clean_sheets": 0,
           "yellow_cards": 0,
           "red_cards": 0,
           "own_goals": 0,
           "penalties_saved": 0,
-          "bonus": 0,
-          "starts": 0
+          "bonus": 2,
+          "starts": 1
         }
       },
       {
@@ -8886,12 +8886,12 @@
       {
         "id": 593,
         "stats": {
-          "minutes": 0,
+          "minutes": 29,
           "goals_scored": 0,
           "assists": 0,
           "clean_sheets": 0,
           "yellow_cards": 0,
-          "red_cards": 0,
+          "red_cards": 1,
           "own_goals": 0,
           "penalties_saved": 0,
           "bonus": 0,
@@ -9006,7 +9006,7 @@
       {
         "id": 601,
         "stats": {
-          "minutes": 0,
+          "minutes": 45,
           "goals_scored": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -9015,7 +9015,7 @@
           "own_goals": 0,
           "penalties_saved": 0,
           "bonus": 0,
-          "starts": 0
+          "starts": 1
         }
       },
       {
@@ -9186,16 +9186,16 @@
       {
         "id": 613,
         "stats": {
-          "minutes": 0,
+          "minutes": 90,
           "goals_scored": 0,
           "assists": 0,
-          "clean_sheets": 0,
+          "clean_sheets": 1,
           "yellow_cards": 0,
           "red_cards": 0,
           "own_goals": 0,
           "penalties_saved": 0,
           "bonus": 0,
-          "starts": 0
+          "starts": 1
         }
       },
       {
@@ -9501,7 +9501,7 @@
       {
         "id": 634,
         "stats": {
-          "minutes": 0,
+          "minutes": 10,
           "goals_scored": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -9516,8 +9516,8 @@
       {
         "id": 635,
         "stats": {
-          "minutes": 0,
-          "goals_scored": 0,
+          "minutes": 29,
+          "goals_scored": 1,
           "assists": 0,
           "clean_sheets": 0,
           "yellow_cards": 0,
@@ -9525,7 +9525,7 @@
           "own_goals": 0,
           "penalties_saved": 0,
           "bonus": 0,
-          "starts": 0
+          "starts": 1
         }
       },
       {
@@ -9741,7 +9741,7 @@
       {
         "id": 650,
         "stats": {
-          "minutes": 0,
+          "minutes": 90,
           "goals_scored": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -9750,7 +9750,7 @@
           "own_goals": 0,
           "penalties_saved": 0,
           "bonus": 0,
-          "starts": 0
+          "starts": 1
         }
       },
       {
@@ -10011,7 +10011,7 @@
       {
         "id": 668,
         "stats": {
-          "minutes": 0,
+          "minutes": 9,
           "goals_scored": 0,
           "assists": 0,
           "clean_sheets": 0,
