@@ -1,6 +1,6 @@
 {
   "gw": 15,
-  "t": 1797105963853,
+  "t": 1797150797978,
   "data": {
     "elements": [
       {
@@ -2339,7 +2339,7 @@
           "red_cards": 0,
           "own_goals": 0,
           "penalties_saved": 0,
-          "bonus": 2,
+          "bonus": 1,
           "starts": 1
         }
       },
@@ -5999,7 +5999,7 @@
           "red_cards": 0,
           "own_goals": 0,
           "penalties_saved": 0,
-          "bonus": 1,
+          "bonus": 0,
           "starts": 1
         }
       },
@@ -7214,7 +7214,7 @@
           "red_cards": 0,
           "own_goals": 0,
           "penalties_saved": 0,
-          "bonus": 1,
+          "bonus": 3,
           "starts": 1
         }
       },
@@ -9501,7 +9501,7 @@
       {
         "id": 634,
         "stats": {
-          "minutes": 76,
+          "minutes": 75,
           "goals_scored": 2,
           "assists": 0,
           "clean_sheets": 1,
@@ -10175,6 +10175,51 @@
       },
       {
         "id": 679,
+        "stats": {
+          "minutes": 0,
+          "goals_scored": 0,
+          "assists": 0,
+          "clean_sheets": 0,
+          "yellow_cards": 0,
+          "red_cards": 0,
+          "own_goals": 0,
+          "penalties_saved": 0,
+          "bonus": 0,
+          "starts": 0
+        }
+      },
+      {
+        "id": 680,
+        "stats": {
+          "minutes": 0,
+          "goals_scored": 0,
+          "assists": 0,
+          "clean_sheets": 0,
+          "yellow_cards": 0,
+          "red_cards": 0,
+          "own_goals": 0,
+          "penalties_saved": 0,
+          "bonus": 0,
+          "starts": 0
+        }
+      },
+      {
+        "id": 681,
+        "stats": {
+          "minutes": 0,
+          "goals_scored": 0,
+          "assists": 0,
+          "clean_sheets": 0,
+          "yellow_cards": 0,
+          "red_cards": 0,
+          "own_goals": 0,
+          "penalties_saved": 0,
+          "bonus": 0,
+          "starts": 0
+        }
+      },
+      {
+        "id": 682,
         "stats": {
           "minutes": 0,
           "goals_scored": 0,
