@@ -747,13 +747,13 @@
       "now_cost": 62,
       "form": "2.0",
       "total_points": 70,
-      "selected_by_percent": "42.6",
+      "selected_by_percent": "42.5",
       "status": "a",
       "news": "",
       "news_added": "2026-11-21T19:00:05.753960Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 22163,
-      "transfers_out_event": 35946,
+      "transfers_in_event": 24547,
+      "transfers_out_event": 38206,
       "minutes": 1329
     },
     {
@@ -769,8 +769,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 42,
-      "transfers_out_event": 371,
+      "transfers_in_event": 43,
+      "transfers_out_event": 400,
       "minutes": 20
     },
     {
@@ -786,8 +786,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 29,
-      "transfers_out_event": 37,
+      "transfers_in_event": 30,
+      "transfers_out_event": 38,
       "minutes": 0
     },
     {
@@ -798,13 +798,13 @@
       "now_cost": 83,
       "form": "3.2",
       "total_points": 82,
-      "selected_by_percent": "29.6",
+      "selected_by_percent": "29.7",
       "status": "a",
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 69784,
-      "transfers_out_event": 20010,
+      "transfers_in_event": 75751,
+      "transfers_out_event": 21334,
       "minutes": 1350
     },
     {
@@ -820,8 +820,8 @@
       "news": "",
       "news_added": "2026-07-23T12:01:23.272929Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 8383,
-      "transfers_out_event": 12098,
+      "transfers_in_event": 8994,
+      "transfers_out_event": 12794,
       "minutes": 634
     },
     {
@@ -837,8 +837,8 @@
       "news": "",
       "news_added": "2026-07-23T12:01:23.289376Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 25064,
-      "transfers_out_event": 3353,
+      "transfers_in_event": 26796,
+      "transfers_out_event": 3606,
       "minutes": 180
     },
     {
@@ -854,8 +854,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 259,
-      "transfers_out_event": 612,
+      "transfers_in_event": 272,
+      "transfers_out_event": 655,
       "minutes": 501
     },
     {
@@ -871,8 +871,8 @@
       "news": "",
       "news_added": "2026-10-24T18:30:08.735545Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 26388,
-      "transfers_out_event": 53482,
+      "transfers_in_event": 28774,
+      "transfers_out_event": 56891,
       "minutes": 1032
     },
     {
@@ -888,8 +888,8 @@
       "news": "",
       "news_added": "2026-10-12T15:00:07.550884Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 325,
-      "transfers_out_event": 639,
+      "transfers_in_event": 355,
+      "transfers_out_event": 683,
       "minutes": 250
     },
     {
@@ -905,8 +905,8 @@
       "news": "",
       "news_added": "2026-09-20T19:30:08.247780Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 2870,
-      "transfers_out_event": 5555,
+      "transfers_in_event": 3110,
+      "transfers_out_event": 5951,
       "minutes": 682
     },
     {
@@ -922,8 +922,8 @@
       "news": "",
       "news_added": "2026-09-04T14:00:08.080310Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 132,
-      "transfers_out_event": 1037,
+      "transfers_in_event": 142,
+      "transfers_out_event": 1090,
       "minutes": 168
     },
     {
@@ -939,8 +939,8 @@
       "news": "Thigh injury - Expected back 27 Dec",
       "news_added": "2026-10-21T20:30:09.540957Z",
       "chance_of_playing_next_round": 0,
-      "transfers_in_event": 194,
-      "transfers_out_event": 4901,
+      "transfers_in_event": 201,
+      "transfers_out_event": 5274,
       "minutes": 596
     },
     {
@@ -956,8 +956,8 @@
       "news": "",
       "news_added": "2026-11-29T16:30:05.064448Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 13101,
-      "transfers_out_event": 24290,
+      "transfers_in_event": 14120,
+      "transfers_out_event": 25839,
       "minutes": 1121
     },
     {
@@ -973,8 +973,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 1658,
-      "transfers_out_event": 8057,
+      "transfers_in_event": 1789,
+      "transfers_out_event": 8504,
       "minutes": 519
     },
     {
@@ -985,13 +985,13 @@
       "now_cost": 66,
       "form": "5.0",
       "total_points": 75,
-      "selected_by_percent": "16.2",
+      "selected_by_percent": "16.4",
       "status": "a",
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 192048,
-      "transfers_out_event": 11804,
+      "transfers_in_event": 213226,
+      "transfers_out_event": 12299,
       "minutes": 1211
     },
     {
@@ -1007,8 +1007,8 @@
       "news": "",
       "news_added": "2026-10-28T00:00:08.492716Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 2283,
-      "transfers_out_event": 8719,
+      "transfers_in_event": 2515,
+      "transfers_out_event": 9241,
       "minutes": 815
     },
     {
@@ -1024,8 +1024,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 151,
-      "transfers_out_event": 562,
+      "transfers_in_event": 166,
+      "transfers_out_event": 597,
       "minutes": 366
     },
     {
@@ -1042,7 +1042,7 @@
       "news_added": "2026-09-04T12:34:46.738449Z",
       "chance_of_playing_next_round": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 19,
+      "transfers_out_event": 21,
       "minutes": 0
     },
     {
@@ -1058,8 +1058,8 @@
       "news": "Hamstring injury - 75% chance of playing",
       "news_added": "2026-11-16T19:00:05.154377Z",
       "chance_of_playing_next_round": 75,
-      "transfers_in_event": 9,
-      "transfers_out_event": 335,
+      "transfers_in_event": 11,
+      "transfers_out_event": 359,
       "minutes": 100
     },
     {
@@ -1075,8 +1075,8 @@
       "news": "",
       "news_added": "2026-10-27T22:30:09.534466Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 139,
-      "transfers_out_event": 128,
+      "transfers_in_event": 149,
+      "transfers_out_event": 135,
       "minutes": 67
     },
     {
@@ -1143,8 +1143,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 1885,
-      "transfers_out_event": 3414,
+      "transfers_in_event": 2013,
+      "transfers_out_event": 3672,
       "minutes": 334
     },
     {
@@ -1160,8 +1160,8 @@
       "news": "",
       "news_added": "2026-09-24T22:00:09.120308Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 30633,
-      "transfers_out_event": 10706,
+      "transfers_in_event": 33415,
+      "transfers_out_event": 11499,
       "minutes": 1057
     },
     {
@@ -1178,7 +1178,7 @@
       "news_added": "2026-09-02T16:00:28.475184Z",
       "chance_of_playing_next_round": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 45,
+      "transfers_out_event": 46,
       "minutes": 0
     },
     {
@@ -1189,13 +1189,13 @@
       "now_cost": 46,
       "form": "1.0",
       "total_points": 62,
-      "selected_by_percent": "18.7",
+      "selected_by_percent": "18.6",
       "status": "a",
       "news": "",
       "news_added": "2026-11-05T20:30:09.025008Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 6828,
-      "transfers_out_event": 209744,
+      "transfers_in_event": 7352,
+      "transfers_out_event": 220232,
       "minutes": 1001
     },
     {
@@ -1211,8 +1211,8 @@
       "news": "",
       "news_added": "2026-09-04T14:00:08.328779Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 2452,
-      "transfers_out_event": 2677,
+      "transfers_in_event": 2654,
+      "transfers_out_event": 2837,
       "minutes": 774
     },
     {
@@ -1228,8 +1228,8 @@
       "news": "",
       "news_added": "2026-10-02T15:00:11.091226Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 4770,
-      "transfers_out_event": 2559,
+      "transfers_in_event": 5219,
+      "transfers_out_event": 2767,
       "minutes": 682
     },
     {
@@ -1245,8 +1245,8 @@
       "news": "",
       "news_added": "2026-09-17T07:30:09.058151Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 48,
-      "transfers_out_event": 116,
+      "transfers_in_event": 51,
+      "transfers_out_event": 121,
       "minutes": 90
     },
     {
@@ -1263,7 +1263,7 @@
       "news_added": "2026-08-10T14:03:30.089007Z",
       "chance_of_playing_next_round": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 21,
+      "transfers_out_event": 23,
       "minutes": 0
     },
     {
@@ -1279,8 +1279,8 @@
       "news": "",
       "news_added": "2026-11-15T10:30:05.648897Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 1139,
-      "transfers_out_event": 6257,
+      "transfers_in_event": 1220,
+      "transfers_out_event": 6751,
       "minutes": 846
     },
     {
@@ -1296,8 +1296,8 @@
       "news": "",
       "news_added": "2026-12-06T10:00:05.141137Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 339,
-      "transfers_out_event": 409,
+      "transfers_in_event": 360,
+      "transfers_out_event": 440,
       "minutes": 515
     },
     {
@@ -1313,8 +1313,8 @@
       "news": "",
       "news_added": "2026-09-12T18:00:08.712707Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 303,
-      "transfers_out_event": 2363,
+      "transfers_in_event": 318,
+      "transfers_out_event": 2568,
       "minutes": 845
     },
     {
@@ -1330,8 +1330,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 28,
-      "transfers_out_event": 84,
+      "transfers_in_event": 34,
+      "transfers_out_event": 90,
       "minutes": 16
     },
     {
@@ -1347,8 +1347,8 @@
       "news": "",
       "news_added": "2026-09-12T18:00:08.729468Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 1300,
-      "transfers_out_event": 1450,
+      "transfers_in_event": 1410,
+      "transfers_out_event": 1592,
       "minutes": 1055
     },
     {
@@ -1364,8 +1364,8 @@
       "news": "Hamstring injury - 75% chance of playing",
       "news_added": "2026-12-13T18:00:05.153898Z",
       "chance_of_playing_next_round": 75,
-      "transfers_in_event": 332,
-      "transfers_out_event": 6195,
+      "transfers_in_event": 339,
+      "transfers_out_event": 6752,
       "minutes": 1226
     },
     {
@@ -1382,7 +1382,7 @@
       "news_added": "2026-10-21T13:24:48.628998Z",
       "chance_of_playing_next_round": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 1518,
+      "transfers_out_event": 1612,
       "minutes": 0
     },
     {
@@ -1399,7 +1399,7 @@
       "news_added": "2026-08-19T13:56:46.385411Z",
       "chance_of_playing_next_round": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 76,
+      "transfers_out_event": 78,
       "minutes": 0
     },
     {
@@ -1415,8 +1415,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 731,
-      "transfers_out_event": 2656,
+      "transfers_in_event": 768,
+      "transfers_out_event": 2819,
       "minutes": 811
     },
     {
@@ -1444,13 +1444,13 @@
       "now_cost": 54,
       "form": "2.4",
       "total_points": 56,
-      "selected_by_percent": "3.8",
+      "selected_by_percent": "3.7",
       "status": "a",
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 4183,
-      "transfers_out_event": 21180,
+      "transfers_in_event": 4483,
+      "transfers_out_event": 22866,
       "minutes": 1154
     },
     {
@@ -1466,8 +1466,8 @@
       "news": "",
       "news_added": "2026-10-16T17:30:09.276181Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 117,
-      "transfers_out_event": 425,
+      "transfers_in_event": 119,
+      "transfers_out_event": 452,
       "minutes": 425
     },
     {
@@ -1483,8 +1483,8 @@
       "news": "",
       "news_added": "2026-07-23T12:01:23.337269Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 319,
-      "transfers_out_event": 1253,
+      "transfers_in_event": 334,
+      "transfers_out_event": 1333,
       "minutes": 1196
     },
     {
@@ -1501,7 +1501,7 @@
       "news_added": "2026-07-23T12:01:23.352497Z",
       "chance_of_playing_next_round": 0,
       "transfers_in_event": 14,
-      "transfers_out_event": 13,
+      "transfers_out_event": 14,
       "minutes": 0
     },
     {
@@ -1534,8 +1534,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 118,
-      "transfers_out_event": 648,
+      "transfers_in_event": 132,
+      "transfers_out_event": 704,
       "minutes": 0
     },
     {
@@ -1551,8 +1551,8 @@
       "news": "",
       "news_added": "2026-10-10T18:00:10.386738Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 2656,
-      "transfers_out_event": 1737,
+      "transfers_in_event": 2834,
+      "transfers_out_event": 1846,
       "minutes": 316
     },
     {
@@ -1568,8 +1568,8 @@
       "news": "",
       "news_added": "2026-09-19T11:30:09.355376Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 21242,
-      "transfers_out_event": 8009,
+      "transfers_in_event": 22527,
+      "transfers_out_event": 8469,
       "minutes": 591
     },
     {
@@ -1585,8 +1585,8 @@
       "news": "",
       "news_added": "2026-11-12T13:00:05.872260Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 25993,
-      "transfers_out_event": 44266,
+      "transfers_in_event": 27602,
+      "transfers_out_event": 47817,
       "minutes": 794
     },
     {
@@ -1602,8 +1602,8 @@
       "news": "",
       "news_added": "2026-09-16T19:30:08.742410Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 987,
-      "transfers_out_event": 1080,
+      "transfers_in_event": 1056,
+      "transfers_out_event": 1160,
       "minutes": 694
     },
     {
@@ -1620,7 +1620,7 @@
       "news_added": "2026-09-01T13:15:16.698799Z",
       "chance_of_playing_next_round": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 545,
+      "transfers_out_event": 592,
       "minutes": 0
     },
     {
@@ -1636,8 +1636,8 @@
       "news": "",
       "news_added": "2026-08-15T16:00:07.558543Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 253,
-      "transfers_out_event": 490,
+      "transfers_in_event": 268,
+      "transfers_out_event": 516,
       "minutes": 71
     },
     {
@@ -1654,7 +1654,7 @@
       "news_added": "2026-12-13T19:00:06.022981Z",
       "chance_of_playing_next_round": 0,
       "transfers_in_event": 63,
-      "transfers_out_event": 521,
+      "transfers_out_event": 553,
       "minutes": 34
     },
     {
@@ -1670,8 +1670,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 147868,
-      "transfers_out_event": 148840,
+      "transfers_in_event": 156777,
+      "transfers_out_event": 157413,
       "minutes": 1098
     },
     {
@@ -1687,8 +1687,8 @@
       "news": "",
       "news_added": "2026-08-15T16:00:07.974271Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 780,
-      "transfers_out_event": 3721,
+      "transfers_in_event": 815,
+      "transfers_out_event": 3923,
       "minutes": 82
     },
     {
@@ -1704,8 +1704,8 @@
       "news": "",
       "news_added": "2026-10-10T18:00:10.750593Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 47,
-      "transfers_out_event": 30,
+      "transfers_in_event": 48,
+      "transfers_out_event": 33,
       "minutes": 158
     },
     {
@@ -1721,8 +1721,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 2274,
-      "transfers_out_event": 19476,
+      "transfers_in_event": 2456,
+      "transfers_out_event": 20995,
       "minutes": 1260
     },
     {
@@ -1738,8 +1738,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 71,
-      "transfers_out_event": 164,
+      "transfers_in_event": 80,
+      "transfers_out_event": 174,
       "minutes": 0
     },
     {
@@ -1756,7 +1756,7 @@
       "news_added": "2026-09-04T12:35:39.820426Z",
       "chance_of_playing_next_round": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 37,
+      "transfers_out_event": 42,
       "minutes": 0
     },
     {
@@ -1772,8 +1772,8 @@
       "news": "",
       "news_added": "2026-10-17T19:30:10.120990Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 407,
-      "transfers_out_event": 842,
+      "transfers_in_event": 431,
+      "transfers_out_event": 908,
       "minutes": 363
     },
     {
@@ -1789,8 +1789,8 @@
       "news": "Unspecified injury - 75% chance of playing",
       "news_added": "2026-12-13T17:00:05.801147Z",
       "chance_of_playing_next_round": 75,
-      "transfers_in_event": 200,
-      "transfers_out_event": 766,
+      "transfers_in_event": 204,
+      "transfers_out_event": 819,
       "minutes": 304
     },
     {
@@ -1806,8 +1806,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 394,
-      "transfers_out_event": 126,
+      "transfers_in_event": 422,
+      "transfers_out_event": 140,
       "minutes": 472
     },
     {
@@ -1823,8 +1823,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 1367,
-      "transfers_out_event": 1191,
+      "transfers_in_event": 1446,
+      "transfers_out_event": 1284,
       "minutes": 320
     },
     {
@@ -1840,8 +1840,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 265,
-      "transfers_out_event": 614,
+      "transfers_in_event": 291,
+      "transfers_out_event": 670,
       "minutes": 0
     },
     {
@@ -1857,8 +1857,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 91,
-      "transfers_out_event": 59,
+      "transfers_in_event": 97,
+      "transfers_out_event": 64,
       "minutes": 0
     },
     {
@@ -1874,8 +1874,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 12973,
-      "transfers_out_event": 3636,
+      "transfers_in_event": 14226,
+      "transfers_out_event": 3983,
       "minutes": 1350
     },
     {
@@ -1891,8 +1891,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 645,
-      "transfers_out_event": 4444,
+      "transfers_in_event": 691,
+      "transfers_out_event": 4814,
       "minutes": 0
     },
     {
@@ -1909,7 +1909,7 @@
       "news_added": "2026-08-27T14:53:48.692835Z",
       "chance_of_playing_next_round": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 129,
+      "transfers_out_event": 133,
       "minutes": 0
     },
     {
@@ -1920,13 +1920,13 @@
       "now_cost": 59,
       "form": "7.0",
       "total_points": 77,
-      "selected_by_percent": "11.1",
+      "selected_by_percent": "11.2",
       "status": "a",
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 167996,
-      "transfers_out_event": 4787,
+      "transfers_in_event": 183136,
+      "transfers_out_event": 5144,
       "minutes": 1350
     },
     {
@@ -1942,8 +1942,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 6684,
-      "transfers_out_event": 5613,
+      "transfers_in_event": 7374,
+      "transfers_out_event": 6033,
       "minutes": 1343
     },
     {
@@ -1959,8 +1959,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 199,
-      "transfers_out_event": 262,
+      "transfers_in_event": 221,
+      "transfers_out_event": 280,
       "minutes": 33
     },
     {
@@ -1976,8 +1976,8 @@
       "news": "",
       "news_added": "2026-08-06T10:00:10.456051Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 83,
-      "transfers_out_event": 36,
+      "transfers_in_event": 90,
+      "transfers_out_event": 38,
       "minutes": 0
     },
     {
@@ -1993,8 +1993,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 1992,
-      "transfers_out_event": 499,
+      "transfers_in_event": 2192,
+      "transfers_out_event": 539,
       "minutes": 1232
     },
     {
@@ -2010,8 +2010,8 @@
       "news": "Thigh injury - Unknown return date",
       "news_added": "2026-08-09T08:00:05.645826Z",
       "chance_of_playing_next_round": 0,
-      "transfers_in_event": 17,
-      "transfers_out_event": 19,
+      "transfers_in_event": 18,
+      "transfers_out_event": 20,
       "minutes": 0
     },
     {
@@ -2027,8 +2027,8 @@
       "news": "",
       "news_added": "2026-08-15T16:30:07.021055Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 210,
-      "transfers_out_event": 414,
+      "transfers_in_event": 215,
+      "transfers_out_event": 439,
       "minutes": 6
     },
     {
@@ -2044,8 +2044,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 4009,
-      "transfers_out_event": 5172,
+      "transfers_in_event": 4396,
+      "transfers_out_event": 5539,
       "minutes": 1260
     },
     {
@@ -2056,13 +2056,13 @@
       "now_cost": 69,
       "form": "4.6",
       "total_points": 81,
-      "selected_by_percent": "36.9",
+      "selected_by_percent": "37.0",
       "status": "a",
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 90519,
-      "transfers_out_event": 48296,
+      "transfers_in_event": 98598,
+      "transfers_out_event": 50918,
       "minutes": 1194
     },
     {
@@ -2078,8 +2078,8 @@
       "news": "",
       "news_added": "2026-10-05T09:30:09.910752Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 2785,
-      "transfers_out_event": 2131,
+      "transfers_in_event": 3024,
+      "transfers_out_event": 2294,
       "minutes": 716
     },
     {
@@ -2090,13 +2090,13 @@
       "now_cost": 59,
       "form": "3.8",
       "total_points": 50,
-      "selected_by_percent": "1.2",
+      "selected_by_percent": "1.3",
       "status": "a",
       "news": "",
       "news_added": "2026-11-29T16:30:05.093527Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 14986,
-      "transfers_out_event": 1973,
+      "transfers_in_event": 16270,
+      "transfers_out_event": 2145,
       "minutes": 769
     },
     {
@@ -2112,8 +2112,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 104,
-      "transfers_out_event": 261,
+      "transfers_in_event": 111,
+      "transfers_out_event": 282,
       "minutes": 425
     },
     {
@@ -2129,8 +2129,8 @@
       "news": "",
       "news_added": "2026-11-27T15:30:06.231137Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 86,
-      "transfers_out_event": 78,
+      "transfers_in_event": 93,
+      "transfers_out_event": 80,
       "minutes": 105
     },
     {
@@ -2146,8 +2146,8 @@
       "news": "",
       "news_added": "2026-08-15T16:30:07.029928Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 773,
-      "transfers_out_event": 536,
+      "transfers_in_event": 844,
+      "transfers_out_event": 572,
       "minutes": 1127
     },
     {
@@ -2163,8 +2163,8 @@
       "news": "",
       "news_added": "2026-08-15T16:30:07.037929Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 88,
-      "transfers_out_event": 96,
+      "transfers_in_event": 96,
+      "transfers_out_event": 102,
       "minutes": 162
     },
     {
@@ -2180,8 +2180,8 @@
       "news": "",
       "news_added": "2026-07-24T17:30:10.035483Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 94,
-      "transfers_out_event": 237,
+      "transfers_in_event": 97,
+      "transfers_out_event": 248,
       "minutes": 614
     },
     {
@@ -2197,7 +2197,7 @@
       "news": "Hamstring injury - Unknown return date",
       "news_added": "2026-10-23T11:30:09.133819Z",
       "chance_of_playing_next_round": 0,
-      "transfers_in_event": 4,
+      "transfers_in_event": 5,
       "transfers_out_event": 8,
       "minutes": 17
     },
@@ -2214,8 +2214,8 @@
       "news": "",
       "news_added": "2026-08-15T16:00:07.590566Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 162,
-      "transfers_out_event": 182,
+      "transfers_in_event": 170,
+      "transfers_out_event": 189,
       "minutes": 120
     },
     {
@@ -2231,8 +2231,8 @@
       "news": "",
       "news_added": "2026-11-26T21:00:05.979236Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 6397,
-      "transfers_out_event": 4565,
+      "transfers_in_event": 6823,
+      "transfers_out_event": 4854,
       "minutes": 241
     },
     {
@@ -2243,13 +2243,13 @@
       "now_cost": 67,
       "form": "3.8",
       "total_points": 80,
-      "selected_by_percent": "31.3",
+      "selected_by_percent": "31.4",
       "status": "a",
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 144718,
-      "transfers_out_event": 58188,
+      "transfers_in_event": 156596,
+      "transfers_out_event": 61343,
       "minutes": 1250
     },
     {
@@ -2282,8 +2282,8 @@
       "news": "",
       "news_added": "2026-08-15T16:30:07.054142Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 642,
-      "transfers_out_event": 588,
+      "transfers_in_event": 689,
+      "transfers_out_event": 625,
       "minutes": 74
     },
     {
@@ -2299,8 +2299,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 28940,
-      "transfers_out_event": 5506,
+      "transfers_in_event": 32609,
+      "transfers_out_event": 5970,
       "minutes": 1350
     },
     {
@@ -2317,7 +2317,7 @@
       "news_added": "2026-11-05T21:30:08.441541Z",
       "chance_of_playing_next_round": 0,
       "transfers_in_event": 3,
-      "transfers_out_event": 146,
+      "transfers_out_event": 155,
       "minutes": 18
     },
     {
@@ -2333,8 +2333,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 156,
-      "transfers_out_event": 213,
+      "transfers_in_event": 165,
+      "transfers_out_event": 229,
       "minutes": 31
     },
     {
@@ -2350,8 +2350,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 133,
-      "transfers_out_event": 108,
+      "transfers_in_event": 152,
+      "transfers_out_event": 118,
       "minutes": 0
     },
     {
@@ -2367,8 +2367,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 32325,
-      "transfers_out_event": 3137,
+      "transfers_in_event": 34695,
+      "transfers_out_event": 3558,
       "minutes": 1350
     },
     {
@@ -2384,8 +2384,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 69,
-      "transfers_out_event": 109,
+      "transfers_in_event": 73,
+      "transfers_out_event": 115,
       "minutes": 0
     },
     {
@@ -2401,8 +2401,8 @@
       "news": "Knee injury - Expected back 19 Dec",
       "news_added": "2026-11-16T19:00:05.204970Z",
       "chance_of_playing_next_round": 0,
-      "transfers_in_event": 53,
-      "transfers_out_event": 940,
+      "transfers_in_event": 55,
+      "transfers_out_event": 1005,
       "minutes": 241
     },
     {
@@ -2418,8 +2418,8 @@
       "news": "",
       "news_added": "2026-08-15T15:30:06.416627Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 10982,
-      "transfers_out_event": 818,
+      "transfers_in_event": 11867,
+      "transfers_out_event": 947,
       "minutes": 768
     },
     {
@@ -2435,8 +2435,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 81042,
-      "transfers_out_event": 3890,
+      "transfers_in_event": 85592,
+      "transfers_out_event": 4305,
       "minutes": 1155
     },
     {
@@ -2452,8 +2452,8 @@
       "news": "Illness - 75% chance of playing",
       "news_added": "2026-12-12T14:30:05.953302Z",
       "chance_of_playing_next_round": 75,
-      "transfers_in_event": 7598,
-      "transfers_out_event": 41966,
+      "transfers_in_event": 8050,
+      "transfers_out_event": 45135,
       "minutes": 1260
     },
     {
@@ -2464,13 +2464,13 @@
       "now_cost": 45,
       "form": "5.0",
       "total_points": 59,
-      "selected_by_percent": "6.7",
+      "selected_by_percent": "6.8",
       "status": "a",
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 38849,
-      "transfers_out_event": 4656,
+      "transfers_in_event": 41709,
+      "transfers_out_event": 5150,
       "minutes": 1191
     },
     {
@@ -2487,7 +2487,7 @@
       "news_added": "2026-10-27T16:30:09.444144Z",
       "chance_of_playing_next_round": 0,
       "transfers_in_event": 9,
-      "transfers_out_event": 141,
+      "transfers_out_event": 151,
       "minutes": 2
     },
     {
@@ -2504,7 +2504,7 @@
       "news_added": "2026-11-17T11:00:05.107723Z",
       "chance_of_playing_next_round": 0,
       "transfers_in_event": 9,
-      "transfers_out_event": 103,
+      "transfers_out_event": 108,
       "minutes": 350
     },
     {
@@ -2520,8 +2520,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 27,
-      "transfers_out_event": 24,
+      "transfers_in_event": 30,
+      "transfers_out_event": 26,
       "minutes": 0
     },
     {
@@ -2538,7 +2538,7 @@
       "news_added": "2026-12-11T15:00:06.153300Z",
       "chance_of_playing_next_round": 0,
       "transfers_in_event": 10,
-      "transfers_out_event": 1427,
+      "transfers_out_event": 1534,
       "minutes": 298
     },
     {
@@ -2549,13 +2549,13 @@
       "now_cost": 58,
       "form": "2.0",
       "total_points": 56,
-      "selected_by_percent": "7.4",
+      "selected_by_percent": "7.3",
       "status": "a",
       "news": "",
       "news_added": "2026-10-10T16:30:08.848962Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 4815,
-      "transfers_out_event": 68588,
+      "transfers_in_event": 5100,
+      "transfers_out_event": 72125,
       "minutes": 980
     },
     {
@@ -2571,8 +2571,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 48306,
-      "transfers_out_event": 3807,
+      "transfers_in_event": 51343,
+      "transfers_out_event": 4240,
       "minutes": 831
     },
     {
@@ -2588,8 +2588,8 @@
       "news": "",
       "news_added": "2026-10-03T19:30:08.141728Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 1303,
-      "transfers_out_event": 626,
+      "transfers_in_event": 1410,
+      "transfers_out_event": 697,
       "minutes": 771
     },
     {
@@ -2605,8 +2605,8 @@
       "news": "",
       "news_added": "2026-08-30T12:30:08.176795Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 81,
-      "transfers_out_event": 102,
+      "transfers_in_event": 92,
+      "transfers_out_event": 110,
       "minutes": 418
     },
     {
@@ -2622,8 +2622,8 @@
       "news": "",
       "news_added": "2026-10-17T16:30:09.272910Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 2165,
-      "transfers_out_event": 3572,
+      "transfers_in_event": 2309,
+      "transfers_out_event": 3823,
       "minutes": 1240
     },
     {
@@ -2639,7 +2639,7 @@
       "news": "",
       "news_added": "2026-07-23T12:01:23.384798Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 14,
+      "transfers_in_event": 15,
       "transfers_out_event": 11,
       "minutes": 0
     },
@@ -2656,8 +2656,8 @@
       "news": "",
       "news_added": "2026-10-30T14:30:09.456391Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 66,
-      "transfers_out_event": 60,
+      "transfers_in_event": 69,
+      "transfers_out_event": 65,
       "minutes": 25
     },
     {
@@ -2668,13 +2668,13 @@
       "now_cost": 46,
       "form": "1.6",
       "total_points": 24,
-      "selected_by_percent": "0.4",
+      "selected_by_percent": "0.3",
       "status": "d",
       "news": "Concussion - 75% chance of playing",
       "news_added": "2026-12-12T17:30:05.296008Z",
       "chance_of_playing_next_round": 75,
-      "transfers_in_event": 111,
-      "transfers_out_event": 912,
+      "transfers_in_event": 116,
+      "transfers_out_event": 998,
       "minutes": 545
     },
     {
@@ -2707,8 +2707,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 11076,
-      "transfers_out_event": 710,
+      "transfers_in_event": 11762,
+      "transfers_out_event": 781,
       "minutes": 873
     },
     {
@@ -2724,8 +2724,8 @@
       "news": "",
       "news_added": "2026-11-08T14:30:09.097484Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 36764,
-      "transfers_out_event": 14412,
+      "transfers_in_event": 39994,
+      "transfers_out_event": 15684,
       "minutes": 1004
     },
     {
@@ -2741,8 +2741,8 @@
       "news": "Foot injury - 25% chance of playing",
       "news_added": "2026-09-14T14:00:09.985723Z",
       "chance_of_playing_next_round": 25,
-      "transfers_in_event": 35,
-      "transfers_out_event": 800,
+      "transfers_in_event": 39,
+      "transfers_out_event": 853,
       "minutes": 0
     },
     {
@@ -2758,8 +2758,8 @@
       "news": "Ankle injury - Expected back 19 Dec",
       "news_added": "2026-11-28T16:30:05.448452Z",
       "chance_of_playing_next_round": 0,
-      "transfers_in_event": 35,
-      "transfers_out_event": 759,
+      "transfers_in_event": 37,
+      "transfers_out_event": 794,
       "minutes": 199
     },
     {
@@ -2775,8 +2775,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 1274,
-      "transfers_out_event": 5569,
+      "transfers_in_event": 1385,
+      "transfers_out_event": 6049,
       "minutes": 931
     },
     {
@@ -2792,8 +2792,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 252,
-      "transfers_out_event": 254,
+      "transfers_in_event": 270,
+      "transfers_out_event": 267,
       "minutes": 252
     },
     {
@@ -2809,8 +2809,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 88,
-      "transfers_out_event": 86,
+      "transfers_in_event": 100,
+      "transfers_out_event": 93,
       "minutes": 0
     },
     {
@@ -2826,8 +2826,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 70,
-      "transfers_out_event": 65,
+      "transfers_in_event": 78,
+      "transfers_out_event": 69,
       "minutes": 0
     },
     {
@@ -2843,8 +2843,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 105,
-      "transfers_out_event": 200,
+      "transfers_in_event": 118,
+      "transfers_out_event": 223,
       "minutes": 0
     },
     {
@@ -2860,8 +2860,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 53882,
-      "transfers_out_event": 12618,
+      "transfers_in_event": 57737,
+      "transfers_out_event": 13885,
       "minutes": 1350
     },
     {
@@ -2877,8 +2877,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 2628,
-      "transfers_out_event": 5232,
+      "transfers_in_event": 2810,
+      "transfers_out_event": 5653,
       "minutes": 0
     },
     {
@@ -2894,8 +2894,8 @@
       "news": "",
       "news_added": "2026-10-25T17:30:09.883815Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 4315,
-      "transfers_out_event": 1398,
+      "transfers_in_event": 4674,
+      "transfers_out_event": 1525,
       "minutes": 829
     },
     {
@@ -2911,8 +2911,8 @@
       "news": "",
       "news_added": "2026-11-29T15:30:05.876023Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 1218,
-      "transfers_out_event": 1127,
+      "transfers_in_event": 1320,
+      "transfers_out_event": 1208,
       "minutes": 973
     },
     {
@@ -2923,13 +2923,13 @@
       "now_cost": 57,
       "form": "3.2",
       "total_points": 91,
-      "selected_by_percent": "53.4",
+      "selected_by_percent": "53.5",
       "status": "a",
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 61223,
-      "transfers_out_event": 15043,
+      "transfers_in_event": 66679,
+      "transfers_out_event": 16065,
       "minutes": 1228
     },
     {
@@ -2946,7 +2946,7 @@
       "news_added": "2026-11-29T14:30:05.705898Z",
       "chance_of_playing_next_round": 0,
       "transfers_in_event": 38,
-      "transfers_out_event": 6290,
+      "transfers_out_event": 6690,
       "minutes": 839
     },
     {
@@ -2962,8 +2962,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 25,
-      "transfers_out_event": 29,
+      "transfers_in_event": 26,
+      "transfers_out_event": 32,
       "minutes": 0
     },
     {
@@ -2996,8 +2996,8 @@
       "news": "",
       "news_added": "2026-11-22T16:00:06.170652Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 249,
-      "transfers_out_event": 208,
+      "transfers_in_event": 268,
+      "transfers_out_event": 223,
       "minutes": 632
     },
     {
@@ -3013,8 +3013,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 187,
-      "transfers_out_event": 145,
+      "transfers_in_event": 200,
+      "transfers_out_event": 157,
       "minutes": 96
     },
     {
@@ -3030,8 +3030,8 @@
       "news": "Hamstring injury - Unknown return date",
       "news_added": "2026-07-24T18:30:10.661894Z",
       "chance_of_playing_next_round": 0,
-      "transfers_in_event": 22,
-      "transfers_out_event": 46,
+      "transfers_in_event": 25,
+      "transfers_out_event": 47,
       "minutes": 0
     },
     {
@@ -3047,8 +3047,8 @@
       "news": "",
       "news_added": "2026-08-14T18:00:06.418033Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 210,
-      "transfers_out_event": 184,
+      "transfers_in_event": 226,
+      "transfers_out_event": 200,
       "minutes": 76
     },
     {
@@ -3064,8 +3064,8 @@
       "news": "",
       "news_added": "2026-08-27T19:30:07.780933Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 1506,
-      "transfers_out_event": 717,
+      "transfers_in_event": 1684,
+      "transfers_out_event": 774,
       "minutes": 342
     },
     {
@@ -3081,8 +3081,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 93643,
-      "transfers_out_event": 13990,
+      "transfers_in_event": 101413,
+      "transfers_out_event": 14589,
       "minutes": 1330
     },
     {
@@ -3098,8 +3098,8 @@
       "news": "",
       "news_added": "2026-08-26T16:00:07.608056Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 592,
-      "transfers_out_event": 957,
+      "transfers_in_event": 624,
+      "transfers_out_event": 1017,
       "minutes": 432
     },
     {
@@ -3115,8 +3115,8 @@
       "news": "",
       "news_added": "2026-11-27T16:00:05.751888Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 65,
-      "transfers_out_event": 72,
+      "transfers_in_event": 77,
+      "transfers_out_event": 74,
       "minutes": 10
     },
     {
@@ -3132,8 +3132,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 30486,
-      "transfers_out_event": 5309,
+      "transfers_in_event": 32981,
+      "transfers_out_event": 5676,
       "minutes": 1265
     },
     {
@@ -3150,7 +3150,7 @@
       "news_added": "2026-08-10T14:03:07.561436Z",
       "chance_of_playing_next_round": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 0,
+      "transfers_out_event": 1,
       "minutes": 0
     },
     {
@@ -3166,8 +3166,8 @@
       "news": "",
       "news_added": "2026-08-30T18:00:07.935334Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 1801,
-      "transfers_out_event": 12854,
+      "transfers_in_event": 1919,
+      "transfers_out_event": 13564,
       "minutes": 1014
     },
     {
@@ -3183,8 +3183,8 @@
       "news": "",
       "news_added": "2026-11-29T18:30:05.336382Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 199,
-      "transfers_out_event": 80,
+      "transfers_in_event": 215,
+      "transfers_out_event": 86,
       "minutes": 349
     },
     {
@@ -3201,7 +3201,7 @@
       "news_added": "2026-08-17T13:53:19.019938Z",
       "chance_of_playing_next_round": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 22,
+      "transfers_out_event": 25,
       "minutes": 0
     },
     {
@@ -3234,8 +3234,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 86,
-      "transfers_out_event": 320,
+      "transfers_in_event": 93,
+      "transfers_out_event": 337,
       "minutes": 0
     },
     {
@@ -3252,7 +3252,7 @@
       "news_added": "2026-09-10T13:00:08.617941Z",
       "chance_of_playing_next_round": 0,
       "transfers_in_event": 3,
-      "transfers_out_event": 23,
+      "transfers_out_event": 25,
       "minutes": 12
     },
     {
@@ -3268,8 +3268,8 @@
       "news": "Lack of match fitness - 50% chance of playing",
       "news_added": "2026-07-23T12:01:23.432796Z",
       "chance_of_playing_next_round": 50,
-      "transfers_in_event": 8,
-      "transfers_out_event": 17,
+      "transfers_in_event": 9,
+      "transfers_out_event": 18,
       "minutes": 0
     },
     {
@@ -3285,8 +3285,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 17703,
-      "transfers_out_event": 15244,
+      "transfers_in_event": 19262,
+      "transfers_out_event": 16138,
       "minutes": 915
     },
     {
@@ -3303,7 +3303,7 @@
       "news_added": "2026-07-23T12:01:23.448357Z",
       "chance_of_playing_next_round": 0,
       "transfers_in_event": 23,
-      "transfers_out_event": 41,
+      "transfers_out_event": 43,
       "minutes": 0
     },
     {
@@ -3319,8 +3319,8 @@
       "news": "",
       "news_added": "2026-10-16T17:30:09.428175Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 953,
-      "transfers_out_event": 153,
+      "transfers_in_event": 1018,
+      "transfers_out_event": 166,
       "minutes": 470
     },
     {
@@ -3331,13 +3331,13 @@
       "now_cost": 55,
       "form": "3.8",
       "total_points": 89,
-      "selected_by_percent": "13.7",
+      "selected_by_percent": "13.8",
       "status": "a",
       "news": "",
       "news_added": "2026-11-29T15:30:06.190202Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 78780,
-      "transfers_out_event": 8875,
+      "transfers_in_event": 85456,
+      "transfers_out_event": 9605,
       "minutes": 1290
     },
     {
@@ -3353,8 +3353,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 516,
-      "transfers_out_event": 651,
+      "transfers_in_event": 547,
+      "transfers_out_event": 702,
       "minutes": 23
     },
     {
@@ -3371,7 +3371,7 @@
       "news_added": null,
       "chance_of_playing_next_round": null,
       "transfers_in_event": 50,
-      "transfers_out_event": 52,
+      "transfers_out_event": 57,
       "minutes": 53
     },
     {
@@ -3387,8 +3387,8 @@
       "news": "Knee injury - Unknown return date",
       "news_added": "2026-11-23T14:30:06.034940Z",
       "chance_of_playing_next_round": 0,
-      "transfers_in_event": 92,
-      "transfers_out_event": 7606,
+      "transfers_in_event": 97,
+      "transfers_out_event": 8111,
       "minutes": 322
     },
     {
@@ -3404,8 +3404,8 @@
       "news": "",
       "news_added": "2026-11-14T15:00:05.225678Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 43,
-      "transfers_out_event": 93,
+      "transfers_in_event": 44,
+      "transfers_out_event": 100,
       "minutes": 88
     },
     {
@@ -3438,8 +3438,8 @@
       "news": "",
       "news_added": "2026-12-05T19:30:06.458669Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 114,
-      "transfers_out_event": 263,
+      "transfers_in_event": 127,
+      "transfers_out_event": 273,
       "minutes": 810
     },
     {
@@ -3456,7 +3456,7 @@
       "news_added": "2026-09-04T11:30:08.661589Z",
       "chance_of_playing_next_round": 100,
       "transfers_in_event": 34,
-      "transfers_out_event": 18,
+      "transfers_out_event": 20,
       "minutes": 11
     },
     {
@@ -3472,8 +3472,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 76,
-      "transfers_out_event": 87,
+      "transfers_in_event": 83,
+      "transfers_out_event": 96,
       "minutes": 0
     },
     {
@@ -3489,8 +3489,8 @@
       "news": "",
       "news_added": "2026-10-17T13:30:08.724000Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 2992,
-      "transfers_out_event": 2760,
+      "transfers_in_event": 3229,
+      "transfers_out_event": 3037,
       "minutes": 974
     },
     {
@@ -3501,13 +3501,13 @@
       "now_cost": 80,
       "form": "4.4",
       "total_points": 74,
-      "selected_by_percent": "41.1",
+      "selected_by_percent": "41.2",
       "status": "a",
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 113943,
-      "transfers_out_event": 24130,
+      "transfers_in_event": 120713,
+      "transfers_out_event": 25948,
       "minutes": 1330
     },
     {
@@ -3523,8 +3523,8 @@
       "news": "",
       "news_added": "2026-10-31T13:30:08.172741Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 361,
-      "transfers_out_event": 4355,
+      "transfers_in_event": 383,
+      "transfers_out_event": 4657,
       "minutes": 683
     },
     {
@@ -3540,8 +3540,8 @@
       "news": "",
       "news_added": "2026-08-20T14:00:07.949090Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 958,
-      "transfers_out_event": 1274,
+      "transfers_in_event": 1021,
+      "transfers_out_event": 1371,
       "minutes": 310
     },
     {
@@ -3558,7 +3558,7 @@
       "news_added": "2026-09-02T16:20:41.841936Z",
       "chance_of_playing_next_round": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 275,
+      "transfers_out_event": 299,
       "minutes": 90
     },
     {
@@ -3591,8 +3591,8 @@
       "news": "Knee injury - Unknown return date",
       "news_added": "2026-10-10T13:30:08.699019Z",
       "chance_of_playing_next_round": 0,
-      "transfers_in_event": 32,
-      "transfers_out_event": 2411,
+      "transfers_in_event": 34,
+      "transfers_out_event": 2584,
       "minutes": 292
     },
     {
@@ -3609,7 +3609,7 @@
       "news_added": "2026-08-10T14:03:50.769483Z",
       "chance_of_playing_next_round": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 13,
+      "transfers_out_event": 14,
       "minutes": 0
     },
     {
@@ -3625,8 +3625,8 @@
       "news": "",
       "news_added": "2026-10-29T22:00:09.886054Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 301,
-      "transfers_out_event": 707,
+      "transfers_in_event": 335,
+      "transfers_out_event": 758,
       "minutes": 414
     },
     {
@@ -3642,8 +3642,8 @@
       "news": "",
       "news_added": "2026-07-23T12:01:23.464591Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 341,
-      "transfers_out_event": 1085,
+      "transfers_in_event": 363,
+      "transfers_out_event": 1175,
       "minutes": 637
     },
     {
@@ -3660,7 +3660,7 @@
       "news_added": "2026-08-25T14:03:47.079414Z",
       "chance_of_playing_next_round": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 8,
+      "transfers_out_event": 9,
       "minutes": 0
     },
     {
@@ -3676,8 +3676,8 @@
       "news": "Back injury - Unknown return date",
       "news_added": "2026-10-29T22:00:09.909621Z",
       "chance_of_playing_next_round": 0,
-      "transfers_in_event": 20,
-      "transfers_out_event": 887,
+      "transfers_in_event": 21,
+      "transfers_out_event": 933,
       "minutes": 412
     },
     {
@@ -3693,8 +3693,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 7993,
-      "transfers_out_event": 1310,
+      "transfers_in_event": 8464,
+      "transfers_out_event": 1482,
       "minutes": 1140
     },
     {
@@ -3727,8 +3727,8 @@
       "news": "",
       "news_added": "2026-11-08T15:00:09.230933Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 3118,
-      "transfers_out_event": 1112,
+      "transfers_in_event": 3345,
+      "transfers_out_event": 1258,
       "minutes": 945
     },
     {
@@ -3744,8 +3744,8 @@
       "news": "",
       "news_added": "2026-08-24T18:30:07.421239Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 2547,
-      "transfers_out_event": 611,
+      "transfers_in_event": 2714,
+      "transfers_out_event": 662,
       "minutes": 330
     },
     {
@@ -3761,8 +3761,8 @@
       "news": "",
       "news_added": "2026-09-21T13:00:09.022726Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 36313,
-      "transfers_out_event": 19369,
+      "transfers_in_event": 38460,
+      "transfers_out_event": 20995,
       "minutes": 1320
     },
     {
@@ -3773,13 +3773,13 @@
       "now_cost": 65,
       "form": "6.0",
       "total_points": 71,
-      "selected_by_percent": "4.5",
+      "selected_by_percent": "4.6",
       "status": "a",
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 76563,
-      "transfers_out_event": 5263,
+      "transfers_in_event": 80925,
+      "transfers_out_event": 5859,
       "minutes": 1116
     },
     {
@@ -3795,8 +3795,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 4408,
-      "transfers_out_event": 5854,
+      "transfers_in_event": 4637,
+      "transfers_out_event": 6182,
       "minutes": 290
     },
     {
@@ -3812,8 +3812,8 @@
       "news": "",
       "news_added": "2026-09-26T05:30:09.245832Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 48,
-      "transfers_out_event": 36,
+      "transfers_in_event": 53,
+      "transfers_out_event": 40,
       "minutes": 0
     },
     {
@@ -3829,8 +3829,8 @@
       "news": "Back injury - 75% chance of playing",
       "news_added": "2026-12-13T14:00:06.087368Z",
       "chance_of_playing_next_round": 75,
-      "transfers_in_event": 2856,
-      "transfers_out_event": 7424,
+      "transfers_in_event": 2918,
+      "transfers_out_event": 7937,
       "minutes": 806
     },
     {
@@ -3846,8 +3846,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 853,
-      "transfers_out_event": 453,
+      "transfers_in_event": 919,
+      "transfers_out_event": 479,
       "minutes": 892
     },
     {
@@ -3864,7 +3864,7 @@
       "news_added": "2026-09-02T16:20:41.865225Z",
       "chance_of_playing_next_round": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 51,
+      "transfers_out_event": 53,
       "minutes": 0
     },
     {
@@ -3880,8 +3880,8 @@
       "news": "",
       "news_added": "2026-07-24T20:30:10.609931Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 18,
-      "transfers_out_event": 49,
+      "transfers_in_event": 21,
+      "transfers_out_event": 50,
       "minutes": 133
     },
     {
@@ -3897,8 +3897,8 @@
       "news": "Thigh injury - Unknown return date",
       "news_added": "2026-10-24T16:30:09.687729Z",
       "chance_of_playing_next_round": 0,
-      "transfers_in_event": 4817,
-      "transfers_out_event": 49210,
+      "transfers_in_event": 5010,
+      "transfers_out_event": 52338,
       "minutes": 521
     },
     {
@@ -3915,7 +3915,7 @@
       "news_added": "2026-09-01T13:24:48.857362Z",
       "chance_of_playing_next_round": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 98,
+      "transfers_out_event": 104,
       "minutes": 0
     },
     {
@@ -3931,8 +3931,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 383,
-      "transfers_out_event": 783,
+      "transfers_in_event": 411,
+      "transfers_out_event": 831,
       "minutes": 0
     },
     {
@@ -3948,8 +3948,8 @@
       "news": "Hamstring injury - 50% chance of playing",
       "news_added": "2026-12-12T18:00:05.679898Z",
       "chance_of_playing_next_round": 50,
-      "transfers_in_event": 3610,
-      "transfers_out_event": 31209,
+      "transfers_in_event": 3706,
+      "transfers_out_event": 32862,
       "minutes": 255
     },
     {
@@ -3965,8 +3965,8 @@
       "news": "",
       "news_added": "2026-10-28T23:00:10.088612Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 1607,
-      "transfers_out_event": 2095,
+      "transfers_in_event": 1718,
+      "transfers_out_event": 2248,
       "minutes": 634
     },
     {
@@ -3982,8 +3982,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 140,
-      "transfers_out_event": 1213,
+      "transfers_in_event": 151,
+      "transfers_out_event": 1304,
       "minutes": 285
     },
     {
@@ -4000,7 +4000,7 @@
       "news_added": "2026-12-01T14:30:05.580941Z",
       "chance_of_playing_next_round": 0,
       "transfers_in_event": 9,
-      "transfers_out_event": 31,
+      "transfers_out_event": 35,
       "minutes": 0
     },
     {
@@ -4016,8 +4016,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 52,
-      "transfers_out_event": 88,
+      "transfers_in_event": 58,
+      "transfers_out_event": 97,
       "minutes": 131
     },
     {
@@ -4033,8 +4033,8 @@
       "news": "",
       "news_added": "2026-10-17T12:00:10.154091Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 1019,
-      "transfers_out_event": 488,
+      "transfers_in_event": 1093,
+      "transfers_out_event": 548,
       "minutes": 817
     },
     {
@@ -4050,8 +4050,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 36,
-      "transfers_out_event": 47,
+      "transfers_in_event": 40,
+      "transfers_out_event": 54,
       "minutes": 3
     },
     {
@@ -4067,8 +4067,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 202,
-      "transfers_out_event": 204,
+      "transfers_in_event": 212,
+      "transfers_out_event": 225,
       "minutes": 0
     },
     {
@@ -4084,8 +4084,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 38,
-      "transfers_out_event": 40,
+      "transfers_in_event": 39,
+      "transfers_out_event": 46,
       "minutes": 0
     },
     {
@@ -4101,8 +4101,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 193,
-      "transfers_out_event": 468,
+      "transfers_in_event": 215,
+      "transfers_out_event": 505,
       "minutes": 1182
     },
     {
@@ -4118,8 +4118,8 @@
       "news": "",
       "news_added": "2026-11-05T09:00:09.236330Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 32,
-      "transfers_out_event": 111,
+      "transfers_in_event": 39,
+      "transfers_out_event": 113,
       "minutes": 473
     },
     {
@@ -4135,8 +4135,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 1384,
-      "transfers_out_event": 1734,
+      "transfers_in_event": 1533,
+      "transfers_out_event": 1868,
       "minutes": 1350
     },
     {
@@ -4153,7 +4153,7 @@
       "news_added": "2026-09-02T15:44:14.839336Z",
       "chance_of_playing_next_round": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 887,
+      "transfers_out_event": 938,
       "minutes": 0
     },
     {
@@ -4169,8 +4169,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 35,
-      "transfers_out_event": 205,
+      "transfers_in_event": 37,
+      "transfers_out_event": 223,
       "minutes": 0
     },
     {
@@ -4186,8 +4186,8 @@
       "news": "",
       "news_added": "2026-10-24T17:00:09.115906Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 2118,
-      "transfers_out_event": 13031,
+      "transfers_in_event": 2269,
+      "transfers_out_event": 13981,
       "minutes": 1126
     },
     {
@@ -4204,7 +4204,7 @@
       "news_added": "2026-09-02T16:21:03.612394Z",
       "chance_of_playing_next_round": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 207,
+      "transfers_out_event": 217,
       "minutes": 0
     },
     {
@@ -4220,8 +4220,8 @@
       "news": "",
       "news_added": "2026-09-19T16:00:09.486751Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 6217,
-      "transfers_out_event": 13028,
+      "transfers_in_event": 6686,
+      "transfers_out_event": 13998,
       "minutes": 1232
     },
     {
@@ -4237,8 +4237,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 206,
-      "transfers_out_event": 2884,
+      "transfers_in_event": 220,
+      "transfers_out_event": 3086,
       "minutes": 1093
     },
     {
@@ -4254,8 +4254,8 @@
       "news": "",
       "news_added": "2026-08-27T14:56:28.704361Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 46,
-      "transfers_out_event": 118,
+      "transfers_in_event": 55,
+      "transfers_out_event": 132,
       "minutes": 3
     },
     {
@@ -4271,8 +4271,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 82,
-      "transfers_out_event": 116,
+      "transfers_in_event": 91,
+      "transfers_out_event": 125,
       "minutes": 0
     },
     {
@@ -4288,8 +4288,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 42,
-      "transfers_out_event": 60,
+      "transfers_in_event": 49,
+      "transfers_out_event": 70,
       "minutes": 1
     },
     {
@@ -4305,8 +4305,8 @@
       "news": "Knee injury - Unknown return date",
       "news_added": "2026-08-27T14:56:28.718566Z",
       "chance_of_playing_next_round": 0,
-      "transfers_in_event": 30,
-      "transfers_out_event": 160,
+      "transfers_in_event": 32,
+      "transfers_out_event": 167,
       "minutes": 0
     },
     {
@@ -4339,8 +4339,8 @@
       "news": "",
       "news_added": "2026-09-17T07:30:09.329041Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 746,
-      "transfers_out_event": 283,
+      "transfers_in_event": 819,
+      "transfers_out_event": 317,
       "minutes": 360
     },
     {
@@ -4356,8 +4356,8 @@
       "news": "",
       "news_added": "2026-07-23T12:01:23.481435Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 13713,
-      "transfers_out_event": 25844,
+      "transfers_in_event": 14690,
+      "transfers_out_event": 28034,
       "minutes": 1152
     },
     {
@@ -4373,8 +4373,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 151,
-      "transfers_out_event": 243,
+      "transfers_in_event": 160,
+      "transfers_out_event": 264,
       "minutes": 958
     },
     {
@@ -4390,8 +4390,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 283,
-      "transfers_out_event": 526,
+      "transfers_in_event": 320,
+      "transfers_out_event": 556,
       "minutes": 803
     },
     {
@@ -4407,8 +4407,8 @@
       "news": "",
       "news_added": "2026-11-19T19:00:05.701445Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 25,
-      "transfers_out_event": 60,
+      "transfers_in_event": 27,
+      "transfers_out_event": 64,
       "minutes": 392
     },
     {
@@ -4441,8 +4441,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 88,
-      "transfers_out_event": 83,
+      "transfers_in_event": 99,
+      "transfers_out_event": 91,
       "minutes": 548
     },
     {
@@ -4458,8 +4458,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 98,
-      "transfers_out_event": 349,
+      "transfers_in_event": 116,
+      "transfers_out_event": 384,
       "minutes": 0
     },
     {
@@ -4475,8 +4475,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 14,
-      "transfers_out_event": 66,
+      "transfers_in_event": 15,
+      "transfers_out_event": 70,
       "minutes": 215
     },
     {
@@ -4493,7 +4493,7 @@
       "news_added": "2026-09-02T15:44:14.868001Z",
       "chance_of_playing_next_round": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 50,
+      "transfers_out_event": 52,
       "minutes": 0
     },
     {
@@ -4510,7 +4510,7 @@
       "news_added": "2026-08-29T00:35:59.998520Z",
       "chance_of_playing_next_round": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 170,
+      "transfers_out_event": 186,
       "minutes": 0
     },
     {
@@ -4526,8 +4526,8 @@
       "news": "Lack of match fitness - Unknown return date",
       "news_added": "2026-08-14T22:00:07.214508Z",
       "chance_of_playing_next_round": 0,
-      "transfers_in_event": 22,
-      "transfers_out_event": 48,
+      "transfers_in_event": 23,
+      "transfers_out_event": 50,
       "minutes": 0
     },
     {
@@ -4543,8 +4543,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 3533,
-      "transfers_out_event": 5998,
+      "transfers_in_event": 3848,
+      "transfers_out_event": 6385,
       "minutes": 781
     },
     {
@@ -4560,8 +4560,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 1002,
-      "transfers_out_event": 1374,
+      "transfers_in_event": 1059,
+      "transfers_out_event": 1472,
       "minutes": 143
     },
     {
@@ -4595,7 +4595,7 @@
       "news_added": "2026-07-28T12:58:50.001768Z",
       "chance_of_playing_next_round": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 17,
+      "transfers_out_event": 18,
       "minutes": 0
     },
     {
@@ -4611,8 +4611,8 @@
       "news": "Ankle injury - Unknown return date",
       "news_added": "2026-11-21T16:30:05.778377Z",
       "chance_of_playing_next_round": 0,
-      "transfers_in_event": 28,
-      "transfers_out_event": 514,
+      "transfers_in_event": 30,
+      "transfers_out_event": 554,
       "minutes": 487
     },
     {
@@ -4628,8 +4628,8 @@
       "news": "",
       "news_added": "2026-11-19T19:00:05.972580Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 71,
-      "transfers_out_event": 172,
+      "transfers_in_event": 76,
+      "transfers_out_event": 182,
       "minutes": 664
     },
     {
@@ -4645,8 +4645,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 35,
-      "transfers_out_event": 50,
+      "transfers_in_event": 38,
+      "transfers_out_event": 52,
       "minutes": 270
     },
     {
@@ -4662,8 +4662,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 232,
-      "transfers_out_event": 1164,
+      "transfers_in_event": 252,
+      "transfers_out_event": 1246,
       "minutes": 389
     },
     {
@@ -4679,8 +4679,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 446,
-      "transfers_out_event": 1042,
+      "transfers_in_event": 498,
+      "transfers_out_event": 1133,
       "minutes": 0
     },
     {
@@ -4696,8 +4696,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 42,
-      "transfers_out_event": 126,
+      "transfers_in_event": 48,
+      "transfers_out_event": 135,
       "minutes": 377
     },
     {
@@ -4713,8 +4713,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 513,
-      "transfers_out_event": 791,
+      "transfers_in_event": 549,
+      "transfers_out_event": 838,
       "minutes": 757
     },
     {
@@ -4730,8 +4730,8 @@
       "news": "",
       "news_added": "2026-12-03T00:00:06.046204Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 33,
-      "transfers_out_event": 35,
+      "transfers_in_event": 35,
+      "transfers_out_event": 40,
       "minutes": 146
     },
     {
@@ -4747,8 +4747,8 @@
       "news": "",
       "news_added": "2026-11-29T16:30:05.229660Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 372,
-      "transfers_out_event": 110,
+      "transfers_in_event": 413,
+      "transfers_out_event": 118,
       "minutes": 769
     },
     {
@@ -4764,8 +4764,8 @@
       "news": "",
       "news_added": "2026-09-12T14:00:09.378740Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 862,
-      "transfers_out_event": 869,
+      "transfers_in_event": 931,
+      "transfers_out_event": 947,
       "minutes": 900
     },
     {
@@ -4781,8 +4781,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 91,
-      "transfers_out_event": 206,
+      "transfers_in_event": 96,
+      "transfers_out_event": 221,
       "minutes": 450
     },
     {
@@ -4798,8 +4798,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 317,
-      "transfers_out_event": 760,
+      "transfers_in_event": 355,
+      "transfers_out_event": 820,
       "minutes": 1350
     },
     {
@@ -4815,8 +4815,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 160,
-      "transfers_out_event": 173,
+      "transfers_in_event": 175,
+      "transfers_out_event": 184,
       "minutes": 1007
     },
     {
@@ -4832,8 +4832,8 @@
       "news": "Knee injury - 75% chance of playing",
       "news_added": "2026-12-03T17:00:06.221627Z",
       "chance_of_playing_next_round": 75,
-      "transfers_in_event": 42,
-      "transfers_out_event": 18107,
+      "transfers_in_event": 48,
+      "transfers_out_event": 19271,
       "minutes": 1098
     },
     {
@@ -4850,7 +4850,7 @@
       "news_added": "2026-09-02T16:03:25.710518Z",
       "chance_of_playing_next_round": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 8,
+      "transfers_out_event": 10,
       "minutes": 0
     },
     {
@@ -4866,8 +4866,8 @@
       "news": "Knee injury - Unknown return date",
       "news_added": "2026-08-22T18:00:07.352049Z",
       "chance_of_playing_next_round": 0,
-      "transfers_in_event": 10,
-      "transfers_out_event": 24,
+      "transfers_in_event": 11,
+      "transfers_out_event": 26,
       "minutes": 72
     },
     {
@@ -4883,8 +4883,8 @@
       "news": "Unspecified injury - 75% chance of playing",
       "news_added": "2026-12-13T21:00:06.471328Z",
       "chance_of_playing_next_round": 75,
-      "transfers_in_event": 56,
-      "transfers_out_event": 105,
+      "transfers_in_event": 58,
+      "transfers_out_event": 115,
       "minutes": 392
     },
     {
@@ -4901,7 +4901,7 @@
       "news_added": "2026-10-27T10:30:09.385934Z",
       "chance_of_playing_next_round": 0,
       "transfers_in_event": 24,
-      "transfers_out_event": 366,
+      "transfers_out_event": 396,
       "minutes": 15
     },
     {
@@ -4917,8 +4917,8 @@
       "news": "",
       "news_added": "2026-07-23T12:01:23.498963Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 375,
-      "transfers_out_event": 925,
+      "transfers_in_event": 413,
+      "transfers_out_event": 1007,
       "minutes": 1330
     },
     {
@@ -4934,8 +4934,8 @@
       "news": "",
       "news_added": "2026-11-21T17:30:05.694046Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 3483,
-      "transfers_out_event": 2627,
+      "transfers_in_event": 3757,
+      "transfers_out_event": 2876,
       "minutes": 991
     },
     {
@@ -4951,8 +4951,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 4723,
-      "transfers_out_event": 10574,
+      "transfers_in_event": 4932,
+      "transfers_out_event": 11363,
       "minutes": 44
     },
     {
@@ -4968,8 +4968,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 55,
-      "transfers_out_event": 194,
+      "transfers_in_event": 56,
+      "transfers_out_event": 208,
       "minutes": 418
     },
     {
@@ -4985,8 +4985,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 260,
-      "transfers_out_event": 1695,
+      "transfers_in_event": 290,
+      "transfers_out_event": 1834,
       "minutes": 1308
     },
     {
@@ -5020,7 +5020,7 @@
       "news_added": "2026-09-02T15:41:07.376544Z",
       "chance_of_playing_next_round": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 3,
+      "transfers_out_event": 4,
       "minutes": 0
     },
     {
@@ -5053,8 +5053,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 45,
-      "transfers_out_event": 67,
+      "transfers_in_event": 47,
+      "transfers_out_event": 69,
       "minutes": 0
     },
     {
@@ -5104,8 +5104,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 41,
-      "transfers_out_event": 82,
+      "transfers_in_event": 43,
+      "transfers_out_event": 89,
       "minutes": 0
     },
     {
@@ -5121,8 +5121,8 @@
       "news": "",
       "news_added": "2026-11-11T13:00:09.556609Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 578,
-      "transfers_out_event": 2040,
+      "transfers_in_event": 613,
+      "transfers_out_event": 2197,
       "minutes": 712
     },
     {
@@ -5138,8 +5138,8 @@
       "news": "",
       "news_added": "2026-10-31T18:00:09.547671Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 54017,
-      "transfers_out_event": 7971,
+      "transfers_in_event": 57521,
+      "transfers_out_event": 8746,
       "minutes": 399
     },
     {
@@ -5155,8 +5155,8 @@
       "news": "",
       "news_added": "2026-09-12T14:00:09.427136Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 159,
-      "transfers_out_event": 726,
+      "transfers_in_event": 171,
+      "transfers_out_event": 774,
       "minutes": 316
     },
     {
@@ -5189,8 +5189,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 52,
-      "transfers_out_event": 89,
+      "transfers_in_event": 55,
+      "transfers_out_event": 94,
       "minutes": 540
     },
     {
@@ -5206,8 +5206,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 160,
-      "transfers_out_event": 1185,
+      "transfers_in_event": 171,
+      "transfers_out_event": 1260,
       "minutes": 0
     },
     {
@@ -5223,8 +5223,8 @@
       "news": "",
       "news_added": "2026-09-21T13:30:09.030724Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 40,
-      "transfers_out_event": 80,
+      "transfers_in_event": 46,
+      "transfers_out_event": 82,
       "minutes": 189
     },
     {
@@ -5240,8 +5240,8 @@
       "news": "",
       "news_added": "2026-10-04T22:00:08.963040Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 143,
-      "transfers_out_event": 498,
+      "transfers_in_event": 153,
+      "transfers_out_event": 527,
       "minutes": 894
     },
     {
@@ -5257,8 +5257,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 12,
-      "transfers_out_event": 9,
+      "transfers_in_event": 13,
+      "transfers_out_event": 11,
       "minutes": 36
     },
     {
@@ -5274,8 +5274,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 37,
-      "transfers_out_event": 44,
+      "transfers_in_event": 40,
+      "transfers_out_event": 48,
       "minutes": 160
     },
     {
@@ -5291,8 +5291,8 @@
       "news": "",
       "news_added": "2026-12-10T18:30:06.374420Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 255,
-      "transfers_out_event": 346,
+      "transfers_in_event": 286,
+      "transfers_out_event": 364,
       "minutes": 235
     },
     {
@@ -5308,8 +5308,8 @@
       "news": "",
       "news_added": "2026-10-21T22:00:10.028638Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 65,
-      "transfers_out_event": 136,
+      "transfers_in_event": 69,
+      "transfers_out_event": 140,
       "minutes": 598
     },
     {
@@ -5325,8 +5325,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 1104,
-      "transfers_out_event": 54,
+      "transfers_in_event": 1192,
+      "transfers_out_event": 59,
       "minutes": 234
     },
     {
@@ -5342,8 +5342,8 @@
       "news": "Achilles injury - Unknown return date",
       "news_added": "2026-12-01T14:30:05.394959Z",
       "chance_of_playing_next_round": 0,
-      "transfers_in_event": 6,
-      "transfers_out_event": 101,
+      "transfers_in_event": 7,
+      "transfers_out_event": 105,
       "minutes": 10
     },
     {
@@ -5359,8 +5359,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 56,
-      "transfers_out_event": 143,
+      "transfers_in_event": 60,
+      "transfers_out_event": 156,
       "minutes": 438
     },
     {
@@ -5376,8 +5376,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 2610,
-      "transfers_out_event": 13091,
+      "transfers_in_event": 2796,
+      "transfers_out_event": 14028,
       "minutes": 1350
     },
     {
@@ -5393,8 +5393,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 94,
-      "transfers_out_event": 103,
+      "transfers_in_event": 98,
+      "transfers_out_event": 108,
       "minutes": 0
     },
     {
@@ -5410,8 +5410,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 22,
-      "transfers_out_event": 34,
+      "transfers_in_event": 24,
+      "transfers_out_event": 35,
       "minutes": 0
     },
     {
@@ -5427,8 +5427,8 @@
       "news": "",
       "news_added": "2026-11-23T21:00:06.268052Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 10319,
-      "transfers_out_event": 15726,
+      "transfers_in_event": 10945,
+      "transfers_out_event": 16955,
       "minutes": 1029
     },
     {
@@ -5444,8 +5444,8 @@
       "news": "",
       "news_added": "2026-11-05T16:57:40.272082Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 3741,
-      "transfers_out_event": 4002,
+      "transfers_in_event": 3997,
+      "transfers_out_event": 4293,
       "minutes": 1249
     },
     {
@@ -5461,8 +5461,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 314,
-      "transfers_out_event": 693,
+      "transfers_in_event": 335,
+      "transfers_out_event": 740,
       "minutes": 323
     },
     {
@@ -5478,8 +5478,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 322,
-      "transfers_out_event": 904,
+      "transfers_in_event": 348,
+      "transfers_out_event": 960,
       "minutes": 486
     },
     {
@@ -5495,8 +5495,8 @@
       "news": "",
       "news_added": "2026-10-24T19:00:09.907289Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 1322,
-      "transfers_out_event": 6653,
+      "transfers_in_event": 1406,
+      "transfers_out_event": 7150,
       "minutes": 1243
     },
     {
@@ -5530,7 +5530,7 @@
       "news_added": "2026-09-01T13:23:16.934847Z",
       "chance_of_playing_next_round": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 60,
+      "transfers_out_event": 65,
       "minutes": 0
     },
     {
@@ -5546,8 +5546,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 14026,
-      "transfers_out_event": 21789,
+      "transfers_in_event": 14628,
+      "transfers_out_event": 23691,
       "minutes": 1321
     },
     {
@@ -5563,8 +5563,8 @@
       "news": "",
       "news_added": "2026-10-24T14:30:09.610430Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 364,
-      "transfers_out_event": 795,
+      "transfers_in_event": 383,
+      "transfers_out_event": 838,
       "minutes": 679
     },
     {
@@ -5580,8 +5580,8 @@
       "news": "",
       "news_added": "2026-09-06T18:00:08.301702Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 700,
-      "transfers_out_event": 543,
+      "transfers_in_event": 742,
+      "transfers_out_event": 582,
       "minutes": 1222
     },
     {
@@ -5597,8 +5597,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 156,
-      "transfers_out_event": 1082,
+      "transfers_in_event": 165,
+      "transfers_out_event": 1145,
       "minutes": 732
     },
     {
@@ -5614,8 +5614,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 94,
-      "transfers_out_event": 83,
+      "transfers_in_event": 97,
+      "transfers_out_event": 86,
       "minutes": 50
     },
     {
@@ -5631,8 +5631,8 @@
       "news": "",
       "news_added": "2026-09-17T08:30:08.942299Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 74,
-      "transfers_out_event": 684,
+      "transfers_in_event": 79,
+      "transfers_out_event": 723,
       "minutes": 1020
     },
     {
@@ -5648,8 +5648,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 283,
-      "transfers_out_event": 45,
+      "transfers_in_event": 298,
+      "transfers_out_event": 50,
       "minutes": 366
     },
     {
@@ -5665,8 +5665,8 @@
       "news": "",
       "news_added": "2026-09-16T18:00:09.541933Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 128,
-      "transfers_out_event": 39,
+      "transfers_in_event": 138,
+      "transfers_out_event": 42,
       "minutes": 923
     },
     {
@@ -5682,8 +5682,8 @@
       "news": "",
       "news_added": "2026-08-26T22:00:07.797766Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 71,
-      "transfers_out_event": 147,
+      "transfers_in_event": 76,
+      "transfers_out_event": 159,
       "minutes": 489
     },
     {
@@ -5700,7 +5700,7 @@
       "news_added": "2026-09-02T16:05:23.357221Z",
       "chance_of_playing_next_round": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 236,
+      "transfers_out_event": 262,
       "minutes": 31
     },
     {
@@ -5716,8 +5716,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 34680,
-      "transfers_out_event": 52680,
+      "transfers_in_event": 36229,
+      "transfers_out_event": 56433,
       "minutes": 1242
     },
     {
@@ -5733,8 +5733,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 87,
-      "transfers_out_event": 2392,
+      "transfers_in_event": 91,
+      "transfers_out_event": 2552,
       "minutes": 374
     },
     {
@@ -5750,8 +5750,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 53,
-      "transfers_out_event": 149,
+      "transfers_in_event": 56,
+      "transfers_out_event": 159,
       "minutes": 0
     },
     {
@@ -5767,8 +5767,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 1143,
-      "transfers_out_event": 224,
+      "transfers_in_event": 1230,
+      "transfers_out_event": 245,
       "minutes": 0
     },
     {
@@ -5784,8 +5784,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 1187,
-      "transfers_out_event": 8959,
+      "transfers_in_event": 1329,
+      "transfers_out_event": 9723,
       "minutes": 1350
     },
     {
@@ -5801,8 +5801,8 @@
       "news": "Achilles injury - Unknown return date",
       "news_added": "2026-11-20T11:30:05.525769Z",
       "chance_of_playing_next_round": 0,
-      "transfers_in_event": 50,
-      "transfers_out_event": 1604,
+      "transfers_in_event": 56,
+      "transfers_out_event": 1708,
       "minutes": 0
     },
     {
@@ -5819,7 +5819,7 @@
       "news_added": "2026-09-01T13:25:11.231240Z",
       "chance_of_playing_next_round": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 96,
+      "transfers_out_event": 102,
       "minutes": 0
     },
     {
@@ -5835,8 +5835,8 @@
       "news": "",
       "news_added": "2026-11-27T13:00:06.047138Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 257,
-      "transfers_out_event": 138,
+      "transfers_in_event": 283,
+      "transfers_out_event": 162,
       "minutes": 213
     },
     {
@@ -5852,8 +5852,8 @@
       "news": "",
       "news_added": "2026-10-09T11:30:11.109085Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 707,
-      "transfers_out_event": 2949,
+      "transfers_in_event": 786,
+      "transfers_out_event": 3205,
       "minutes": 1109
     },
     {
@@ -5869,8 +5869,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 38,
-      "transfers_out_event": 44,
+      "transfers_in_event": 42,
+      "transfers_out_event": 46,
       "minutes": 156
     },
     {
@@ -5886,8 +5886,8 @@
       "news": "",
       "news_added": "2026-09-18T12:30:09.546158Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 347,
-      "transfers_out_event": 306,
+      "transfers_in_event": 376,
+      "transfers_out_event": 367,
       "minutes": 511
     },
     {
@@ -5903,8 +5903,8 @@
       "news": "",
       "news_added": "2026-12-06T14:30:06.430550Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 1240,
-      "transfers_out_event": 2807,
+      "transfers_in_event": 1353,
+      "transfers_out_event": 2981,
       "minutes": 1260
     },
     {
@@ -5920,8 +5920,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 218,
-      "transfers_out_event": 3939,
+      "transfers_in_event": 250,
+      "transfers_out_event": 4184,
       "minutes": 836
     },
     {
@@ -5937,8 +5937,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 726,
-      "transfers_out_event": 4926,
+      "transfers_in_event": 874,
+      "transfers_out_event": 5341,
       "minutes": 1134
     },
     {
@@ -5955,7 +5955,7 @@
       "news_added": "2026-11-20T11:30:05.541395Z",
       "chance_of_playing_next_round": 0,
       "transfers_in_event": 8,
-      "transfers_out_event": 232,
+      "transfers_out_event": 252,
       "minutes": 41
     },
     {
@@ -5971,8 +5971,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 86,
-      "transfers_out_event": 59,
+      "transfers_in_event": 93,
+      "transfers_out_event": 66,
       "minutes": 227
     },
     {
@@ -5988,8 +5988,8 @@
       "news": "Groin injury - Expected back 16 Jan",
       "news_added": "2026-11-28T23:00:06.007355Z",
       "chance_of_playing_next_round": 0,
-      "transfers_in_event": 22,
-      "transfers_out_event": 1768,
+      "transfers_in_event": 23,
+      "transfers_out_event": 1874,
       "minutes": 805
     },
     {
@@ -6005,8 +6005,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 336,
-      "transfers_out_event": 561,
+      "transfers_in_event": 356,
+      "transfers_out_event": 607,
       "minutes": 1186
     },
     {
@@ -6022,8 +6022,8 @@
       "news": "",
       "news_added": "2026-11-06T10:30:09.529201Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 19,
-      "transfers_out_event": 13,
+      "transfers_in_event": 22,
+      "transfers_out_event": 14,
       "minutes": 114
     },
     {
@@ -6039,8 +6039,8 @@
       "news": "Ankle injury - Expected back 16 Jan",
       "news_added": "2026-12-06T17:00:06.555944Z",
       "chance_of_playing_next_round": 0,
-      "transfers_in_event": 39,
-      "transfers_out_event": 19524,
+      "transfers_in_event": 44,
+      "transfers_out_event": 20811,
       "minutes": 1063
     },
     {
@@ -6056,8 +6056,8 @@
       "news": "Thigh injury - Unknown return date",
       "news_added": "2026-12-06T14:30:06.458086Z",
       "chance_of_playing_next_round": 0,
-      "transfers_in_event": 4,
-      "transfers_out_event": 714,
+      "transfers_in_event": 5,
+      "transfers_out_event": 785,
       "minutes": 402
     },
     {
@@ -6073,8 +6073,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 979,
-      "transfers_out_event": 1837,
+      "transfers_in_event": 1112,
+      "transfers_out_event": 1972,
       "minutes": 0
     },
     {
@@ -6090,8 +6090,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 4172,
-      "transfers_out_event": 10213,
+      "transfers_in_event": 4502,
+      "transfers_out_event": 11006,
       "minutes": 519
     },
     {
@@ -6107,8 +6107,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 5966,
-      "transfers_out_event": 9231,
+      "transfers_in_event": 6325,
+      "transfers_out_event": 9888,
       "minutes": 0
     },
     {
@@ -6124,8 +6124,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 278,
-      "transfers_out_event": 5394,
+      "transfers_in_event": 296,
+      "transfers_out_event": 5819,
       "minutes": 948
     },
     {
@@ -6141,8 +6141,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 58,
-      "transfers_out_event": 107,
+      "transfers_in_event": 67,
+      "transfers_out_event": 119,
       "minutes": 433
     },
     {
@@ -6158,8 +6158,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 351,
-      "transfers_out_event": 350,
+      "transfers_in_event": 393,
+      "transfers_out_event": 402,
       "minutes": 1147
     },
     {
@@ -6176,7 +6176,7 @@
       "news_added": "2026-08-28T11:30:08.336405Z",
       "chance_of_playing_next_round": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 59,
+      "transfers_out_event": 62,
       "minutes": 0
     },
     {
@@ -6192,8 +6192,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 43,
-      "transfers_out_event": 583,
+      "transfers_in_event": 46,
+      "transfers_out_event": 621,
       "minutes": 13
     },
     {
@@ -6210,7 +6210,7 @@
       "news_added": "2026-12-06T15:00:05.894880Z",
       "chance_of_playing_next_round": 0,
       "transfers_in_event": 5,
-      "transfers_out_event": 53,
+      "transfers_out_event": 55,
       "minutes": 203
     },
     {
@@ -6226,8 +6226,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 13,
-      "transfers_out_event": 8,
+      "transfers_in_event": 14,
+      "transfers_out_event": 9,
       "minutes": 32
     },
     {
@@ -6243,8 +6243,8 @@
       "news": "",
       "news_added": "2026-10-29T08:30:08.436091Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 401,
-      "transfers_out_event": 1606,
+      "transfers_in_event": 463,
+      "transfers_out_event": 1781,
       "minutes": 1080
     },
     {
@@ -6260,8 +6260,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 69,
-      "transfers_out_event": 54,
+      "transfers_in_event": 75,
+      "transfers_out_event": 72,
       "minutes": 0
     },
     {
@@ -6277,8 +6277,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 59,
-      "transfers_out_event": 4,
+      "transfers_in_event": 65,
+      "transfers_out_event": 5,
       "minutes": 0
     },
     {
@@ -6294,8 +6294,8 @@
       "news": "Hamstring injury - Unknown return date",
       "news_added": "2026-11-22T15:00:05.901794Z",
       "chance_of_playing_next_round": 0,
-      "transfers_in_event": 6,
-      "transfers_out_event": 188,
+      "transfers_in_event": 10,
+      "transfers_out_event": 197,
       "minutes": 405
     },
     {
@@ -6311,8 +6311,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 221,
-      "transfers_out_event": 1255,
+      "transfers_in_event": 241,
+      "transfers_out_event": 1348,
       "minutes": 0
     },
     {
@@ -6328,8 +6328,8 @@
       "news": "",
       "news_added": "2026-08-08T19:00:05.601633Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 57,
-      "transfers_out_event": 69,
+      "transfers_in_event": 65,
+      "transfers_out_event": 74,
       "minutes": 0
     },
     {
@@ -6346,7 +6346,7 @@
       "news_added": "2026-07-29T13:00:27.959925Z",
       "chance_of_playing_next_round": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 11,
+      "transfers_out_event": 13,
       "minutes": 0
     },
     {
@@ -6363,7 +6363,7 @@
       "news_added": "2026-08-17T13:50:27.125537Z",
       "chance_of_playing_next_round": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 22,
+      "transfers_out_event": 24,
       "minutes": 0
     },
     {
@@ -6379,8 +6379,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 3219,
-      "transfers_out_event": 11358,
+      "transfers_in_event": 3599,
+      "transfers_out_event": 11984,
       "minutes": 1112
     },
     {
@@ -6396,8 +6396,8 @@
       "news": "",
       "news_added": "2026-08-02T09:00:11.030017Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 154,
-      "transfers_out_event": 194,
+      "transfers_in_event": 172,
+      "transfers_out_event": 201,
       "minutes": 0
     },
     {
@@ -6413,8 +6413,8 @@
       "news": "",
       "news_added": "2026-08-22T17:30:07.668197Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 22659,
-      "transfers_out_event": 18492,
+      "transfers_in_event": 25998,
+      "transfers_out_event": 19414,
       "minutes": 1301
     },
     {
@@ -6430,8 +6430,8 @@
       "news": "",
       "news_added": "2026-11-29T22:30:05.487081Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 397,
-      "transfers_out_event": 854,
+      "transfers_in_event": 447,
+      "transfers_out_event": 897,
       "minutes": 982
     },
     {
@@ -6448,7 +6448,7 @@
       "news_added": "2026-09-02T16:09:06.479140Z",
       "chance_of_playing_next_round": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 20,
+      "transfers_out_event": 21,
       "minutes": 65
     },
     {
@@ -6464,8 +6464,8 @@
       "news": "",
       "news_added": "2026-12-03T20:00:06.178533Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 1070,
-      "transfers_out_event": 3929,
+      "transfers_in_event": 1244,
+      "transfers_out_event": 4103,
       "minutes": 934
     },
     {
@@ -6498,8 +6498,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 109,
-      "transfers_out_event": 170,
+      "transfers_in_event": 117,
+      "transfers_out_event": 178,
       "minutes": 0
     },
     {
@@ -6515,8 +6515,8 @@
       "news": "",
       "news_added": "2026-09-09T13:30:08.327907Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 104,
-      "transfers_out_event": 143,
+      "transfers_in_event": 119,
+      "transfers_out_event": 155,
       "minutes": 27
     },
     {
@@ -6532,8 +6532,8 @@
       "news": "",
       "news_added": "2026-11-10T19:00:09.431074Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 6218,
-      "transfers_out_event": 42807,
+      "transfers_in_event": 6766,
+      "transfers_out_event": 46296,
       "minutes": 981
     },
     {
@@ -6550,7 +6550,7 @@
       "news_added": "2026-09-02T15:36:41.038103Z",
       "chance_of_playing_next_round": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 17,
+      "transfers_out_event": 19,
       "minutes": 50
     },
     {
@@ -6566,8 +6566,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 125,
-      "transfers_out_event": 401,
+      "transfers_in_event": 151,
+      "transfers_out_event": 425,
       "minutes": 0
     },
     {
@@ -6583,8 +6583,8 @@
       "news": "",
       "news_added": "2026-12-04T18:30:05.945586Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 1123,
-      "transfers_out_event": 994,
+      "transfers_in_event": 1281,
+      "transfers_out_event": 1078,
       "minutes": 695
     },
     {
@@ -6600,8 +6600,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 5497,
-      "transfers_out_event": 10396,
+      "transfers_in_event": 5998,
+      "transfers_out_event": 11215,
       "minutes": 1300
     },
     {
@@ -6617,7 +6617,7 @@
       "news": "Knee injury - Unknown return date",
       "news_added": "2026-07-23T12:01:23.532635Z",
       "chance_of_playing_next_round": 0,
-      "transfers_in_event": 17,
+      "transfers_in_event": 20,
       "transfers_out_event": 25,
       "minutes": 0
     },
@@ -6634,7 +6634,7 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 29,
+      "transfers_in_event": 31,
       "transfers_out_event": 32,
       "minutes": 0
     },
@@ -6668,8 +6668,8 @@
       "news": "",
       "news_added": "2026-08-04T18:30:11.016909Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 87,
-      "transfers_out_event": 147,
+      "transfers_in_event": 93,
+      "transfers_out_event": 154,
       "minutes": 0
     },
     {
@@ -6685,8 +6685,8 @@
       "news": "Thigh injury - 75% chance of playing",
       "news_added": "2026-12-14T21:30:06.231567Z",
       "chance_of_playing_next_round": 75,
-      "transfers_in_event": 16632,
-      "transfers_out_event": 27941,
+      "transfers_in_event": 17324,
+      "transfers_out_event": 30550,
       "minutes": 1204
     },
     {
@@ -6719,8 +6719,8 @@
       "news": "Thigh injury - 75% chance of playing",
       "news_added": "2026-08-04T18:30:11.027155Z",
       "chance_of_playing_next_round": 75,
-      "transfers_in_event": 2,
-      "transfers_out_event": 17,
+      "transfers_in_event": 3,
+      "transfers_out_event": 18,
       "minutes": 0
     },
     {
@@ -6737,7 +6737,7 @@
       "news_added": "2026-08-17T13:50:27.145733Z",
       "chance_of_playing_next_round": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 165,
+      "transfers_out_event": 172,
       "minutes": 0
     },
     {
@@ -6754,7 +6754,7 @@
       "news_added": "2026-08-03T14:05:20.234842Z",
       "chance_of_playing_next_round": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 36,
+      "transfers_out_event": 37,
       "minutes": 0
     },
     {
@@ -6770,8 +6770,8 @@
       "news": "",
       "news_added": "2026-11-23T12:00:05.467109Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 8,
-      "transfers_out_event": 45,
+      "transfers_in_event": 12,
+      "transfers_out_event": 51,
       "minutes": 128
     },
     {
@@ -6787,8 +6787,8 @@
       "news": "Ankle injury - Unknown return date",
       "news_added": "2026-09-17T14:00:26.419938Z",
       "chance_of_playing_next_round": 0,
-      "transfers_in_event": 885,
-      "transfers_out_event": 1594,
+      "transfers_in_event": 942,
+      "transfers_out_event": 1712,
       "minutes": 5
     },
     {
@@ -6804,8 +6804,8 @@
       "news": "Groin injury - Unknown return date",
       "news_added": "2026-11-05T18:30:08.257672Z",
       "chance_of_playing_next_round": 0,
-      "transfers_in_event": 12,
-      "transfers_out_event": 9,
+      "transfers_in_event": 13,
+      "transfers_out_event": 11,
       "minutes": 106
     },
     {
@@ -6821,8 +6821,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 19698,
-      "transfers_out_event": 15892,
+      "transfers_in_event": 22407,
+      "transfers_out_event": 16674,
       "minutes": 1350
     },
     {
@@ -6838,7 +6838,7 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 33,
+      "transfers_in_event": 39,
       "transfers_out_event": 57,
       "minutes": 68
     },
@@ -6855,8 +6855,8 @@
       "news": "Calf injury - Unknown return date",
       "news_added": "2026-12-03T16:30:05.584185Z",
       "chance_of_playing_next_round": 0,
-      "transfers_in_event": 6,
-      "transfers_out_event": 193,
+      "transfers_in_event": 9,
+      "transfers_out_event": 208,
       "minutes": 700
     },
     {
@@ -6872,8 +6872,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 153,
-      "transfers_out_event": 551,
+      "transfers_in_event": 173,
+      "transfers_out_event": 598,
       "minutes": 455
     },
     {
@@ -6889,8 +6889,8 @@
       "news": "",
       "news_added": "2026-12-04T18:30:06.286524Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 5495,
-      "transfers_out_event": 4949,
+      "transfers_in_event": 6195,
+      "transfers_out_event": 5278,
       "minutes": 969
     },
     {
@@ -6906,8 +6906,8 @@
       "news": "",
       "news_added": "2026-10-16T13:00:08.314070Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 127,
-      "transfers_out_event": 89,
+      "transfers_in_event": 143,
+      "transfers_out_event": 90,
       "minutes": 522
     },
     {
@@ -6923,8 +6923,8 @@
       "news": "",
       "news_added": "2026-10-16T17:30:09.623338Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 43,
-      "transfers_out_event": 45,
+      "transfers_in_event": 49,
+      "transfers_out_event": 47,
       "minutes": 314
     },
     {
@@ -6940,8 +6940,8 @@
       "news": "",
       "news_added": "2026-09-09T10:00:08.919489Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 260,
-      "transfers_out_event": 102,
+      "transfers_in_event": 294,
+      "transfers_out_event": 115,
       "minutes": 59
     },
     {
@@ -6957,8 +6957,8 @@
       "news": "",
       "news_added": "2026-10-17T17:00:08.108262Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 199,
-      "transfers_out_event": 227,
+      "transfers_in_event": 226,
+      "transfers_out_event": 253,
       "minutes": 50
     },
     {
@@ -6974,8 +6974,8 @@
       "news": "",
       "news_added": "2026-12-03T20:00:06.462766Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 343,
-      "transfers_out_event": 794,
+      "transfers_in_event": 380,
+      "transfers_out_event": 835,
       "minutes": 369
     },
     {
@@ -6991,8 +6991,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 321,
-      "transfers_out_event": 253,
+      "transfers_in_event": 372,
+      "transfers_out_event": 270,
       "minutes": 620
     },
     {
@@ -7008,8 +7008,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 23,
-      "transfers_out_event": 23,
+      "transfers_in_event": 26,
+      "transfers_out_event": 25,
       "minutes": 18
     },
     {
@@ -7025,8 +7025,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 4149,
-      "transfers_out_event": 20198,
+      "transfers_in_event": 4411,
+      "transfers_out_event": 21784,
       "minutes": 1305
     },
     {
@@ -7042,8 +7042,8 @@
       "news": "",
       "news_added": "2026-10-19T15:30:08.949503Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 51,
-      "transfers_out_event": 100,
+      "transfers_in_event": 54,
+      "transfers_out_event": 108,
       "minutes": 874
     },
     {
@@ -7059,8 +7059,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 459,
-      "transfers_out_event": 1145,
+      "transfers_in_event": 489,
+      "transfers_out_event": 1295,
       "minutes": 990
     },
     {
@@ -7076,8 +7076,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 349,
-      "transfers_out_event": 4099,
+      "transfers_in_event": 382,
+      "transfers_out_event": 4423,
       "minutes": 0
     },
     {
@@ -7093,8 +7093,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 116,
-      "transfers_out_event": 603,
+      "transfers_in_event": 123,
+      "transfers_out_event": 656,
       "minutes": 0
     },
     {
@@ -7110,8 +7110,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 902,
-      "transfers_out_event": 1425,
+      "transfers_in_event": 967,
+      "transfers_out_event": 1532,
       "minutes": 47
     },
     {
@@ -7127,8 +7127,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 536,
-      "transfers_out_event": 6199,
+      "transfers_in_event": 579,
+      "transfers_out_event": 6745,
       "minutes": 1350
     },
     {
@@ -7144,8 +7144,8 @@
       "news": "",
       "news_added": "2026-11-21T17:00:05.582448Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 1275,
-      "transfers_out_event": 14301,
+      "transfers_in_event": 1347,
+      "transfers_out_event": 15604,
       "minutes": 1342
     },
     {
@@ -7161,8 +7161,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 2731,
-      "transfers_out_event": 2254,
+      "transfers_in_event": 2893,
+      "transfers_out_event": 2467,
       "minutes": 634
     },
     {
@@ -7179,7 +7179,7 @@
       "news_added": "2026-09-04T12:36:56.236331Z",
       "chance_of_playing_next_round": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 47,
+      "transfers_out_event": 49,
       "minutes": 0
     },
     {
@@ -7196,7 +7196,7 @@
       "news_added": "2026-12-04T14:30:06.267186Z",
       "chance_of_playing_next_round": 0,
       "transfers_in_event": 10,
-      "transfers_out_event": 1371,
+      "transfers_out_event": 1471,
       "minutes": 107
     },
     {
@@ -7212,8 +7212,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 42,
-      "transfers_out_event": 107,
+      "transfers_in_event": 45,
+      "transfers_out_event": 117,
       "minutes": 142
     },
     {
@@ -7230,7 +7230,7 @@
       "news_added": "2026-07-29T18:00:10.305484Z",
       "chance_of_playing_next_round": 100,
       "transfers_in_event": 2,
-      "transfers_out_event": 11,
+      "transfers_out_event": 12,
       "minutes": 108
     },
     {
@@ -7263,8 +7263,8 @@
       "news": "",
       "news_added": "2026-07-29T18:00:10.319370Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 49,
-      "transfers_out_event": 99,
+      "transfers_in_event": 50,
+      "transfers_out_event": 106,
       "minutes": 0
     },
     {
@@ -7280,8 +7280,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 40,
-      "transfers_out_event": 278,
+      "transfers_in_event": 49,
+      "transfers_out_event": 323,
       "minutes": 467
     },
     {
@@ -7314,8 +7314,8 @@
       "news": "",
       "news_added": "2026-09-19T15:30:10.126897Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 51,
-      "transfers_out_event": 199,
+      "transfers_in_event": 57,
+      "transfers_out_event": 220,
       "minutes": 904
     },
     {
@@ -7331,8 +7331,8 @@
       "news": "",
       "news_added": "2026-08-31T09:30:08.306145Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 421,
-      "transfers_out_event": 7637,
+      "transfers_in_event": 455,
+      "transfers_out_event": 8224,
       "minutes": 930
     },
     {
@@ -7349,7 +7349,7 @@
       "news_added": "2026-08-21T13:06:08.606019Z",
       "chance_of_playing_next_round": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 36,
+      "transfers_out_event": 38,
       "minutes": 0
     },
     {
@@ -7365,8 +7365,8 @@
       "news": "",
       "news_added": "2026-08-25T11:30:07.532993Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 9,
-      "transfers_out_event": 56,
+      "transfers_in_event": 11,
+      "transfers_out_event": 61,
       "minutes": 368
     },
     {
@@ -7399,8 +7399,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 261,
-      "transfers_out_event": 1491,
+      "transfers_in_event": 277,
+      "transfers_out_event": 1596,
       "minutes": 124
     },
     {
@@ -7416,8 +7416,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 1625,
-      "transfers_out_event": 5714,
+      "transfers_in_event": 1725,
+      "transfers_out_event": 6154,
       "minutes": 19
     },
     {
@@ -7434,7 +7434,7 @@
       "news_added": "2026-08-27T14:54:10.215357Z",
       "chance_of_playing_next_round": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 21,
+      "transfers_out_event": 23,
       "minutes": 0
     },
     {
@@ -7450,8 +7450,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 1271,
-      "transfers_out_event": 1809,
+      "transfers_in_event": 1469,
+      "transfers_out_event": 1948,
       "minutes": 42
     },
     {
@@ -7467,8 +7467,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 13,
-      "transfers_out_event": 39,
+      "transfers_in_event": 14,
+      "transfers_out_event": 43,
       "minutes": 0
     },
     {
@@ -7485,7 +7485,7 @@
       "news_added": "2026-08-25T14:04:09.529320Z",
       "chance_of_playing_next_round": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 18,
+      "transfers_out_event": 20,
       "minutes": 0
     },
     {
@@ -7501,8 +7501,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 24,
-      "transfers_out_event": 327,
+      "transfers_in_event": 26,
+      "transfers_out_event": 345,
       "minutes": 591
     },
     {
@@ -7518,8 +7518,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 305,
-      "transfers_out_event": 411,
+      "transfers_in_event": 324,
+      "transfers_out_event": 446,
       "minutes": 360
     },
     {
@@ -7535,8 +7535,8 @@
       "news": "",
       "news_added": "2026-08-25T11:30:07.678802Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 94,
-      "transfers_out_event": 291,
+      "transfers_in_event": 100,
+      "transfers_out_event": 333,
       "minutes": 637
     },
     {
@@ -7552,8 +7552,8 @@
       "news": "",
       "news_added": "2026-08-22T18:00:07.551930Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 581,
-      "transfers_out_event": 8337,
+      "transfers_in_event": 621,
+      "transfers_out_event": 9022,
       "minutes": 1230
     },
     {
@@ -7569,8 +7569,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 151,
-      "transfers_out_event": 2095,
+      "transfers_in_event": 167,
+      "transfers_out_event": 2272,
       "minutes": 987
     },
     {
@@ -7603,8 +7603,8 @@
       "news": "Hamstring injury - Unknown return date",
       "news_added": "2026-12-04T14:30:06.538624Z",
       "chance_of_playing_next_round": 0,
-      "transfers_in_event": 17,
-      "transfers_out_event": 346,
+      "transfers_in_event": 18,
+      "transfers_out_event": 374,
       "minutes": 868
     },
     {
@@ -7620,8 +7620,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 105,
-      "transfers_out_event": 318,
+      "transfers_in_event": 112,
+      "transfers_out_event": 364,
       "minutes": 338
     },
     {
@@ -7637,8 +7637,8 @@
       "news": "",
       "news_added": "2026-09-18T13:30:09.626858Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 1709,
-      "transfers_out_event": 1137,
+      "transfers_in_event": 1883,
+      "transfers_out_event": 1230,
       "minutes": 482
     },
     {
@@ -7655,7 +7655,7 @@
       "news_added": "2026-09-01T13:12:39.210133Z",
       "chance_of_playing_next_round": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 172,
+      "transfers_out_event": 188,
       "minutes": 0
     },
     {
@@ -7671,8 +7671,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 351,
-      "transfers_out_event": 954,
+      "transfers_in_event": 371,
+      "transfers_out_event": 1008,
       "minutes": 259
     },
     {
@@ -7688,8 +7688,8 @@
       "news": "",
       "news_added": "2026-08-30T16:00:08.564382Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 229,
-      "transfers_out_event": 447,
+      "transfers_in_event": 240,
+      "transfers_out_event": 511,
       "minutes": 218
     },
     {
@@ -7700,13 +7700,13 @@
       "now_cost": 49,
       "form": "3.4",
       "total_points": 75,
-      "selected_by_percent": "11.8",
+      "selected_by_percent": "11.9",
       "status": "a",
       "news": "",
       "news_added": "2026-11-28T16:30:05.673310Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 36796,
-      "transfers_out_event": 7861,
+      "transfers_in_event": 39656,
+      "transfers_out_event": 8621,
       "minutes": 1165
     },
     {
@@ -7722,8 +7722,8 @@
       "news": "",
       "news_added": "2026-12-02T19:30:06.084503Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 5442,
-      "transfers_out_event": 234,
+      "transfers_in_event": 5834,
+      "transfers_out_event": 274,
       "minutes": 983
     },
     {
@@ -7739,8 +7739,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 15498,
-      "transfers_out_event": 3173,
+      "transfers_in_event": 16593,
+      "transfers_out_event": 3452,
       "minutes": 1271
     },
     {
@@ -7768,13 +7768,13 @@
       "now_cost": 54,
       "form": "4.6",
       "total_points": 79,
-      "selected_by_percent": "13.2",
+      "selected_by_percent": "13.3",
       "status": "a",
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 148509,
-      "transfers_out_event": 2947,
+      "transfers_in_event": 158467,
+      "transfers_out_event": 3328,
       "minutes": 1350
     },
     {
@@ -7790,8 +7790,8 @@
       "news": "",
       "news_added": "2026-12-11T13:30:06.379440Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 380,
-      "transfers_out_event": 2511,
+      "transfers_in_event": 408,
+      "transfers_out_event": 2703,
       "minutes": 771
     },
     {
@@ -7802,13 +7802,13 @@
       "now_cost": 57,
       "form": "4.2",
       "total_points": 49,
-      "selected_by_percent": "1.2",
+      "selected_by_percent": "1.1",
       "status": "i",
       "news": "Thigh injury - Expected back 1 Jan",
       "news_added": "2026-12-05T19:00:05.944794Z",
       "chance_of_playing_next_round": 0,
-      "transfers_in_event": 75,
-      "transfers_out_event": 41096,
+      "transfers_in_event": 80,
+      "transfers_out_event": 43268,
       "minutes": 735
     },
     {
@@ -7824,8 +7824,8 @@
       "news": "Foot injury - Unknown return date",
       "news_added": "2026-12-11T13:30:06.410658Z",
       "chance_of_playing_next_round": 0,
-      "transfers_in_event": 6,
-      "transfers_out_event": 1085,
+      "transfers_in_event": 8,
+      "transfers_out_event": 1169,
       "minutes": 379
     },
     {
@@ -7841,8 +7841,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 4215,
-      "transfers_out_event": 1456,
+      "transfers_in_event": 4544,
+      "transfers_out_event": 1587,
       "minutes": 1350
     },
     {
@@ -7858,8 +7858,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 4184,
-      "transfers_out_event": 1581,
+      "transfers_in_event": 4567,
+      "transfers_out_event": 1713,
       "minutes": 492
     },
     {
@@ -7876,7 +7876,7 @@
       "news_added": "2026-09-02T16:04:47.189648Z",
       "chance_of_playing_next_round": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 4,
+      "transfers_out_event": 5,
       "minutes": 0
     },
     {
@@ -7909,8 +7909,8 @@
       "news": "",
       "news_added": "2026-12-03T17:00:06.309217Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 69,
-      "transfers_out_event": 75,
+      "transfers_in_event": 73,
+      "transfers_out_event": 81,
       "minutes": 161
     },
     {
@@ -7926,8 +7926,8 @@
       "news": "",
       "news_added": "2026-08-14T23:00:06.272027Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 21,
-      "transfers_out_event": 21,
+      "transfers_in_event": 23,
+      "transfers_out_event": 24,
       "minutes": 11
     },
     {
@@ -7943,8 +7943,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 840,
-      "transfers_out_event": 771,
+      "transfers_in_event": 908,
+      "transfers_out_event": 841,
       "minutes": 986
     },
     {
@@ -7955,13 +7955,13 @@
       "now_cost": 64,
       "form": "6.6",
       "total_points": 72,
-      "selected_by_percent": "26.8",
+      "selected_by_percent": "26.9",
       "status": "a",
       "news": "",
       "news_added": "2026-11-05T18:30:07.960444Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 184271,
-      "transfers_out_event": 32467,
+      "transfers_in_event": 194177,
+      "transfers_out_event": 34790,
       "minutes": 1299
     },
     {
@@ -7977,8 +7977,8 @@
       "news": "",
       "news_added": "2026-12-11T13:30:06.448669Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 534,
-      "transfers_out_event": 587,
+      "transfers_in_event": 567,
+      "transfers_out_event": 633,
       "minutes": 256
     },
     {
@@ -8011,8 +8011,8 @@
       "news": "Knee injury - Unknown return date",
       "news_added": "2026-07-29T18:00:10.338170Z",
       "chance_of_playing_next_round": 0,
-      "transfers_in_event": 60,
-      "transfers_out_event": 92,
+      "transfers_in_event": 62,
+      "transfers_out_event": 98,
       "minutes": 0
     },
     {
@@ -8023,13 +8023,13 @@
       "now_cost": 52,
       "form": "4.6",
       "total_points": 77,
-      "selected_by_percent": "10.5",
+      "selected_by_percent": "10.6",
       "status": "a",
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 53344,
-      "transfers_out_event": 4178,
+      "transfers_in_event": 56893,
+      "transfers_out_event": 4650,
       "minutes": 1350
     },
     {
@@ -8045,8 +8045,8 @@
       "news": "",
       "news_added": "2026-10-25T17:00:10.080582Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 11566,
-      "transfers_out_event": 708,
+      "transfers_in_event": 12313,
+      "transfers_out_event": 792,
       "minutes": 1118
     },
     {
@@ -8062,8 +8062,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 61,
-      "transfers_out_event": 118,
+      "transfers_in_event": 68,
+      "transfers_out_event": 144,
       "minutes": 0
     },
     {
@@ -8079,8 +8079,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 111,
-      "transfers_out_event": 277,
+      "transfers_in_event": 117,
+      "transfers_out_event": 306,
       "minutes": 0
     },
     {
@@ -8096,8 +8096,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 105,
-      "transfers_out_event": 310,
+      "transfers_in_event": 115,
+      "transfers_out_event": 322,
       "minutes": 0
     },
     {
@@ -8113,8 +8113,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 74,
-      "transfers_out_event": 932,
+      "transfers_in_event": 86,
+      "transfers_out_event": 982,
       "minutes": 0
     },
     {
@@ -8130,8 +8130,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 53,
-      "transfers_out_event": 60,
+      "transfers_in_event": 60,
+      "transfers_out_event": 67,
       "minutes": 161
     },
     {
@@ -8147,8 +8147,8 @@
       "news": "",
       "news_added": "2026-10-08T14:00:12.276121Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 25,
-      "transfers_out_event": 34,
+      "transfers_in_event": 29,
+      "transfers_out_event": 37,
       "minutes": 11
     },
     {
@@ -8164,8 +8164,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 4371,
-      "transfers_out_event": 6599,
+      "transfers_in_event": 4640,
+      "transfers_out_event": 7213,
       "minutes": 1350
     },
     {
@@ -8181,8 +8181,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 45,
-      "transfers_out_event": 151,
+      "transfers_in_event": 48,
+      "transfers_out_event": 161,
       "minutes": 0
     },
     {
@@ -8198,8 +8198,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 187,
-      "transfers_out_event": 989,
+      "transfers_in_event": 200,
+      "transfers_out_event": 1057,
       "minutes": 0
     },
     {
@@ -8216,7 +8216,7 @@
       "news_added": "2026-08-18T14:11:18.638344Z",
       "chance_of_playing_next_round": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 10,
+      "transfers_out_event": 12,
       "minutes": 0
     },
     {
@@ -8249,8 +8249,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 77,
-      "transfers_out_event": 162,
+      "transfers_in_event": 79,
+      "transfers_out_event": 171,
       "minutes": 0
     },
     {
@@ -8261,13 +8261,13 @@
       "now_cost": 65,
       "form": "2.6",
       "total_points": 56,
-      "selected_by_percent": "13.8",
+      "selected_by_percent": "13.7",
       "status": "d",
       "news": "Knee injury - 50% chance of playing",
       "news_added": "2026-12-10T07:00:06.082425Z",
       "chance_of_playing_next_round": 50,
-      "transfers_in_event": 523,
-      "transfers_out_event": 107017,
+      "transfers_in_event": 553,
+      "transfers_out_event": 114113,
       "minutes": 1260
     },
     {
@@ -8283,8 +8283,8 @@
       "news": "",
       "news_added": "2026-12-05T12:30:05.588486Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 473,
-      "transfers_out_event": 709,
+      "transfers_in_event": 516,
+      "transfers_out_event": 763,
       "minutes": 299
     },
     {
@@ -8295,13 +8295,13 @@
       "now_cost": 52,
       "form": "3.6",
       "total_points": 43,
-      "selected_by_percent": "1.8",
+      "selected_by_percent": "1.7",
       "status": "a",
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 1222,
-      "transfers_out_event": 1800,
+      "transfers_in_event": 1312,
+      "transfers_out_event": 2006,
       "minutes": 1209
     },
     {
@@ -8312,13 +8312,13 @@
       "now_cost": 49,
       "form": "1.4",
       "total_points": 10,
-      "selected_by_percent": "0.0",
+      "selected_by_percent": "0.1",
       "status": "a",
       "news": "",
       "news_added": "2026-07-26T08:30:10.078473Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 288,
-      "transfers_out_event": 84,
+      "transfers_in_event": 305,
+      "transfers_out_event": 93,
       "minutes": 105
     },
     {
@@ -8335,7 +8335,7 @@
       "news_added": "2026-07-23T12:01:23.565711Z",
       "chance_of_playing_next_round": 0,
       "transfers_in_event": 20,
-      "transfers_out_event": 11,
+      "transfers_out_event": 12,
       "minutes": 0
     },
     {
@@ -8351,8 +8351,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 68,
-      "transfers_out_event": 149,
+      "transfers_in_event": 76,
+      "transfers_out_event": 158,
       "minutes": 0
     },
     {
@@ -8368,8 +8368,8 @@
       "news": "",
       "news_added": "2026-10-06T00:30:10.323830Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 35581,
-      "transfers_out_event": 6072,
+      "transfers_in_event": 38145,
+      "transfers_out_event": 6858,
       "minutes": 1312
     },
     {
@@ -8386,7 +8386,7 @@
       "news_added": "2026-07-23T12:01:23.596909Z",
       "chance_of_playing_next_round": 0,
       "transfers_in_event": 32,
-      "transfers_out_event": 58,
+      "transfers_out_event": 61,
       "minutes": 0
     },
     {
@@ -8402,8 +8402,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 59,
-      "transfers_out_event": 115,
+      "transfers_in_event": 69,
+      "transfers_out_event": 123,
       "minutes": 137
     },
     {
@@ -8420,7 +8420,7 @@
       "news_added": "2026-08-26T14:05:26.748768Z",
       "chance_of_playing_next_round": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 61,
+      "transfers_out_event": 65,
       "minutes": 0
     },
     {
@@ -8436,8 +8436,8 @@
       "news": "",
       "news_added": "2026-10-25T17:00:09.888666Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 102725,
-      "transfers_out_event": 48564,
+      "transfers_in_event": 108795,
+      "transfers_out_event": 52567,
       "minutes": 1231
     },
     {
@@ -8453,8 +8453,8 @@
       "news": "",
       "news_added": "2026-11-22T16:30:05.520808Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 2443,
-      "transfers_out_event": 4957,
+      "transfers_in_event": 2638,
+      "transfers_out_event": 5329,
       "minutes": 691
     },
     {
@@ -8470,8 +8470,8 @@
       "news": "",
       "news_added": "2026-10-17T15:00:08.293301Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 13254,
-      "transfers_out_event": 47749,
+      "transfers_in_event": 14130,
+      "transfers_out_event": 51060,
       "minutes": 1021
     },
     {
@@ -8487,8 +8487,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 1744,
-      "transfers_out_event": 7006,
+      "transfers_in_event": 1842,
+      "transfers_out_event": 7379,
       "minutes": 433
     },
     {
@@ -8504,8 +8504,8 @@
       "news": "",
       "news_added": "2026-08-27T13:30:07.598926Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 38,
-      "transfers_out_event": 55,
+      "transfers_in_event": 43,
+      "transfers_out_event": 62,
       "minutes": 2
     },
     {
@@ -8522,7 +8522,7 @@
       "news_added": "2026-11-03T17:00:09.626695Z",
       "chance_of_playing_next_round": 0,
       "transfers_in_event": 14,
-      "transfers_out_event": 851,
+      "transfers_out_event": 915,
       "minutes": 341
     },
     {
@@ -8538,8 +8538,8 @@
       "news": "",
       "news_added": "2026-12-05T14:00:06.577452Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 960,
-      "transfers_out_event": 2657,
+      "transfers_in_event": 1043,
+      "transfers_out_event": 2815,
       "minutes": 1007
     },
     {
@@ -8556,7 +8556,7 @@
       "news_added": "2026-08-16T18:30:07.426408Z",
       "chance_of_playing_next_round": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 7,
+      "transfers_out_event": 8,
       "minutes": 0
     },
     {
@@ -8573,7 +8573,7 @@
       "news_added": "2026-12-15T15:30:05.386794Z",
       "chance_of_playing_next_round": 0,
       "transfers_in_event": 29,
-      "transfers_out_event": 78,
+      "transfers_out_event": 92,
       "minutes": 0
     },
     {
@@ -8589,8 +8589,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 548,
-      "transfers_out_event": 236,
+      "transfers_in_event": 577,
+      "transfers_out_event": 250,
       "minutes": 450
     },
     {
@@ -8623,8 +8623,8 @@
       "news": "",
       "news_added": "2026-11-26T03:30:05.640103Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 468,
-      "transfers_out_event": 1454,
+      "transfers_in_event": 485,
+      "transfers_out_event": 1543,
       "minutes": 718
     },
     {
@@ -8640,8 +8640,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 59,
-      "transfers_out_event": 287,
+      "transfers_in_event": 61,
+      "transfers_out_event": 303,
       "minutes": 1
     },
     {
@@ -8652,13 +8652,13 @@
       "now_cost": 93,
       "form": "2.6",
       "total_points": 74,
-      "selected_by_percent": "26.6",
+      "selected_by_percent": "26.5",
       "status": "a",
       "news": "",
       "news_added": "2026-09-27T10:30:09.051435Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 11255,
-      "transfers_out_event": 223027,
+      "transfers_in_event": 11900,
+      "transfers_out_event": 236274,
       "minutes": 1153
     },
     {
@@ -8674,8 +8674,8 @@
       "news": "Achilles injury - Unknown return date",
       "news_added": "2026-07-23T12:01:23.643771Z",
       "chance_of_playing_next_round": 0,
-      "transfers_in_event": 124,
-      "transfers_out_event": 115,
+      "transfers_in_event": 125,
+      "transfers_out_event": 118,
       "minutes": 0
     },
     {
@@ -8691,8 +8691,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 45,
-      "transfers_out_event": 127,
+      "transfers_in_event": 46,
+      "transfers_out_event": 137,
       "minutes": 184
     },
     {
@@ -8708,8 +8708,8 @@
       "news": "",
       "news_added": "2026-07-23T12:01:23.659279Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 242,
-      "transfers_out_event": 438,
+      "transfers_in_event": 257,
+      "transfers_out_event": 464,
       "minutes": 0
     },
     {
@@ -8742,8 +8742,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 20577,
-      "transfers_out_event": 5387,
+      "transfers_in_event": 21732,
+      "transfers_out_event": 5955,
       "minutes": 1019
     },
     {
@@ -8759,8 +8759,8 @@
       "news": "",
       "news_added": "2026-12-05T14:00:06.817305Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 3194,
-      "transfers_out_event": 17052,
+      "transfers_in_event": 3417,
+      "transfers_out_event": 17994,
       "minutes": 809
     },
     {
@@ -8777,7 +8777,7 @@
       "news_added": null,
       "chance_of_playing_next_round": null,
       "transfers_in_event": 41,
-      "transfers_out_event": 19,
+      "transfers_out_event": 21,
       "minutes": 0
     },
     {
@@ -8793,8 +8793,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 143,
-      "transfers_out_event": 12,
+      "transfers_in_event": 158,
+      "transfers_out_event": 13,
       "minutes": 0
     },
     {
@@ -8810,8 +8810,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 15940,
-      "transfers_out_event": 9359,
+      "transfers_in_event": 16884,
+      "transfers_out_event": 10076,
       "minutes": 927
     },
     {
@@ -8827,8 +8827,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 12787,
-      "transfers_out_event": 5547,
+      "transfers_in_event": 13489,
+      "transfers_out_event": 6054,
       "minutes": 1079
     },
     {
@@ -8844,8 +8844,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 4980,
-      "transfers_out_event": 9963,
+      "transfers_in_event": 5456,
+      "transfers_out_event": 10669,
       "minutes": 1350
     },
     {
@@ -8862,7 +8862,7 @@
       "news_added": null,
       "chance_of_playing_next_round": null,
       "transfers_in_event": 19,
-      "transfers_out_event": 22,
+      "transfers_out_event": 26,
       "minutes": 0
     },
     {
@@ -8878,8 +8878,8 @@
       "news": "",
       "news_added": "2026-10-19T15:30:09.078291Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 5079,
-      "transfers_out_event": 13425,
+      "transfers_in_event": 5576,
+      "transfers_out_event": 14095,
       "minutes": 543
     },
     {
@@ -8895,8 +8895,8 @@
       "news": "",
       "news_added": "2026-11-07T21:30:08.741792Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 9975,
-      "transfers_out_event": 18071,
+      "transfers_in_event": 10720,
+      "transfers_out_event": 19231,
       "minutes": 1170
     },
     {
@@ -8912,8 +8912,8 @@
       "news": "",
       "news_added": "2026-11-20T15:30:06.460505Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 685,
-      "transfers_out_event": 1600,
+      "transfers_in_event": 746,
+      "transfers_out_event": 1734,
       "minutes": 783
     },
     {
@@ -8929,8 +8929,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 1284,
-      "transfers_out_event": 3626,
+      "transfers_in_event": 1399,
+      "transfers_out_event": 3892,
       "minutes": 1170
     },
     {
@@ -8946,8 +8946,8 @@
       "news": "",
       "news_added": "2026-11-07T21:30:08.752464Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 23358,
-      "transfers_out_event": 20307,
+      "transfers_in_event": 25126,
+      "transfers_out_event": 21787,
       "minutes": 1006
     },
     {
@@ -8963,8 +8963,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 128,
-      "transfers_out_event": 292,
+      "transfers_in_event": 154,
+      "transfers_out_event": 306,
       "minutes": 0
     },
     {
@@ -8980,8 +8980,8 @@
       "news": "",
       "news_added": "2026-11-20T15:30:06.486420Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 1844,
-      "transfers_out_event": 1317,
+      "transfers_in_event": 2026,
+      "transfers_out_event": 1412,
       "minutes": 912
     },
     {
@@ -9014,8 +9014,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 102,
-      "transfers_out_event": 227,
+      "transfers_in_event": 111,
+      "transfers_out_event": 246,
       "minutes": 101
     },
     {
@@ -9031,8 +9031,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 24,
-      "transfers_out_event": 25,
+      "transfers_in_event": 27,
+      "transfers_out_event": 26,
       "minutes": 1
     },
     {
@@ -9048,8 +9048,8 @@
       "news": "",
       "news_added": "2026-10-17T17:30:09.977110Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 7915,
-      "transfers_out_event": 6094,
+      "transfers_in_event": 8467,
+      "transfers_out_event": 6654,
       "minutes": 691
     },
     {
@@ -9065,8 +9065,8 @@
       "news": "",
       "news_added": "2026-09-13T17:00:09.433455Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 254,
-      "transfers_out_event": 3945,
+      "transfers_in_event": 274,
+      "transfers_out_event": 4182,
       "minutes": 488
     },
     {
@@ -9077,13 +9077,13 @@
       "now_cost": 75,
       "form": "0.6",
       "total_points": 57,
-      "selected_by_percent": "19.2",
+      "selected_by_percent": "19.1",
       "status": "a",
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 4663,
-      "transfers_out_event": 107690,
+      "transfers_in_event": 5900,
+      "transfers_out_event": 112563,
       "minutes": 603
     },
     {
@@ -9099,8 +9099,8 @@
       "news": "",
       "news_added": "2026-08-18T17:00:08.385597Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 15363,
-      "transfers_out_event": 7030,
+      "transfers_in_event": 16225,
+      "transfers_out_event": 7666,
       "minutes": 746
     },
     {
@@ -9117,7 +9117,7 @@
       "news_added": "2026-07-23T12:01:23.675537Z",
       "chance_of_playing_next_round": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 0,
+      "transfers_out_event": 1,
       "minutes": 0
     },
     {
@@ -9134,7 +9134,7 @@
       "news_added": "2026-08-20T14:02:58.154273Z",
       "chance_of_playing_next_round": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 3,
+      "transfers_out_event": 5,
       "minutes": 0
     },
     {
@@ -9151,7 +9151,7 @@
       "news_added": "2026-12-05T21:30:05.970410Z",
       "chance_of_playing_next_round": 75,
       "transfers_in_event": 1,
-      "transfers_out_event": 88,
+      "transfers_out_event": 95,
       "minutes": 173
     },
     {
@@ -9202,7 +9202,7 @@
       "news_added": "2026-09-03T10:34:10.733520Z",
       "chance_of_playing_next_round": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 36,
+      "transfers_out_event": 40,
       "minutes": 0
     },
     {
@@ -9219,7 +9219,7 @@
       "news_added": "2026-09-02T16:02:01.136760Z",
       "chance_of_playing_next_round": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 2,
+      "transfers_out_event": 3,
       "minutes": 0
     },
     {
@@ -9235,8 +9235,8 @@
       "news": "",
       "news_added": "2026-10-19T13:00:10.543876Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 61772,
-      "transfers_out_event": 6394,
+      "transfers_in_event": 65427,
+      "transfers_out_event": 7104,
       "minutes": 1339
     },
     {
@@ -9252,8 +9252,8 @@
       "news": "",
       "news_added": "2026-12-02T21:30:06.372340Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 17341,
-      "transfers_out_event": 2573,
+      "transfers_in_event": 18155,
+      "transfers_out_event": 2818,
       "minutes": 1220
     },
     {
@@ -9270,7 +9270,7 @@
       "news_added": null,
       "chance_of_playing_next_round": null,
       "transfers_in_event": 21,
-      "transfers_out_event": 26,
+      "transfers_out_event": 28,
       "minutes": 0
     },
     {
@@ -9286,8 +9286,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 1770,
-      "transfers_out_event": 1307,
+      "transfers_in_event": 1897,
+      "transfers_out_event": 1405,
       "minutes": 556
     },
     {
@@ -9303,8 +9303,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 151,
-      "transfers_out_event": 242,
+      "transfers_in_event": 159,
+      "transfers_out_event": 267,
       "minutes": 32
     },
     {
@@ -9320,8 +9320,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 150,
-      "transfers_out_event": 379,
+      "transfers_in_event": 160,
+      "transfers_out_event": 402,
       "minutes": 1
     },
     {
@@ -9337,8 +9337,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 74,
-      "transfers_out_event": 67,
+      "transfers_in_event": 76,
+      "transfers_out_event": 71,
       "minutes": 41
     },
     {
@@ -9354,8 +9354,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 58,
-      "transfers_out_event": 106,
+      "transfers_in_event": 59,
+      "transfers_out_event": 113,
       "minutes": 0
     },
     {
@@ -9371,8 +9371,8 @@
       "news": "",
       "news_added": "2026-07-23T12:01:23.321726Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 421,
-      "transfers_out_event": 2238,
+      "transfers_in_event": 442,
+      "transfers_out_event": 2392,
       "minutes": 1025
     },
     {
@@ -9388,8 +9388,8 @@
       "news": "Hamstring injury - Expected back 1 Feb",
       "news_added": "2026-11-03T22:00:07.995956Z",
       "chance_of_playing_next_round": 0,
-      "transfers_in_event": 13,
-      "transfers_out_event": 349,
+      "transfers_in_event": 16,
+      "transfers_out_event": 374,
       "minutes": 232
     },
     {
@@ -9405,8 +9405,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 544,
-      "transfers_out_event": 823,
+      "transfers_in_event": 568,
+      "transfers_out_event": 887,
       "minutes": 506
     },
     {
@@ -9422,8 +9422,8 @@
       "news": "",
       "news_added": "2026-11-20T17:00:04.943349Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 23,
-      "transfers_out_event": 35,
+      "transfers_in_event": 24,
+      "transfers_out_event": 36,
       "minutes": 0
     },
     {
@@ -9439,8 +9439,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 564,
-      "transfers_out_event": 13148,
+      "transfers_in_event": 598,
+      "transfers_out_event": 14205,
       "minutes": 1350
     },
     {
@@ -9457,7 +9457,7 @@
       "news_added": "2026-08-10T14:02:28.608415Z",
       "chance_of_playing_next_round": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 4,
+      "transfers_out_event": 5,
       "minutes": 0
     },
     {
@@ -9473,8 +9473,8 @@
       "news": "",
       "news_added": "2026-08-15T16:00:07.854151Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 109,
-      "transfers_out_event": 117,
+      "transfers_in_event": 128,
+      "transfers_out_event": 127,
       "minutes": 0
     },
     {
@@ -9490,8 +9490,8 @@
       "news": "",
       "news_added": "2026-11-14T10:00:05.646862Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 172,
-      "transfers_out_event": 597,
+      "transfers_in_event": 182,
+      "transfers_out_event": 647,
       "minutes": 421
     },
     {
@@ -9507,8 +9507,8 @@
       "news": "Unspecified injury - 75% chance of playing",
       "news_added": "2026-12-13T19:00:06.276940Z",
       "chance_of_playing_next_round": 75,
-      "transfers_in_event": 216,
-      "transfers_out_event": 833,
+      "transfers_in_event": 217,
+      "transfers_out_event": 897,
       "minutes": 256
     },
     {
@@ -9524,8 +9524,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 546,
-      "transfers_out_event": 2156,
+      "transfers_in_event": 572,
+      "transfers_out_event": 2343,
       "minutes": 1083
     },
     {
@@ -9541,8 +9541,8 @@
       "news": "",
       "news_added": "2026-12-05T19:00:06.023910Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 934,
-      "transfers_out_event": 5174,
+      "transfers_in_event": 1006,
+      "transfers_out_event": 5597,
       "minutes": 1179
     },
     {
@@ -9559,7 +9559,7 @@
       "news_added": "2026-12-07T15:00:06.115927Z",
       "chance_of_playing_next_round": 25,
       "transfers_in_event": 15,
-      "transfers_out_event": 1735,
+      "transfers_out_event": 1847,
       "minutes": 791
     },
     {
@@ -9575,8 +9575,8 @@
       "news": "Hamstring injury - Unknown return date",
       "news_added": "2026-12-05T17:00:06.700257Z",
       "chance_of_playing_next_round": 0,
-      "transfers_in_event": 33,
-      "transfers_out_event": 1042,
+      "transfers_in_event": 35,
+      "transfers_out_event": 1113,
       "minutes": 630
     },
     {
@@ -9592,8 +9592,8 @@
       "news": "",
       "news_added": "2026-12-13T20:30:06.295758Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 153,
-      "transfers_out_event": 284,
+      "transfers_in_event": 165,
+      "transfers_out_event": 305,
       "minutes": 340
     },
     {
@@ -9609,8 +9609,8 @@
       "news": "",
       "news_added": "2026-11-30T16:30:06.615649Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 121,
-      "transfers_out_event": 379,
+      "transfers_in_event": 131,
+      "transfers_out_event": 405,
       "minutes": 271
     },
     {
@@ -9626,8 +9626,8 @@
       "news": "",
       "news_added": "2026-12-05T22:30:06.051830Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 770,
-      "transfers_out_event": 3103,
+      "transfers_in_event": 812,
+      "transfers_out_event": 3407,
       "minutes": 695
     },
     {
@@ -9643,8 +9643,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 107,
-      "transfers_out_event": 273,
+      "transfers_in_event": 115,
+      "transfers_out_event": 290,
       "minutes": 0
     },
     {
@@ -9661,7 +9661,7 @@
       "news_added": "2026-08-18T14:12:31.904433Z",
       "chance_of_playing_next_round": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 4,
+      "transfers_out_event": 5,
       "minutes": 0
     },
     {
@@ -9672,13 +9672,13 @@
       "now_cost": 117,
       "form": "5.2",
       "total_points": 71,
-      "selected_by_percent": "20.8",
+      "selected_by_percent": "20.7",
       "status": "a",
       "news": "",
       "news_added": "2026-11-27T13:00:06.141043Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 7735,
-      "transfers_out_event": 76295,
+      "transfers_in_event": 7982,
+      "transfers_out_event": 82758,
       "minutes": 1260
     },
     {
@@ -9694,8 +9694,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 3315,
-      "transfers_out_event": 49722,
+      "transfers_in_event": 3602,
+      "transfers_out_event": 53675,
       "minutes": 1168
     },
     {
@@ -9711,8 +9711,8 @@
       "news": "Unspecified injury - 75% chance of playing",
       "news_added": "2026-12-13T19:00:06.308632Z",
       "chance_of_playing_next_round": 75,
-      "transfers_in_event": 5062,
-      "transfers_out_event": 66750,
+      "transfers_in_event": 5093,
+      "transfers_out_event": 72167,
       "minutes": 872
     },
     {
@@ -9728,8 +9728,8 @@
       "news": "",
       "news_added": "2026-10-20T20:00:09.925594Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 1516,
-      "transfers_out_event": 528,
+      "transfers_in_event": 1642,
+      "transfers_out_event": 557,
       "minutes": 397
     },
     {
@@ -9745,8 +9745,8 @@
       "news": "",
       "news_added": "2026-08-15T16:00:07.879135Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 352,
-      "transfers_out_event": 307,
+      "transfers_in_event": 370,
+      "transfers_out_event": 343,
       "minutes": 376
     },
     {
@@ -9762,8 +9762,8 @@
       "news": "",
       "news_added": "2026-10-31T17:30:08.280248Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 174,
-      "transfers_out_event": 728,
+      "transfers_in_event": 189,
+      "transfers_out_event": 789,
       "minutes": 474
     },
     {
@@ -9779,8 +9779,8 @@
       "news": "",
       "news_added": "2026-12-06T21:00:06.667965Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 330,
-      "transfers_out_event": 2093,
+      "transfers_in_event": 366,
+      "transfers_out_event": 2204,
       "minutes": 859
     },
     {
@@ -9796,7 +9796,7 @@
       "news": "Knee injury - Unknown return date",
       "news_added": "2026-07-23T12:01:23.706702Z",
       "chance_of_playing_next_round": 0,
-      "transfers_in_event": 10,
+      "transfers_in_event": 14,
       "transfers_out_event": 5,
       "minutes": 0
     },
@@ -9830,8 +9830,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 265,
-      "transfers_out_event": 231,
+      "transfers_in_event": 277,
+      "transfers_out_event": 239,
       "minutes": 84
     },
     {
@@ -9864,8 +9864,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 60,
-      "transfers_out_event": 173,
+      "transfers_in_event": 63,
+      "transfers_out_event": 188,
       "minutes": 0
     },
     {
@@ -9881,8 +9881,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 117,
-      "transfers_out_event": 478,
+      "transfers_in_event": 122,
+      "transfers_out_event": 507,
       "minutes": 0
     },
     {
@@ -9898,8 +9898,8 @@
       "news": "Shin injury - Unknown return date",
       "news_added": "2026-09-20T19:30:08.505755Z",
       "chance_of_playing_next_round": 0,
-      "transfers_in_event": 49,
-      "transfers_out_event": 616,
+      "transfers_in_event": 50,
+      "transfers_out_event": 660,
       "minutes": 76
     },
     {
@@ -9915,8 +9915,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 623,
-      "transfers_out_event": 1568,
+      "transfers_in_event": 657,
+      "transfers_out_event": 1678,
       "minutes": 345
     },
     {
@@ -9933,7 +9933,7 @@
       "news_added": "2026-09-14T16:12:42.090874Z",
       "chance_of_playing_next_round": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 721,
+      "transfers_out_event": 768,
       "minutes": 0
     },
     {
@@ -9949,7 +9949,7 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 43,
+      "transfers_in_event": 47,
       "transfers_out_event": 4,
       "minutes": 0
     },
@@ -9966,8 +9966,8 @@
       "news": "",
       "news_added": "2026-09-14T21:30:07.343728Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 154,
-      "transfers_out_event": 230,
+      "transfers_in_event": 165,
+      "transfers_out_event": 242,
       "minutes": 682
     },
     {
@@ -9983,8 +9983,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 144,
-      "transfers_out_event": 854,
+      "transfers_in_event": 159,
+      "transfers_out_event": 917,
       "minutes": 0
     },
     {
@@ -10000,8 +10000,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 39,
-      "transfers_out_event": 38,
+      "transfers_in_event": 57,
+      "transfers_out_event": 40,
       "minutes": 0
     },
     {
@@ -10017,8 +10017,8 @@
       "news": "Hamstring injury - Unknown return date",
       "news_added": "2026-09-10T16:00:09.127466Z",
       "chance_of_playing_next_round": 0,
-      "transfers_in_event": 35,
-      "transfers_out_event": 47,
+      "transfers_in_event": 37,
+      "transfers_out_event": 48,
       "minutes": 0
     },
     {
@@ -10034,8 +10034,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 15492,
-      "transfers_out_event": 4869,
+      "transfers_in_event": 16318,
+      "transfers_out_event": 5373,
       "minutes": 1165
     },
     {
@@ -10051,8 +10051,8 @@
       "news": "",
       "news_added": "2026-08-15T16:30:07.209742Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 150,
-      "transfers_out_event": 444,
+      "transfers_in_event": 166,
+      "transfers_out_event": 468,
       "minutes": 210
     },
     {
@@ -10068,8 +10068,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 402,
-      "transfers_out_event": 1244,
+      "transfers_in_event": 432,
+      "transfers_out_event": 1342,
       "minutes": 633
     },
     {
@@ -10085,8 +10085,8 @@
       "news": "",
       "news_added": "2026-08-23T18:00:08.367241Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 3288,
-      "transfers_out_event": 1230,
+      "transfers_in_event": 3526,
+      "transfers_out_event": 1386,
       "minutes": 719
     },
     {
@@ -10102,8 +10102,8 @@
       "news": "",
       "news_added": "2026-11-21T19:30:06.216627Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 44371,
-      "transfers_out_event": 21796,
+      "transfers_in_event": 47167,
+      "transfers_out_event": 24014,
       "minutes": 1349
     },
     {
@@ -10119,8 +10119,8 @@
       "news": "Hamstring injury - Unknown return date",
       "news_added": "2026-12-06T14:30:06.617747Z",
       "chance_of_playing_next_round": 0,
-      "transfers_in_event": 16,
-      "transfers_out_event": 534,
+      "transfers_in_event": 17,
+      "transfers_out_event": 570,
       "minutes": 183
     },
     {
@@ -10137,7 +10137,7 @@
       "news_added": "2026-08-12T14:05:29.224600Z",
       "chance_of_playing_next_round": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 28,
+      "transfers_out_event": 32,
       "minutes": 0
     },
     {
@@ -10148,13 +10148,13 @@
       "now_cost": 65,
       "form": "7.2",
       "total_points": 80,
-      "selected_by_percent": "24.2",
+      "selected_by_percent": "24.1",
       "status": "a",
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 80454,
-      "transfers_out_event": 107677,
+      "transfers_in_event": 84767,
+      "transfers_out_event": 117866,
       "minutes": 1321
     },
     {
@@ -10170,8 +10170,8 @@
       "news": "Illness - 75% chance of playing",
       "news_added": "2026-12-12T21:00:05.776843Z",
       "chance_of_playing_next_round": 75,
-      "transfers_in_event": 182,
-      "transfers_out_event": 8457,
+      "transfers_in_event": 187,
+      "transfers_out_event": 9030,
       "minutes": 629
     },
     {
@@ -10187,8 +10187,8 @@
       "news": "",
       "news_added": "2026-11-02T22:00:09.813234Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 270,
-      "transfers_out_event": 212,
+      "transfers_in_event": 303,
+      "transfers_out_event": 225,
       "minutes": 455
     },
     {
@@ -10204,8 +10204,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 1853,
-      "transfers_out_event": 280,
+      "transfers_in_event": 2022,
+      "transfers_out_event": 304,
       "minutes": 621
     },
     {
@@ -10221,8 +10221,8 @@
       "news": "",
       "news_added": "2026-11-05T16:57:40.468946Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 165,
-      "transfers_out_event": 31,
+      "transfers_in_event": 178,
+      "transfers_out_event": 33,
       "minutes": 365
     },
     {
@@ -10238,8 +10238,8 @@
       "news": "",
       "news_added": "2026-10-27T16:00:07.981816Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 148,
-      "transfers_out_event": 148,
+      "transfers_in_event": 158,
+      "transfers_out_event": 157,
       "minutes": 1023
     },
     {
@@ -10255,8 +10255,8 @@
       "news": "Illness - 75% chance of playing",
       "news_added": "2026-12-12T21:00:05.788155Z",
       "chance_of_playing_next_round": 75,
-      "transfers_in_event": 101,
-      "transfers_out_event": 4022,
+      "transfers_in_event": 107,
+      "transfers_out_event": 4331,
       "minutes": 844
     },
     {
@@ -10272,8 +10272,8 @@
       "news": "",
       "news_added": "2026-10-12T21:30:09.043536Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 40,
-      "transfers_out_event": 107,
+      "transfers_in_event": 43,
+      "transfers_out_event": 114,
       "minutes": 132
     },
     {
@@ -10289,8 +10289,8 @@
       "news": "",
       "news_added": "2026-11-29T14:30:05.969253Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 47,
-      "transfers_out_event": 119,
+      "transfers_in_event": 52,
+      "transfers_out_event": 125,
       "minutes": 372
     },
     {
@@ -10307,7 +10307,7 @@
       "news_added": "2026-09-02T16:07:16.549304Z",
       "chance_of_playing_next_round": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 135,
+      "transfers_out_event": 147,
       "minutes": 19
     },
     {
@@ -10318,13 +10318,13 @@
       "now_cost": 57,
       "form": "0.6",
       "total_points": 25,
-      "selected_by_percent": "6.1",
+      "selected_by_percent": "6.0",
       "status": "a",
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 939,
-      "transfers_out_event": 16519,
+      "transfers_in_event": 1001,
+      "transfers_out_event": 17613,
       "minutes": 763
     },
     {
@@ -10340,8 +10340,8 @@
       "news": "",
       "news_added": "2026-10-29T23:00:08.575179Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 684,
-      "transfers_out_event": 5737,
+      "transfers_in_event": 736,
+      "transfers_out_event": 6171,
       "minutes": 665
     },
     {
@@ -10358,7 +10358,7 @@
       "news_added": "2026-09-04T12:37:43.515176Z",
       "chance_of_playing_next_round": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 393,
+      "transfers_out_event": 418,
       "minutes": 0
     },
     {
@@ -10374,8 +10374,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 46,
-      "transfers_out_event": 116,
+      "transfers_in_event": 49,
+      "transfers_out_event": 123,
       "minutes": 63
     },
     {
@@ -10391,8 +10391,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 1041,
-      "transfers_out_event": 3623,
+      "transfers_in_event": 1181,
+      "transfers_out_event": 4007,
       "minutes": 1350
     },
     {
@@ -10408,8 +10408,8 @@
       "news": "",
       "news_added": "2026-12-06T15:00:05.854343Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 178,
-      "transfers_out_event": 2997,
+      "transfers_in_event": 200,
+      "transfers_out_event": 3175,
       "minutes": 794
     },
     {
@@ -10426,7 +10426,7 @@
       "news_added": "2026-09-11T14:41:57.406766Z",
       "chance_of_playing_next_round": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 132,
+      "transfers_out_event": 138,
       "minutes": 0
     },
     {
@@ -10442,8 +10442,8 @@
       "news": "",
       "news_added": "2026-11-29T14:30:06.094566Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 10126,
-      "transfers_out_event": 632,
+      "transfers_in_event": 10574,
+      "transfers_out_event": 667,
       "minutes": 403
     },
     {
@@ -10459,8 +10459,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 309,
-      "transfers_out_event": 343,
+      "transfers_in_event": 323,
+      "transfers_out_event": 370,
       "minutes": 0
     },
     {
@@ -10476,8 +10476,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 55,
-      "transfers_out_event": 55,
+      "transfers_in_event": 61,
+      "transfers_out_event": 62,
       "minutes": 0
     },
     {
@@ -10493,8 +10493,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 388,
-      "transfers_out_event": 776,
+      "transfers_in_event": 408,
+      "transfers_out_event": 818,
       "minutes": 0
     },
     {
@@ -10510,8 +10510,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 39,
-      "transfers_out_event": 31,
+      "transfers_in_event": 42,
+      "transfers_out_event": 32,
       "minutes": 0
     },
     {
@@ -10527,8 +10527,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 27,
-      "transfers_out_event": 35,
+      "transfers_in_event": 30,
+      "transfers_out_event": 38,
       "minutes": 0
     },
     {
@@ -10544,8 +10544,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 312,
-      "transfers_out_event": 40,
+      "transfers_in_event": 333,
+      "transfers_out_event": 44,
       "minutes": 0
     },
     {
@@ -10561,8 +10561,8 @@
       "news": "",
       "news_added": "2026-12-02T21:00:06.141878Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 9696,
-      "transfers_out_event": 3234,
+      "transfers_in_event": 10349,
+      "transfers_out_event": 3504,
       "minutes": 993
     },
     {
@@ -10578,8 +10578,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 1221,
-      "transfers_out_event": 5574,
+      "transfers_in_event": 1343,
+      "transfers_out_event": 6007,
       "minutes": 1077
     },
     {
@@ -10595,8 +10595,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 393,
-      "transfers_out_event": 1832,
+      "transfers_in_event": 435,
+      "transfers_out_event": 2017,
       "minutes": 1350
     },
     {
@@ -10612,8 +10612,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 16,
-      "transfers_out_event": 46,
+      "transfers_in_event": 17,
+      "transfers_out_event": 49,
       "minutes": 0
     },
     {
@@ -10629,8 +10629,8 @@
       "news": "",
       "news_added": "2026-11-16T19:00:05.480350Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 1613,
-      "transfers_out_event": 8044,
+      "transfers_in_event": 1759,
+      "transfers_out_event": 8679,
       "minutes": 1302
     },
     {
@@ -10663,8 +10663,8 @@
       "news": "",
       "news_added": "2026-12-02T19:30:06.130822Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 416,
-      "transfers_out_event": 825,
+      "transfers_in_event": 456,
+      "transfers_out_event": 881,
       "minutes": 720
     },
     {
@@ -10680,8 +10680,8 @@
       "news": "Suspended until 27 Dec",
       "news_added": "2026-12-13T16:00:05.631403Z",
       "chance_of_playing_next_round": 0,
-      "transfers_in_event": 913,
-      "transfers_out_event": 23007,
+      "transfers_in_event": 919,
+      "transfers_out_event": 24827,
       "minutes": 1349
     },
     {
@@ -10697,8 +10697,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 303,
-      "transfers_out_event": 2421,
+      "transfers_in_event": 328,
+      "transfers_out_event": 2598,
       "minutes": 441
     },
     {
@@ -10714,8 +10714,8 @@
       "news": "",
       "news_added": "2026-09-12T14:00:09.724349Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 630,
-      "transfers_out_event": 705,
+      "transfers_in_event": 670,
+      "transfers_out_event": 789,
       "minutes": 1164
     },
     {
@@ -10732,7 +10732,7 @@
       "news_added": "2026-07-23T12:01:23.816304Z",
       "chance_of_playing_next_round": 0,
       "transfers_in_event": 8,
-      "transfers_out_event": 16,
+      "transfers_out_event": 19,
       "minutes": 0
     },
     {
@@ -10748,8 +10748,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 114,
-      "transfers_out_event": 370,
+      "transfers_in_event": 135,
+      "transfers_out_event": 391,
       "minutes": 0
     },
     {
@@ -10766,7 +10766,7 @@
       "news_added": "2026-09-02T16:19:54.536676Z",
       "chance_of_playing_next_round": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 100,
+      "transfers_out_event": 106,
       "minutes": 0
     },
     {
@@ -10782,8 +10782,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 19,
-      "transfers_out_event": 32,
+      "transfers_in_event": 24,
+      "transfers_out_event": 36,
       "minutes": 97
     },
     {
@@ -10800,7 +10800,7 @@
       "news_added": "2026-09-01T13:16:05.383880Z",
       "chance_of_playing_next_round": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 77,
+      "transfers_out_event": 85,
       "minutes": 0
     },
     {
@@ -10816,8 +10816,8 @@
       "news": "",
       "news_added": "2026-10-16T17:30:09.546992Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 25500,
-      "transfers_out_event": 47285,
+      "transfers_in_event": 27215,
+      "transfers_out_event": 50978,
       "minutes": 1260
     },
     {
@@ -10833,8 +10833,8 @@
       "news": "",
       "news_added": "2026-11-19T15:30:05.816247Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 108,
-      "transfers_out_event": 120,
+      "transfers_in_event": 113,
+      "transfers_out_event": 131,
       "minutes": 76
     },
     {
@@ -10850,8 +10850,8 @@
       "news": "",
       "news_added": "2026-10-29T15:00:10.057610Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 1577,
-      "transfers_out_event": 498,
+      "transfers_in_event": 1697,
+      "transfers_out_event": 532,
       "minutes": 804
     },
     {
@@ -10868,7 +10868,7 @@
       "news_added": "2026-09-01T13:23:52.340206Z",
       "chance_of_playing_next_round": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 23,
+      "transfers_out_event": 25,
       "minutes": 0
     },
     {
@@ -10902,7 +10902,7 @@
       "news_added": "2026-12-02T20:00:06.129898Z",
       "chance_of_playing_next_round": 0,
       "transfers_in_event": 8,
-      "transfers_out_event": 380,
+      "transfers_out_event": 401,
       "minutes": 995
     },
     {
@@ -10918,8 +10918,8 @@
       "news": "Muscular injury - Expected back 30 Dec",
       "news_added": "2026-10-24T13:00:08.751863Z",
       "chance_of_playing_next_round": 0,
-      "transfers_in_event": 4,
-      "transfers_out_event": 46,
+      "transfers_in_event": 8,
+      "transfers_out_event": 52,
       "minutes": 74
     },
     {
@@ -10935,8 +10935,8 @@
       "news": "",
       "news_added": "2026-08-28T09:30:07.471668Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 196,
-      "transfers_out_event": 393,
+      "transfers_in_event": 216,
+      "transfers_out_event": 428,
       "minutes": 231
     },
     {
@@ -10952,8 +10952,8 @@
       "news": "",
       "news_added": "2026-08-17T20:30:08.195072Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 2275,
-      "transfers_out_event": 2048,
+      "transfers_in_event": 2396,
+      "transfers_out_event": 2171,
       "minutes": 367
     },
     {
@@ -10969,8 +10969,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 405,
-      "transfers_out_event": 997,
+      "transfers_in_event": 428,
+      "transfers_out_event": 1079,
       "minutes": 204
     },
     {
@@ -10986,8 +10986,8 @@
       "news": "Illness - 75% chance of playing",
       "news_added": "2026-12-11T15:00:06.525441Z",
       "chance_of_playing_next_round": 75,
-      "transfers_in_event": 99,
-      "transfers_out_event": 3753,
+      "transfers_in_event": 102,
+      "transfers_out_event": 4005,
       "minutes": 526
     },
     {
@@ -11004,7 +11004,7 @@
       "news_added": null,
       "chance_of_playing_next_round": null,
       "transfers_in_event": 32,
-      "transfers_out_event": 80,
+      "transfers_out_event": 85,
       "minutes": 67
     },
     {
@@ -11020,8 +11020,8 @@
       "news": "",
       "news_added": "2026-11-15T17:00:06.045512Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 764,
-      "transfers_out_event": 480,
+      "transfers_in_event": 807,
+      "transfers_out_event": 517,
       "minutes": 1154
     },
     {
@@ -11037,8 +11037,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 500,
-      "transfers_out_event": 766,
+      "transfers_in_event": 545,
+      "transfers_out_event": 823,
       "minutes": 613
     },
     {
@@ -11054,8 +11054,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 40,
-      "transfers_out_event": 72,
+      "transfers_in_event": 42,
+      "transfers_out_event": 79,
       "minutes": 0
     },
     {
@@ -11071,7 +11071,7 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 49,
+      "transfers_in_event": 52,
       "transfers_out_event": 20,
       "minutes": 0
     },
@@ -11083,13 +11083,13 @@
       "now_cost": 53,
       "form": "3.0",
       "total_points": 72,
-      "selected_by_percent": "23.2",
+      "selected_by_percent": "23.0",
       "status": "d",
       "news": "Illness - 75% chance of playing",
       "news_added": "2026-12-14T20:30:05.420710Z",
       "chance_of_playing_next_round": 75,
-      "transfers_in_event": 11398,
-      "transfers_out_event": 156871,
+      "transfers_in_event": 11483,
+      "transfers_out_event": 178977,
       "minutes": 1215
     },
     {
@@ -11106,7 +11106,7 @@
       "news_added": "2026-12-14T21:30:06.083509Z",
       "chance_of_playing_next_round": 75,
       "transfers_in_event": 30,
-      "transfers_out_event": 97,
+      "transfers_out_event": 111,
       "minutes": 120
     },
     {
@@ -11122,8 +11122,8 @@
       "news": "",
       "news_added": "2026-10-19T22:30:08.721497Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 670,
-      "transfers_out_event": 8574,
+      "transfers_in_event": 702,
+      "transfers_out_event": 9273,
       "minutes": 843
     },
     {
@@ -11140,7 +11140,7 @@
       "news_added": "2026-11-21T17:30:05.822258Z",
       "chance_of_playing_next_round": 0,
       "transfers_in_event": 23,
-      "transfers_out_event": 345,
+      "transfers_out_event": 373,
       "minutes": 355
     },
     {
@@ -11156,8 +11156,8 @@
       "news": "Unspecified injury - 75% chance of playing",
       "news_added": "2026-12-14T20:30:05.733564Z",
       "chance_of_playing_next_round": 75,
-      "transfers_in_event": 820,
-      "transfers_out_event": 6269,
+      "transfers_in_event": 824,
+      "transfers_out_event": 6967,
       "minutes": 1147
     },
     {
@@ -11174,7 +11174,7 @@
       "news_added": "2026-08-19T13:55:33.193962Z",
       "chance_of_playing_next_round": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 101,
+      "transfers_out_event": 113,
       "minutes": 0
     },
     {
@@ -11190,8 +11190,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 250,
-      "transfers_out_event": 961,
+      "transfers_in_event": 274,
+      "transfers_out_event": 1036,
       "minutes": 0
     },
     {
@@ -11207,8 +11207,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 7065,
-      "transfers_out_event": 33516,
+      "transfers_in_event": 7481,
+      "transfers_out_event": 37178,
       "minutes": 1350
     },
     {
@@ -11224,8 +11224,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 9733,
-      "transfers_out_event": 19498,
+      "transfers_in_event": 10545,
+      "transfers_out_event": 21066,
       "minutes": 0
     },
     {
@@ -11241,8 +11241,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 623,
-      "transfers_out_event": 3524,
+      "transfers_in_event": 652,
+      "transfers_out_event": 3865,
       "minutes": 358
     },
     {
@@ -11258,8 +11258,8 @@
       "news": "",
       "news_added": "2026-09-19T12:00:08.823872Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 4087,
-      "transfers_out_event": 10327,
+      "transfers_in_event": 4379,
+      "transfers_out_event": 11395,
       "minutes": 647
     },
     {
@@ -11276,7 +11276,7 @@
       "news_added": "2026-08-17T13:49:05.465401Z",
       "chance_of_playing_next_round": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 23,
+      "transfers_out_event": 24,
       "minutes": 0
     },
     {
@@ -11292,8 +11292,8 @@
       "news": "",
       "news_added": "2026-10-19T22:30:08.861525Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 7522,
-      "transfers_out_event": 8005,
+      "transfers_in_event": 7925,
+      "transfers_out_event": 8802,
       "minutes": 942
     },
     {
@@ -11309,8 +11309,8 @@
       "news": "",
       "news_added": "2026-08-21T15:00:07.610517Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 3966,
-      "transfers_out_event": 8140,
+      "transfers_in_event": 4234,
+      "transfers_out_event": 8919,
       "minutes": 1096
     },
     {
@@ -11343,8 +11343,8 @@
       "news": "",
       "news_added": "2026-10-19T22:30:08.875960Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 93,
-      "transfers_out_event": 315,
+      "transfers_in_event": 99,
+      "transfers_out_event": 339,
       "minutes": 342
     },
     {
@@ -11361,7 +11361,7 @@
       "news_added": "2026-08-18T14:13:08.474144Z",
       "chance_of_playing_next_round": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 4,
+      "transfers_out_event": 5,
       "minutes": 0
     },
     {
@@ -11377,8 +11377,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 173,
-      "transfers_out_event": 1446,
+      "transfers_in_event": 181,
+      "transfers_out_event": 1554,
       "minutes": 22
     },
     {
@@ -11394,8 +11394,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 58,
-      "transfers_out_event": 75,
+      "transfers_in_event": 62,
+      "transfers_out_event": 84,
       "minutes": 0
     },
     {
@@ -11411,8 +11411,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 130,
-      "transfers_out_event": 94,
+      "transfers_in_event": 140,
+      "transfers_out_event": 106,
       "minutes": 0
     },
     {
@@ -11429,7 +11429,7 @@
       "news_added": "2026-09-01T13:24:26.858636Z",
       "chance_of_playing_next_round": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 116,
+      "transfers_out_event": 122,
       "minutes": 0
     },
     {
@@ -11445,8 +11445,8 @@
       "news": "",
       "news_added": "2026-07-23T12:01:23.848657Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 3212,
-      "transfers_out_event": 13487,
+      "transfers_in_event": 3364,
+      "transfers_out_event": 15049,
       "minutes": 922
     },
     {
@@ -11463,7 +11463,7 @@
       "news_added": "2026-07-23T12:01:23.864304Z",
       "chance_of_playing_next_round": 0,
       "transfers_in_event": 15,
-      "transfers_out_event": 10,
+      "transfers_out_event": 11,
       "minutes": 0
     },
     {
@@ -11479,8 +11479,8 @@
       "news": "",
       "news_added": "2026-11-07T18:30:09.104275Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 191,
-      "transfers_out_event": 399,
+      "transfers_in_event": 207,
+      "transfers_out_event": 437,
       "minutes": 495
     },
     {
@@ -11496,8 +11496,8 @@
       "news": "",
       "news_added": "2026-10-24T19:00:10.113555Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 3232,
-      "transfers_out_event": 10427,
+      "transfers_in_event": 3385,
+      "transfers_out_event": 11495,
       "minutes": 475
     },
     {
@@ -11513,8 +11513,8 @@
       "news": "",
       "news_added": "2026-10-10T18:30:09.519346Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 54,
-      "transfers_out_event": 83,
+      "transfers_in_event": 60,
+      "transfers_out_event": 92,
       "minutes": 676
     },
     {
@@ -11548,7 +11548,7 @@
       "news_added": "2026-09-02T16:02:43.386849Z",
       "chance_of_playing_next_round": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 39,
+      "transfers_out_event": 41,
       "minutes": 0
     },
     {
@@ -11564,8 +11564,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 100,
-      "transfers_out_event": 222,
+      "transfers_in_event": 107,
+      "transfers_out_event": 236,
       "minutes": 470
     },
     {
@@ -11581,8 +11581,8 @@
       "news": "",
       "news_added": "2026-11-27T15:30:06.712878Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 55,
-      "transfers_out_event": 93,
+      "transfers_in_event": 56,
+      "transfers_out_event": 98,
       "minutes": 233
     },
     {
@@ -11598,8 +11598,8 @@
       "news": "",
       "news_added": "2026-07-23T12:01:23.895175Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 69,
-      "transfers_out_event": 268,
+      "transfers_in_event": 72,
+      "transfers_out_event": 290,
       "minutes": 73
     },
     {
@@ -11615,8 +11615,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 165,
-      "transfers_out_event": 516,
+      "transfers_in_event": 177,
+      "transfers_out_event": 555,
       "minutes": 973
     },
     {
@@ -11633,7 +11633,7 @@
       "news_added": "2026-09-04T12:39:48.098158Z",
       "chance_of_playing_next_round": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 17,
+      "transfers_out_event": 18,
       "minutes": 89
     },
     {
@@ -11649,8 +11649,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 136,
-      "transfers_out_event": 1161,
+      "transfers_in_event": 143,
+      "transfers_out_event": 1214,
       "minutes": 0
     },
     {
@@ -11666,8 +11666,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 119,
-      "transfers_out_event": 1679,
+      "transfers_in_event": 127,
+      "transfers_out_event": 1836,
       "minutes": 694
     },
     {
@@ -11683,8 +11683,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 1046,
-      "transfers_out_event": 5940,
+      "transfers_in_event": 1102,
+      "transfers_out_event": 6489,
       "minutes": 820
     },
     {
@@ -11701,7 +11701,7 @@
       "news_added": "2026-09-04T12:32:39.183614Z",
       "chance_of_playing_next_round": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 178,
+      "transfers_out_event": 195,
       "minutes": 67
     },
     {
@@ -11718,7 +11718,7 @@
       "news_added": "2026-09-02T16:02:43.413625Z",
       "chance_of_playing_next_round": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 940,
+      "transfers_out_event": 993,
       "minutes": 0
     },
     {
@@ -11735,7 +11735,7 @@
       "news_added": "2026-09-11T18:00:09.154412Z",
       "chance_of_playing_next_round": 0,
       "transfers_in_event": 6,
-      "transfers_out_event": 15,
+      "transfers_out_event": 17,
       "minutes": 16
     },
     {
@@ -11746,13 +11746,13 @@
       "now_cost": 44,
       "form": "4.0",
       "total_points": 22,
-      "selected_by_percent": "0.7",
+      "selected_by_percent": "0.6",
       "status": "a",
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 3651,
-      "transfers_out_event": 3075,
+      "transfers_in_event": 3832,
+      "transfers_out_event": 3361,
       "minutes": 340
     },
     {
@@ -11768,8 +11768,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 48,
-      "transfers_out_event": 93,
+      "transfers_in_event": 53,
+      "transfers_out_event": 100,
       "minutes": 0
     },
     {
@@ -11785,8 +11785,8 @@
       "news": "",
       "news_added": "2026-11-21T17:00:05.766153Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 505,
-      "transfers_out_event": 192,
+      "transfers_in_event": 540,
+      "transfers_out_event": 210,
       "minutes": 646
     },
     {
@@ -11802,8 +11802,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 2379,
-      "transfers_out_event": 3293,
+      "transfers_in_event": 2597,
+      "transfers_out_event": 3584,
       "minutes": 1350
     },
     {
@@ -11820,7 +11820,7 @@
       "news_added": "2026-08-12T14:08:03.064533Z",
       "chance_of_playing_next_round": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 79,
+      "transfers_out_event": 86,
       "minutes": 0
     },
     {
@@ -11836,8 +11836,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 35,
-      "transfers_out_event": 82,
+      "transfers_in_event": 37,
+      "transfers_out_event": 92,
       "minutes": 0
     },
     {
@@ -11853,8 +11853,8 @@
       "news": "Hamstring injury - Expected back 2 Jan",
       "news_added": "2026-09-25T21:30:10.370384Z",
       "chance_of_playing_next_round": 0,
-      "transfers_in_event": 13,
-      "transfers_out_event": 1119,
+      "transfers_in_event": 14,
+      "transfers_out_event": 1210,
       "minutes": 450
     },
     {
@@ -11870,8 +11870,8 @@
       "news": "",
       "news_added": "2026-12-02T21:30:06.432169Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 4445,
-      "transfers_out_event": 1795,
+      "transfers_in_event": 4855,
+      "transfers_out_event": 1985,
       "minutes": 1130
     },
     {
@@ -11887,8 +11887,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 15851,
-      "transfers_out_event": 1906,
+      "transfers_in_event": 16895,
+      "transfers_out_event": 2126,
       "minutes": 1090
     },
     {
@@ -11905,7 +11905,7 @@
       "news_added": "2026-11-30T18:00:06.452930Z",
       "chance_of_playing_next_round": 75,
       "transfers_in_event": 6,
-      "transfers_out_event": 277,
+      "transfers_out_event": 300,
       "minutes": 209
     },
     {
@@ -11921,8 +11921,8 @@
       "news": "",
       "news_added": "2026-12-11T07:30:06.365141Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 389,
-      "transfers_out_event": 329,
+      "transfers_in_event": 419,
+      "transfers_out_event": 352,
       "minutes": 1242
     },
     {
@@ -11956,7 +11956,7 @@
       "news_added": "2026-08-12T14:08:03.081789Z",
       "chance_of_playing_next_round": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 27,
+      "transfers_out_event": 30,
       "minutes": 0
     },
     {
@@ -11972,8 +11972,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 17385,
-      "transfers_out_event": 1978,
+      "transfers_in_event": 18783,
+      "transfers_out_event": 2149,
       "minutes": 817
     },
     {
@@ -11990,7 +11990,7 @@
       "news_added": "2026-08-12T14:08:03.097784Z",
       "chance_of_playing_next_round": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 102,
+      "transfers_out_event": 112,
       "minutes": 0
     },
     {
@@ -12006,8 +12006,8 @@
       "news": "",
       "news_added": "2026-11-29T15:30:06.231871Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 52,
-      "transfers_out_event": 218,
+      "transfers_in_event": 55,
+      "transfers_out_event": 232,
       "minutes": 635
     },
     {
@@ -12023,8 +12023,8 @@
       "news": "Knee injury - Unknown return date",
       "news_added": "2026-11-29T17:00:06.022267Z",
       "chance_of_playing_next_round": 0,
-      "transfers_in_event": 35,
-      "transfers_out_event": 10424,
+      "transfers_in_event": 37,
+      "transfers_out_event": 11159,
       "minutes": 1021
     },
     {
@@ -12040,8 +12040,8 @@
       "news": "",
       "news_added": "2026-11-01T08:30:09.264068Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 48,
-      "transfers_out_event": 8,
+      "transfers_in_event": 51,
+      "transfers_out_event": 11,
       "minutes": 83
     },
     {
@@ -12057,8 +12057,8 @@
       "news": "Calf injury - Unknown return date",
       "news_added": "2026-11-08T14:30:09.504002Z",
       "chance_of_playing_next_round": 0,
-      "transfers_in_event": 20,
-      "transfers_out_event": 4032,
+      "transfers_in_event": 21,
+      "transfers_out_event": 4290,
       "minutes": 813
     },
     {
@@ -12074,8 +12074,8 @@
       "news": "Calf injury - 75% chance of playing",
       "news_added": "2026-12-10T21:30:06.667726Z",
       "chance_of_playing_next_round": 75,
-      "transfers_in_event": 42,
-      "transfers_out_event": 1079,
+      "transfers_in_event": 44,
+      "transfers_out_event": 1147,
       "minutes": 1195
     },
     {
@@ -12092,7 +12092,7 @@
       "news_added": "2026-08-20T14:00:08.416985Z",
       "chance_of_playing_next_round": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 15,
+      "transfers_out_event": 16,
       "minutes": 0
     },
     {
@@ -12125,8 +12125,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 189,
-      "transfers_out_event": 69,
+      "transfers_in_event": 210,
+      "transfers_out_event": 74,
       "minutes": 520
     },
     {
@@ -12142,8 +12142,8 @@
       "news": "Hamstring injury - 75% chance of playing",
       "news_added": "2026-12-13T15:00:06.260755Z",
       "chance_of_playing_next_round": 75,
-      "transfers_in_event": 47,
-      "transfers_out_event": 317,
+      "transfers_in_event": 49,
+      "transfers_out_event": 344,
       "minutes": 501
     },
     {
@@ -12159,8 +12159,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 12,
-      "transfers_out_event": 9,
+      "transfers_in_event": 13,
+      "transfers_out_event": 11,
       "minutes": 25
     },
     {
@@ -12176,8 +12176,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 73,
-      "transfers_out_event": 135,
+      "transfers_in_event": 88,
+      "transfers_out_event": 142,
       "minutes": 667
     },
     {
@@ -12193,8 +12193,8 @@
       "news": "",
       "news_added": "2026-11-10T11:30:10.818854Z",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 3162,
-      "transfers_out_event": 4322,
+      "transfers_in_event": 3453,
+      "transfers_out_event": 4570,
       "minutes": 664
     },
     {
@@ -12210,8 +12210,8 @@
       "news": "Hamstring injury - 75% chance of playing",
       "news_added": "2026-12-13T16:30:05.980255Z",
       "chance_of_playing_next_round": 75,
-      "transfers_in_event": 2066,
-      "transfers_out_event": 2398,
+      "transfers_in_event": 2093,
+      "transfers_out_event": 2600,
       "minutes": 629
     },
     {
@@ -12228,7 +12228,7 @@
       "news_added": "2026-11-26T21:00:06.487816Z",
       "chance_of_playing_next_round": 100,
       "transfers_in_event": 19,
-      "transfers_out_event": 20,
+      "transfers_out_event": 22,
       "minutes": 108
     },
     {
@@ -12244,8 +12244,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 2366,
-      "transfers_out_event": 556,
+      "transfers_in_event": 2549,
+      "transfers_out_event": 590,
       "minutes": 561
     },
     {
@@ -12261,8 +12261,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 66,
-      "transfers_out_event": 61,
+      "transfers_in_event": 68,
+      "transfers_out_event": 63,
       "minutes": 195
     },
     {
@@ -12278,8 +12278,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 683,
-      "transfers_out_event": 1577,
+      "transfers_in_event": 730,
+      "transfers_out_event": 1683,
       "minutes": 9
     },
     {
@@ -12295,7 +12295,7 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 15,
+      "transfers_in_event": 18,
       "transfers_out_event": 9,
       "minutes": 92
     },
@@ -12312,8 +12312,8 @@
       "news": "Ankle injury - Unknown return date",
       "news_added": "2026-12-15T19:00:06.448648Z",
       "chance_of_playing_next_round": 0,
-      "transfers_in_event": 100,
-      "transfers_out_event": 49,
+      "transfers_in_event": 101,
+      "transfers_out_event": 54,
       "minutes": 0
     },
     {
@@ -12329,7 +12329,7 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 47,
+      "transfers_in_event": 48,
       "transfers_out_event": 21,
       "minutes": 0
     },
@@ -12346,8 +12346,8 @@
       "news": "",
       "news_added": null,
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 97,
-      "transfers_out_event": 25,
+      "transfers_in_event": 103,
+      "transfers_out_event": 26,
       "minutes": 0
     }
   ]
