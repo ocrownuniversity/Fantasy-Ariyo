@@ -1,6 +1,6 @@
 {
   "gw": 16,
-  "t": 1797708158870,
+  "t": 1797719287507,
   "data": {
     "elements": [
       {
@@ -1094,7 +1094,7 @@
           "red_cards": 0,
           "own_goals": 0,
           "penalties_saved": 0,
-          "bonus": 0,
+          "bonus": 2,
           "starts": 1
         }
       },
@@ -5661,7 +5661,7 @@
       {
         "id": 378,
         "stats": {
-          "minutes": 0,
+          "minutes": 1,
           "goals_scored": 0,
           "assists": 0,
           "clean_sheets": 0,

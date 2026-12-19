@@ -16928,6 +16928,10 @@
         ],
         "h": [
           {
+            "e": 73,
+            "v": 2
+          },
+          {
             "e": 566,
             "v": 2
           }
@@ -17173,7 +17177,7 @@
     "team_a": 19,
     "started": true,
     "finished": false,
-    "finished_provisional": false,
+    "finished_provisional": true,
     "minutes": 90,
     "team_h_score": 2,
     "team_a_score": 1,
