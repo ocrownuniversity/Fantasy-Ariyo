@@ -17888,8 +17888,8 @@
     "team_a": 13,
     "started": true,
     "finished": false,
-    "finished_provisional": false,
-    "minutes": 81,
+    "finished_provisional": true,
+    "minutes": 90,
     "team_h_score": 2,
     "team_a_score": 0,
     "team_h_difficulty": 3,
@@ -17980,7 +17980,7 @@
             "v": 2
           },
           {
-            "e": 36,
+            "e": 597,
             "v": 1
           }
         ]
@@ -17992,75 +17992,492 @@
     "kickoff_time": "2026-12-26T15:00:00Z",
     "team_h": 9,
     "team_a": 20,
-    "started": false,
+    "started": true,
     "finished": false,
-    "finished_provisional": false,
-    "minutes": 0,
-    "team_h_score": null,
-    "team_a_score": null,
+    "finished_provisional": true,
+    "minutes": 90,
+    "team_h_score": 0,
+    "team_a_score": 2,
     "team_h_difficulty": 2,
     "team_a_difficulty": 3,
-    "stats": []
+    "stats": [
+      {
+        "i": "goals_scored",
+        "a": [
+          {
+            "e": 545,
+            "v": 1
+          },
+          {
+            "e": 551,
+            "v": 1
+          }
+        ],
+        "h": []
+      },
+      {
+        "i": "assists",
+        "a": [
+          {
+            "e": 539,
+            "v": 1
+          },
+          {
+            "e": 668,
+            "v": 1
+          }
+        ],
+        "h": []
+      },
+      {
+        "i": "own_goals",
+        "a": [],
+        "h": []
+      },
+      {
+        "i": "penalties_saved",
+        "a": [],
+        "h": []
+      },
+      {
+        "i": "penalties_missed",
+        "a": [],
+        "h": []
+      },
+      {
+        "i": "yellow_cards",
+        "a": [
+          {
+            "e": 534,
+            "v": 1
+          },
+          {
+            "e": 551,
+            "v": 1
+          }
+        ],
+        "h": [
+          {
+            "e": 229,
+            "v": 1
+          },
+          {
+            "e": 232,
+            "v": 1
+          },
+          {
+            "e": 238,
+            "v": 1
+          }
+        ]
+      },
+      {
+        "i": "red_cards",
+        "a": [],
+        "h": []
+      },
+      {
+        "i": "bonus",
+        "a": [
+          {
+            "e": 545,
+            "v": 3
+          },
+          {
+            "e": 551,
+            "v": 3
+          },
+          {
+            "e": 539,
+            "v": 1
+          }
+        ],
+        "h": []
+      }
+    ]
   },
   {
     "event": 17,
     "kickoff_time": "2026-12-26T15:00:00Z",
     "team_h": 10,
     "team_a": 5,
-    "started": false,
+    "started": true,
     "finished": false,
-    "finished_provisional": false,
-    "minutes": 0,
-    "team_h_score": null,
-    "team_a_score": null,
+    "finished_provisional": true,
+    "minutes": 90,
+    "team_h_score": 0,
+    "team_a_score": 4,
     "team_h_difficulty": 4,
     "team_a_difficulty": 2,
-    "stats": []
+    "stats": [
+      {
+        "i": "goals_scored",
+        "a": [
+          {
+            "e": 123,
+            "v": 2
+          },
+          {
+            "e": 129,
+            "v": 1
+          },
+          {
+            "e": 138,
+            "v": 1
+          }
+        ],
+        "h": []
+      },
+      {
+        "i": "assists",
+        "a": [
+          {
+            "e": 114,
+            "v": 1
+          },
+          {
+            "e": 115,
+            "v": 1
+          },
+          {
+            "e": 138,
+            "v": 1
+          }
+        ],
+        "h": []
+      },
+      {
+        "i": "own_goals",
+        "a": [],
+        "h": []
+      },
+      {
+        "i": "penalties_saved",
+        "a": [],
+        "h": []
+      },
+      {
+        "i": "penalties_missed",
+        "a": [],
+        "h": []
+      },
+      {
+        "i": "yellow_cards",
+        "a": [
+          {
+            "e": 127,
+            "v": 1
+          },
+          {
+            "e": 130,
+            "v": 1
+          },
+          {
+            "e": 639,
+            "v": 1
+          }
+        ],
+        "h": [
+          {
+            "e": 257,
+            "v": 1
+          },
+          {
+            "e": 271,
+            "v": 1
+          },
+          {
+            "e": 569,
+            "v": 1
+          }
+        ]
+      },
+      {
+        "i": "red_cards",
+        "a": [],
+        "h": []
+      },
+      {
+        "i": "bonus",
+        "a": [
+          {
+            "e": 123,
+            "v": 3
+          },
+          {
+            "e": 138,
+            "v": 2
+          },
+          {
+            "e": 115,
+            "v": 1
+          }
+        ],
+        "h": []
+      }
+    ]
   },
   {
     "event": 17,
     "kickoff_time": "2026-12-26T15:00:00Z",
     "team_h": 12,
     "team_a": 4,
-    "started": false,
+    "started": true,
     "finished": false,
-    "finished_provisional": false,
-    "minutes": 0,
-    "team_h_score": null,
-    "team_a_score": null,
+    "finished_provisional": true,
+    "minutes": 90,
+    "team_h_score": 0,
+    "team_a_score": 0,
     "team_h_difficulty": 3,
     "team_a_difficulty": 2,
-    "stats": []
+    "stats": [
+      {
+        "i": "goals_scored",
+        "a": [],
+        "h": []
+      },
+      {
+        "i": "assists",
+        "a": [],
+        "h": []
+      },
+      {
+        "i": "own_goals",
+        "a": [],
+        "h": []
+      },
+      {
+        "i": "penalties_saved",
+        "a": [],
+        "h": []
+      },
+      {
+        "i": "penalties_missed",
+        "a": [],
+        "h": []
+      },
+      {
+        "i": "yellow_cards",
+        "a": [],
+        "h": [
+          {
+            "e": 305,
+            "v": 1
+          }
+        ]
+      },
+      {
+        "i": "red_cards",
+        "a": [],
+        "h": []
+      },
+      {
+        "i": "bonus",
+        "a": [
+          {
+            "e": 85,
+            "v": 2
+          }
+        ],
+        "h": [
+          {
+            "e": 592,
+            "v": 3
+          },
+          {
+            "e": 300,
+            "v": 1
+          }
+        ]
+      }
+    ]
   },
   {
     "event": 17,
     "kickoff_time": "2026-12-26T15:00:00Z",
     "team_h": 19,
     "team_a": 3,
-    "started": false,
+    "started": true,
     "finished": false,
-    "finished_provisional": false,
-    "minutes": 0,
-    "team_h_score": null,
-    "team_a_score": null,
+    "finished_provisional": true,
+    "minutes": 90,
+    "team_h_score": 1,
+    "team_a_score": 0,
     "team_h_difficulty": 3,
     "team_a_difficulty": 3,
-    "stats": []
+    "stats": [
+      {
+        "i": "goals_scored",
+        "a": [],
+        "h": [
+          {
+            "e": 515,
+            "v": 1
+          }
+        ]
+      },
+      {
+        "i": "assists",
+        "a": [],
+        "h": []
+      },
+      {
+        "i": "own_goals",
+        "a": [],
+        "h": []
+      },
+      {
+        "i": "penalties_saved",
+        "a": [],
+        "h": []
+      },
+      {
+        "i": "penalties_missed",
+        "a": [],
+        "h": []
+      },
+      {
+        "i": "yellow_cards",
+        "a": [
+          {
+            "e": 61,
+            "v": 1
+          },
+          {
+            "e": 77,
+            "v": 1
+          }
+        ],
+        "h": [
+          {
+            "e": 455,
+            "v": 1
+          },
+          {
+            "e": 499,
+            "v": 1
+          }
+        ]
+      },
+      {
+        "i": "red_cards",
+        "a": [],
+        "h": []
+      },
+      {
+        "i": "bonus",
+        "a": [],
+        "h": [
+          {
+            "e": 515,
+            "v": 3
+          },
+          {
+            "e": 496,
+            "v": 2
+          },
+          {
+            "e": 112,
+            "v": 1
+          }
+        ]
+      }
+    ]
   },
   {
     "event": 17,
     "kickoff_time": "2026-12-26T17:30:00Z",
     "team_h": 11,
     "team_a": 14,
-    "started": false,
+    "started": true,
     "finished": false,
     "finished_provisional": false,
-    "minutes": 0,
-    "team_h_score": null,
-    "team_a_score": null,
+    "minutes": 67,
+    "team_h_score": 1,
+    "team_a_score": 1,
     "team_h_difficulty": 4,
     "team_a_difficulty": 3,
-    "stats": []
+    "stats": [
+      {
+        "i": "goals_scored",
+        "a": [
+          {
+            "e": 372,
+            "v": 1
+          }
+        ],
+        "h": [
+          {
+            "e": 277,
+            "v": 1
+          }
+        ]
+      },
+      {
+        "i": "assists",
+        "a": [
+          {
+            "e": 368,
+            "v": 1
+          }
+        ],
+        "h": [
+          {
+            "e": 642,
+            "v": 1
+          }
+        ]
+      },
+      {
+        "i": "own_goals",
+        "a": [],
+        "h": []
+      },
+      {
+        "i": "penalties_saved",
+        "a": [],
+        "h": []
+      },
+      {
+        "i": "penalties_missed",
+        "a": [],
+        "h": []
+      },
+      {
+        "i": "yellow_cards",
+        "a": [],
+        "h": [
+          {
+            "e": 638,
+            "v": 1
+          }
+        ]
+      },
+      {
+        "i": "red_cards",
+        "a": [],
+        "h": []
+      },
+      {
+        "i": "bonus",
+        "a": [
+          {
+            "e": 372,
+            "v": 3
+          },
+          {
+            "e": 368,
+            "v": 1
+          }
+        ],
+        "h": [
+          {
+            "e": 642,
+            "v": 2
+          }
+        ]
+      }
+    ]
   },
   {
     "event": 17,
