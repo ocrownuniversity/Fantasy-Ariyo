@@ -18601,8 +18601,8 @@
     "team_a": 6,
     "started": true,
     "finished": false,
-    "finished_provisional": false,
-    "minutes": 82,
+    "finished_provisional": true,
+    "minutes": 90,
     "team_h_score": 1,
     "team_a_score": 3,
     "team_h_difficulty": 3,
@@ -18669,11 +18669,24 @@
             "v": 1
           },
           {
+            "e": 161,
+            "v": 1
+          },
+          {
             "e": 200,
             "v": 1
           }
         ],
-        "h": []
+        "h": [
+          {
+            "e": 575,
+            "v": 1
+          },
+          {
+            "e": 584,
+            "v": 1
+          }
+        ]
       },
       {
         "i": "red_cards",
@@ -18705,30 +18718,197 @@
     "kickoff_time": "2026-12-27T16:30:00Z",
     "team_h": 16,
     "team_a": 18,
-    "started": false,
+    "started": true,
     "finished": false,
-    "finished_provisional": false,
-    "minutes": 0,
-    "team_h_score": null,
-    "team_a_score": null,
+    "finished_provisional": true,
+    "minutes": 90,
+    "team_h_score": 2,
+    "team_a_score": 0,
     "team_h_difficulty": 2,
     "team_a_difficulty": 3,
-    "stats": []
+    "stats": [
+      {
+        "i": "goals_scored",
+        "a": [],
+        "h": [
+          {
+            "e": 43,
+            "v": 1
+          },
+          {
+            "e": 429,
+            "v": 1
+          }
+        ]
+      },
+      {
+        "i": "assists",
+        "a": [],
+        "h": [
+          {
+            "e": 426,
+            "v": 1
+          },
+          {
+            "e": 430,
+            "v": 1
+          }
+        ]
+      },
+      {
+        "i": "own_goals",
+        "a": [],
+        "h": []
+      },
+      {
+        "i": "penalties_saved",
+        "a": [],
+        "h": []
+      },
+      {
+        "i": "penalties_missed",
+        "a": [],
+        "h": []
+      },
+      {
+        "i": "yellow_cards",
+        "a": [
+          {
+            "e": 167,
+            "v": 1
+          },
+          {
+            "e": 581,
+            "v": 1
+          }
+        ],
+        "h": [
+          {
+            "e": 418,
+            "v": 1
+          },
+          {
+            "e": 426,
+            "v": 1
+          }
+        ]
+      },
+      {
+        "i": "red_cards",
+        "a": [],
+        "h": []
+      },
+      {
+        "i": "bonus",
+        "a": [],
+        "h": [
+          {
+            "e": 429,
+            "v": 3
+          },
+          {
+            "e": 422,
+            "v": 2
+          },
+          {
+            "e": 43,
+            "v": 1
+          },
+          {
+            "e": 426,
+            "v": 1
+          }
+        ]
+      }
+    ]
   },
   {
     "event": 17,
     "kickoff_time": "2026-12-27T19:00:00Z",
     "team_h": 8,
     "team_a": 1,
-    "started": false,
+    "started": true,
     "finished": false,
     "finished_provisional": false,
-    "minutes": 0,
-    "team_h_score": null,
-    "team_a_score": null,
+    "minutes": 52,
+    "team_h_score": 0,
+    "team_a_score": 0,
     "team_h_difficulty": 4,
     "team_a_difficulty": 2,
-    "stats": []
+    "stats": [
+      {
+        "i": "goals_scored",
+        "a": [],
+        "h": []
+      },
+      {
+        "i": "assists",
+        "a": [],
+        "h": []
+      },
+      {
+        "i": "own_goals",
+        "a": [],
+        "h": []
+      },
+      {
+        "i": "penalties_saved",
+        "a": [],
+        "h": []
+      },
+      {
+        "i": "penalties_missed",
+        "a": [],
+        "h": []
+      },
+      {
+        "i": "yellow_cards",
+        "a": [
+          {
+            "e": 8,
+            "v": 1
+          },
+          {
+            "e": 10,
+            "v": 1
+          }
+        ],
+        "h": [
+          {
+            "e": 202,
+            "v": 1
+          },
+          {
+            "e": 647,
+            "v": 1
+          }
+        ]
+      },
+      {
+        "i": "red_cards",
+        "a": [],
+        "h": []
+      },
+      {
+        "i": "bonus",
+        "a": [
+          {
+            "e": 13,
+            "v": 3
+          }
+        ],
+        "h": [
+          {
+            "e": 198,
+            "v": 2
+          },
+          {
+            "e": 214,
+            "v": 1
+          }
+        ]
+      }
+    ]
   },
   {
     "event": 18,
