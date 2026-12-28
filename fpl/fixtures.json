@@ -18829,22 +18829,42 @@
     "team_a": 1,
     "started": true,
     "finished": false,
-    "finished_provisional": false,
-    "minutes": 52,
-    "team_h_score": 0,
-    "team_a_score": 0,
+    "finished_provisional": true,
+    "minutes": 90,
+    "team_h_score": 1,
+    "team_a_score": 1,
     "team_h_difficulty": 4,
     "team_a_difficulty": 2,
     "stats": [
       {
         "i": "goals_scored",
-        "a": [],
-        "h": []
+        "a": [
+          {
+            "e": 26,
+            "v": 1
+          }
+        ],
+        "h": [
+          {
+            "e": 153,
+            "v": 1
+          }
+        ]
       },
       {
         "i": "assists",
-        "a": [],
-        "h": []
+        "a": [
+          {
+            "e": 15,
+            "v": 1
+          }
+        ],
+        "h": [
+          {
+            "e": 214,
+            "v": 1
+          }
+        ]
       },
       {
         "i": "own_goals",
@@ -18871,6 +18891,10 @@
           {
             "e": 10,
             "v": 1
+          },
+          {
+            "e": 20,
+            "v": 1
           }
         ],
         "h": [
@@ -18893,18 +18917,18 @@
         "i": "bonus",
         "a": [
           {
-            "e": 13,
+            "e": 26,
             "v": 3
+          },
+          {
+            "e": 15,
+            "v": 1
           }
         ],
         "h": [
           {
-            "e": 198,
-            "v": 2
-          },
-          {
             "e": 214,
-            "v": 1
+            "v": 2
           }
         ]
       }
