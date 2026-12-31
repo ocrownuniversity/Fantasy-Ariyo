@@ -1,6 +1,6 @@
 {
   "gw": 18,
-  "t": 1798673159631,
+  "t": 1798688951672,
   "data": {
     "elements": [
       {
@@ -599,7 +599,7 @@
           "red_cards": 0,
           "own_goals": 0,
           "penalties_saved": 0,
-          "bonus": 3,
+          "bonus": 2,
           "starts": 1
         }
       },
@@ -6966,7 +6966,7 @@
       {
         "id": 465,
         "stats": {
-          "minutes": 10,
+          "minutes": 9,
           "goals_scored": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -7199,7 +7199,7 @@
           "red_cards": 0,
           "own_goals": 0,
           "penalties_saved": 0,
-          "bonus": 1,
+          "bonus": 2,
           "starts": 1
         }
       },
@@ -9501,7 +9501,7 @@
       {
         "id": 634,
         "stats": {
-          "minutes": 79,
+          "minutes": 80,
           "goals_scored": 0,
           "assists": 0,
           "clean_sheets": 0,
