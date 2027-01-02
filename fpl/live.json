@@ -1,6 +1,6 @@
 {
   "gw": 19,
-  "t": 1798841612837,
+  "t": 1798857892298,
   "data": {
     "elements": [
       {
@@ -3644,7 +3644,7 @@
           "red_cards": 0,
           "own_goals": 0,
           "penalties_saved": 0,
-          "bonus": 1,
+          "bonus": 2,
           "starts": 1
         }
       },
